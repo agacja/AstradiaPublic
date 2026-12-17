@@ -1,5 +1,13 @@
 # Daily audio briefings
 
+> **About this document.** It was written for the earlier public edition of
+> this repository, which held extracts in `frontend/`, `packages/` and
+> `services/`. Those folders are gone. The same code now lives under
+> `astro-charts/` (`src`, `server-rust/src`, `server-go/internal` and
+> `ephemeris-service`), and more of the application is published than this
+> document says. [PUBLIC-BOUNDARY.md](PUBLIC-BOUNDARY.md) is the current
+> statement of what is and is not here.
+
 The production Rust API serves paid, authenticated daily briefings from the member's personal reading and saved birth profile. The React player appears in Your Chart for Pro members. Free members see an upgrade card.
 
 ## Configuration and deployment

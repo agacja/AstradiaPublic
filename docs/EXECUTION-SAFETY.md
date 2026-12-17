@@ -1,5 +1,13 @@
 # Execution safety
 
+> **About this document.** It was written for the earlier public edition of
+> this repository, which held extracts in `frontend/`, `packages/` and
+> `services/`. Those folders are gone. The same code now lives under
+> `astro-charts/` (`src`, `server-rust/src`, `server-go/internal` and
+> `ephemeris-service`), and more of the application is published than this
+> document says. [PUBLIC-BOUNDARY.md](PUBLIC-BOUNDARY.md) is the current
+> statement of what is and is not here.
+
 What the trading worker guarantees regardless of what it is told to do. The
 decision itself — which market, which side, how much, when to leave — is
 private and is not described here. Everything below is about carrying a
@@ -7,7 +15,7 @@ decision out at most once, by one process, with a signature that was checked,
 and about an operator always being able to stop it.
 
 The primitives these guarantees are built from are published in
-[`packages/platform-core`](../packages/platform-core): the lease, nonce,
+[`astro-charts/server-rust/src`](../astro-charts/server-rust/src): the lease, nonce,
 key/value, counter and queue store in `state.rs`, and hashing, signing and
 signature verification in `signing.rs`. The worker loop, the exchange adapter and the policy that
 calls them are private. This document describes the source as deployed in

@@ -1,0 +1,898 @@
+{
+ "labels": {
+  "Kindred charts": "Your charts support each other in most areas. You understand each other quickly, and disagreements are usually small. The risk is taking it for granted.",
+  "Complementary": "Your charts fit together well. Where you differ, the difference is mostly useful, and together you cover more than either of you alone.",
+  "Mixed, workable": "Your charts agree in some areas and clash in others. This is the most common result. Below you can see which areas are easy for you and which need work.",
+  "Challenging": "Your charts put pressure on each other in several areas. There is strong energy between you, and it takes patience and clear talk to use it well.",
+  "Crucible": "Your charts clash in most areas. A relationship like this changes both people and asks for a lot of patience. It works when both of you want it to and talk openly."
+ },
+ "elements": {
+  "Fire": {
+   "much": "Together you have a lot of fire: energy, courage, impatience. You start things easily, and you may need to slow down before decisions.",
+   "little": "Together you have little fire. You rarely rush each other, and someone may have to push to get things started."
+  },
+  "Earth": {
+   "much": "Together you have a lot of earth: practical sense, patience, reliability. You get things done, and you may forget to have fun.",
+   "little": "Together you have little earth. Money, dates and practical tasks need a clear plan, because neither of you does them by instinct."
+  },
+  "Air": {
+   "much": "Together you have a lot of air: talk, ideas, social life. You always have something to discuss, and you may talk about feelings without showing them.",
+   "little": "Together you have little air. You may understand each other without words, so make a point of talking things through."
+  },
+  "Water": {
+   "much": "Together you have a lot of water: emotion, intuition, empathy. You feel each other’s moods strongly, and they can overwhelm you.",
+   "little": "Together you have little water. You handle problems practically, and emotions may get too little room."
+  }
+ },
+ "needs": {
+  "Venus": [
+   "{A} fall in love quickly and like the chase. {A} get bored when everything is certain.",
+   "{A} love slowly and loyally. Touch, comfort and reliability matter to {ao}.",
+   "{A} fall for someone’s mind. Conversation and humour keep {ao} interested.",
+   "{A} show love by taking care of people. {A} open up when {a} feel safe.",
+   "{A} love warmly and openly. {A} want to be admired and chosen.",
+   "{A} show love through practical help. {A} notice details and value reliability.",
+   "{A} look for partnership, fairness and romance. {A} dislike conflict in love.",
+   "{A} love intensely. {A} need trust and complete honesty.",
+   "{A} love freely and cheerfully. {A} need space, honesty and adventure.",
+   "{A} take love seriously. {A} value commitment, time and respect.",
+   "{A} love as a friend first. {A} need freedom in a relationship.",
+   "{A} love with empathy and imagination. {A} need tenderness and are easily hurt."
+  ],
+  "Moon": [
+   "{A} react quickly and calm down quickly. {A} need to act on what {a} feel.",
+   "{A} need calm, routine and comfort. Sudden change upsets {ao}.",
+   "{A} need to talk about feelings to understand them. Silence makes {ao} nervous.",
+   "{A} feel deeply and remember everything. {A} need a safe home.",
+   "{A} need warmth and attention. Being ignored hurts {ao} most.",
+   "{A} calm down by being useful and putting things in order. {A} worry easily.",
+   "{A} need harmony around {ao}. {A} often put the other’s feelings first.",
+   "{A} feel intensely and show little. {A} need privacy and proven trust.",
+   "{A} need freedom and something to look forward to. {A} recover quickly.",
+   "{A} control {as} feelings and rarely ask for help. {A} need someone steady.",
+   "{A} need distance to understand {as} feelings. {A} value space.",
+   "{A} pick up other people’s moods. {A} need quiet and time alone."
+  ],
+  "Mercury": [
+   "{A} say things directly and decide fast. {A} lose patience with long explanations.",
+   "{A} think slowly and carefully. {A} rarely change {as} mind.",
+   "{A} think fast, ask a lot and jump between subjects. Variety keeps {ao} interested.",
+   "{A} think with feeling and memory. Tone matters to {ao}.",
+   "{A} speak with confidence and warmth. {A} want to be listened to.",
+   "{A} notice details and mistakes. {As} criticism is meant to help.",
+   "{A} see both sides and take long to decide. {A} choose {as} words politely.",
+   "{A} ask deep questions and keep secrets. Small talk bores {ao}.",
+   "{A} think in big ideas and speak frankly. Details can get lost.",
+   "{A} think practically and plan ahead. {A} speak when there is a reason to.",
+   "{A} think logically and come up with original ideas. {A} like to question things.",
+   "{A} think in images and by intuition. {A} find it hard to explain what {a} know."
+  ],
+  "Mars": [
+   "{A} act fast and argue fast, and it is soon over. {A} need quick results.",
+   "{A} start slowly and finish what {a} start. {A} rarely get angry, and it lasts.",
+   "{A} act on ideas and argue with words. {A} lose interest when things repeat.",
+   "{A} act on feelings and protect what is {as} own. When hurt, {a} withdraw.",
+   "{A} act with confidence and pride. {A} cannot stand being laughed at.",
+   "{A} act carefully and want to be useful. {As} anger comes out as criticism.",
+   "{A} act best with a partner. {A} avoid conflict until it gets big.",
+   "{A} act with full commitment and show little. {A} do not let go easily.",
+   "{A} act on enthusiasm and need room. {A} get angry openly and briefly.",
+   "{A} act with a plan and with patience. {A} stay controlled in an argument.",
+   "{A} act on principle and do not like orders. Pressure makes {ao} do the opposite.",
+   "{A} act on intuition and avoid open fights. Conflict costs {ao} energy."
+  ],
+  "Jupiter": [
+   "{A} grow by starting new things. {A} encourage others to be brave.",
+   "{A} grow by building security. {A} are generous with comfort and money.",
+   "{A} grow by learning and by talking with people. {A} share what {a} know.",
+   "{A} grow through family and home. {A} are generous with care.",
+   "{A} grow through creativity and confidence. {A} are generous with praise and gifts.",
+   "{A} grow by getting better at something. {A} help in practical ways.",
+   "{A} grow through relationships. {A} believe in fairness.",
+   "{A} grow through crisis and honesty. {A} are not afraid of difficult subjects.",
+   "{A} grow through travel and study. {A} are optimistic and look for meaning.",
+   "{A} grow slowly, through work. {A} believe in earning things.",
+   "{A} grow through new ideas and friends. {A} believe in freedom.",
+   "{A} grow through kindness and faith. {A} can give too much."
+  ],
+  "Saturn": [
+   "{A} rely on {as} own strength. {A} commit where {a} can keep {as} independence.",
+   "{A} worry about not having enough. {A} commit where there is material security.",
+   "{A} worry about not knowing enough. {A} commit where {a} are listened to.",
+   "{A} hide {as} soft side. {A} commit where home feels safe.",
+   "{A} worry about not being special. {A} commit where {a} are respected.",
+   "{A} worry about mistakes and duties. {A} commit where {as} effort is seen.",
+   "{A} take promises seriously and commit slowly. {A} stay where it is fair.",
+   "{A} worry about being at someone’s mercy. {A} commit once trust is proven.",
+   "{A} doubt before {a} believe. {A} commit where there is honesty and room to grow.",
+   "{A} take on duties and rarely ask for help. {A} keep {as} word.",
+   "{A} need independence. {A} commit where nobody controls {ao}.",
+   "{A} carry a lot that others do not see. {A} commit where {a} can rest."
+  ]
+ },
+ "signs": {
+  "Attraction": [
+   "You both show love in the same way, so you understand each other easily. The risk is routine.",
+   "You show love in different ways that are not far apart. It takes a little learning.",
+   "Your ways of showing love go well together. Each brings something the other enjoys.",
+   "You want different things in love at the same time. It creates tension, so talk about what you need.",
+   "You show love in a similar way. Affection is easy to give and easy to receive.",
+   "You show love very differently. What one gives may not look like love to the other, so say it openly.",
+   "Your ways of loving are opposites. They attract each other, and they need compromise."
+  ],
+  "Feelings": [
+   "Your emotional needs are the same. You understand each other at once, and you also share the bad moods.",
+   "Your emotional needs are different but close. You can get used to each other’s ways.",
+   "Your emotional needs get along well. Comforting each other comes easily.",
+   "Your emotional needs clash. One may need to talk when the other needs space.",
+   "Your emotional needs are alike. You quickly feel at home with each other.",
+   "Your emotional needs have little in common. Ask what the other needs before you help.",
+   "Your emotional needs are opposites. Each has what the other lacks, which can comfort or irritate."
+  ],
+  "Talk": [
+   "You think alike and understand each other quickly. A different opinion may be missing.",
+   "You think differently, and you can follow each other well.",
+   "Your ways of thinking complement each other. Talks lead to ideas and plans.",
+   "Your ways of thinking clash. The same words can mean different things to each of you.",
+   "You think in a similar way. Talking and being silent together are both comfortable.",
+   "You think very differently. Explain the steps that seem obvious to you.",
+   "You look at things from opposite sides. It makes for good discussions or for long arguments."
+  ],
+  "Staying power": [
+   "You take the same things seriously and worry about the same things. It helps with long plans, and you can both get too strict.",
+   "You take different things seriously. It takes time to see that you are both being responsible.",
+   "What each of you takes seriously supports the other. Duties are easy to share.",
+   "Your ideas of duty clash. Agree early on who is responsible for what.",
+   "You have a similar sense of duty. Trust builds easily.",
+   "What matters to one may seem unimportant to the other. Explain why it matters.",
+   "You worry about opposite things. Together you see the whole picture, if neither insists on being right."
+  ],
+  "Growth": [
+   "You believe in the same things and encourage each other a lot. Check the details before big decisions.",
+   "Your hopes are different but close. Each of you can show the other something new.",
+   "Your hopes support each other. Shared plans tend to go well.",
+   "Your hopes compete. You may not be able to do everything at once, so set priorities.",
+   "You have similar hopes and trust life in the same way.",
+   "Your hopes point in different directions. Take turns at supporting each other’s plans.",
+   "You believe in opposite things. Together you can reach balanced decisions."
+  ],
+  "Fire": [
+   "You act and argue in the same way. It is fast and intense.",
+   "You act in different ways. They combine well if nobody insists on going first.",
+   "You work well together, and arguments stay small.",
+   "Your ways of acting clash. Arguments are often about how to do something.",
+   "You act in a similar way and at the same pace.",
+   "Your timing is different. One is ready when the other is not, so agree on a time.",
+   "You act in opposite ways. You can compete or work as a team."
+  ]
+ },
+ "parts": {
+  "Attraction": {
+   "flows": {
+    "lead": "Attraction between you is natural and mutual. You like the same kind of affection, and the interest tends to last.",
+    "helps": "Keep planning things together. Easy attraction fades when it turns into routine."
+   },
+   "tests": {
+    "lead": "Attraction between you is strong and comes with tension. What attracts you to each other can also annoy you, and moods change quickly.",
+    "helps": "Say clearly what you want, and do not use arguments to get attention."
+   },
+   "mixed": {
+    "lead": "There is attraction between you, and it comes and goes. Sometimes it takes no effort, and sometimes one of you has to make the first move.",
+    "helps": "Make the first move without keeping score."
+   },
+   "quiet": {
+    "lead": "Attraction is not the main theme between your charts. It can grow from trust, talk and time spent together.",
+    "helps": "Give it occasions: dates, trips, time away from routine."
+   }
+  },
+  "Feelings": {
+   "flows": {
+    "lead": "You feel emotionally safe with each other. You read each other’s moods well and know how to comfort each other.",
+    "helps": "Keep telling each other what you feel, even when it seems obvious."
+   },
+   "tests": {
+    "lead": "Your emotional needs clash. The same situation can feel very different to each of you, and moods are easily taken personally.",
+    "helps": "Say what you feel early, and ask directly for what you need."
+   },
+   "mixed": {
+    "lead": "You understand each other’s feelings on some days and miss them on others. Some moods are easy to share, and others need explaining.",
+    "helps": "Learn the first signs of each other’s bad mood and react to those."
+   },
+   "quiet": {
+    "lead": "Your emotions do not affect each other much. That is calm, but neither of you can easily tell what the other feels.",
+    "helps": "Ask how the other feels more often than you think you need to."
+   }
+  },
+  "Talk": {
+   "flows": {
+    "lead": "You communicate easily. You understand what the other means, like talking about similar things, and clear up misunderstandings fast.",
+    "helps": "Use this for the difficult subjects as well."
+   },
+   "tests": {
+    "lead": "You communicate in different ways, so misunderstandings are common. One may want the short answer while the other wants the whole story.",
+    "helps": "Repeat what you heard before you answer, and talk about serious things in person."
+   },
+   "mixed": {
+    "lead": "You talk well about some subjects and badly about others. One or two topics tend to end in the same argument.",
+    "helps": "Notice which topics those are, and pick a better moment for them."
+   },
+   "quiet": {
+    "lead": "There is little direct contact between the ways you think. Conversation does not start by itself, and each of you may keep a lot private.",
+    "helps": "Find something to read, watch or learn together. It gives you something to talk about."
+   }
+  },
+  "Staying power": {
+   "flows": {
+    "lead": "Your charts support commitment. You take promises seriously, plan well together, and get stronger through difficult times.",
+    "helps": "Leave room for fun. Not everything between you has to be serious."
+   },
+   "tests": {
+    "lead": "There is a sense of duty between you that can feel heavy. One of you may feel criticised, or responsible for everything.",
+    "helps": "Agree who does what, and change roles from time to time."
+   },
+   "mixed": {
+    "lead": "This can last if both of you work on it. Some things hold you together, and others make you want distance.",
+    "helps": "Make small promises and keep them."
+   },
+   "quiet": {
+    "lead": "Your charts show few ties of duty. You stay together because you want to, and that needs conscious effort.",
+    "helps": "Build shared habits: a fixed evening, a shared plan, a yearly trip."
+   }
+  },
+  "Growth": {
+   "flows": {
+    "lead": "You help each other grow. You encourage each other, bring each other luck, and dare more together than alone.",
+    "helps": "Pick a shared goal, so the encouragement leads somewhere."
+   },
+   "tests": {
+    "lead": "You encourage each other too much at times. Plans get too big, promises too optimistic, and money can go quickly.",
+    "helps": "Set the limit before you start."
+   },
+   "mixed": {
+    "lead": "You support each other’s plans, sometimes without enough caution. Some of your shared ideas are great, and some are expensive.",
+    "helps": "Wait a day before you decide on anything big."
+   },
+   "quiet": {
+    "lead": "You neither push nor limit each other’s growth. Each of you develops mostly on your own.",
+    "helps": "Take an interest in what the other is learning and doing."
+   }
+  },
+  "Fire": {
+   "flows": {
+    "lead": "You give each other energy. You work well together, motivate each other, and get things done.",
+    "helps": "Keep a shared project going. Without one you get restless."
+   },
+   "tests": {
+    "lead": "You get into conflict easily. Small disagreements can turn into big arguments quickly.",
+    "helps": "Argue about the issue and leave the person out of it. Take a break when it gets loud."
+   },
+   "mixed": {
+    "lead": "You motivate each other and sometimes irritate each other. Most of the time the energy between you is useful.",
+    "helps": "Do something physical before a difficult talk."
+   },
+   "quiet": {
+    "lead": "There is little conflict between you, and little push. Things can stay undone because neither of you starts them.",
+    "helps": "Take turns at starting things."
+   }
+  }
+ },
+ "pairs": {
+  "Venus-Mars": {
+   "core": "This is the main contact for physical attraction. {As} way of showing affection meets {bs} desire, and both of you feel it.",
+   "easy": "Your timing matches. {B} take the initiative in a way {a} enjoy, and {a} respond in a way {b} like. After an argument you get close again easily.",
+   "hard": "Your timing is off. {B} may come on too strong or at the wrong moment, and {a} may seem to send mixed signals. Say yes and no clearly, and take it slower."
+  },
+  "Venus-Venus": {
+   "core": "Your ways of loving are directly connected. It shows in taste, in gifts, in how you spend money and in how you like to be touched.",
+   "easy": "You like the same things and show love in a way the other understands. It makes daily life pleasant and helps a relationship last.",
+   "hard": "You show love differently. One may give time and the other gifts, or one is affectionate in public and the other only at home. Learn what the other sees as love."
+  },
+  "Sun-Venus": {
+   "core": "{B} find {ao} attractive as a person. {A} feel appreciated, and {b} enjoy being around {ao}.",
+   "easy": "You like each other and it shows. {A} make {bo} feel seen, {b} make {as} life more pleasant, and you are good company together.",
+   "hard": "The admiration can create pressure. {A} may feel {a} have to live up to what {b} like, and {b} may feel {bs} taste is criticised. Accept each other as you are."
+  },
+  "Venus-Uranus": {
+   "core": "{B} bring excitement into {as} love life. The attraction is sudden, and around {bo} {a} act differently than usual.",
+   "easy": "The relationship stays fresh. You give each other freedom, like surprises, and can handle time apart.",
+   "hard": "It switches on and off. {B} come close and then need distance, and {a} do not know where {a} stand. Agree on the few things that must be reliable."
+  },
+  "Venus-Pluto": {
+   "core": "The attraction is intense and hard to ignore. {B} reach feelings in {ao} that others do not, and the relationship is rarely casual.",
+   "easy": "The intensity is good for both of you. Passion lasts, you share secrets, and {a} learn to love with more courage.",
+   "hard": "There can be jealousy, control and power games. Name the fear behind it early. Secrets and tests make it worse."
+  },
+  "Sun-Moon": {
+   "core": "This is the classic marriage contact. Who {a} are gives {bo} emotional security, and {b} make {ao} feel at home.",
+   "easy": "You support each other naturally. {A} give direction, {b} give care, and daily life together works well.",
+   "hard": "{As} goals and {bs} emotional needs pull in different directions. {A} can feel held back and {b} can feel ignored. Take turns at deciding."
+  },
+  "Moon-Moon": {
+   "core": "Your moods are directly connected. You feel what the other feels, above all at home.",
+   "easy": "You need similar things at the same time. Living together is comfortable, and you calm each other down.",
+   "hard": "When one of you is low, the other goes down too, and you comfort each other in ways that do not help. Give each other space, and talk when both are calm."
+  },
+  "Moon-Venus": {
+   "core": "There is tenderness between you. {A} feel cared for, and {b} become softer with {ao}.",
+   "easy": "You take good care of each other. Home is pleasant, and small acts of kindness come naturally.",
+   "hard": "You both want to care for each other, in different ways. {B} may offer charm when {a} need comfort. Ask what is needed."
+  },
+  "Moon-Jupiter": {
+   "core": "{B} lift {as} mood. Around {bo} {a} feel more hopeful and more accepted.",
+   "easy": "You are generous and forgiving with each other. It is one of the warmest contacts for family life.",
+   "hard": "You overdo it. You may comfort each other with food, spending or big promises, and {b} may not take {as} worries seriously enough."
+  },
+  "Moon-Neptune": {
+   "core": "{B} sense what {a} feel, often without words. There is empathy and a dreamy closeness between you.",
+   "easy": "You understand each other intuitively and forgive easily. You can be vulnerable with each other.",
+   "hard": "Feelings and imagination get mixed up. {A} may misread {bo}, and {b} may avoid the truth to keep the peace. Be kind and be clear."
+  },
+  "Sun-Mercury": {
+   "core": "{B} understand {ao} and can put it into words. {A} give {bo} something to think about.",
+   "easy": "You talk easily and make good decisions together. {A} feel understood and {b} feel interesting.",
+   "hard": "{A} may feel criticised or talked over, and {b} may feel {a} take everything personally. Ask questions before you judge."
+  },
+  "Moon-Mercury": {
+   "core": "{B} help {ao} put feelings into words. {A} bring emotion into how {b} think.",
+   "easy": "You can talk about feelings before they become a problem. You remember what matters to each other.",
+   "hard": "{B} answer with logic when {a} need comfort. Listen first and look for solutions later."
+  },
+  "Mercury-Mercury": {
+   "core": "Your minds are directly connected. You are interested in what the other thinks.",
+   "easy": "You think at the same speed, share the same humour and plan well together.",
+   "hard": "You think by different rules, so small misunderstandings repeat. Write things down or draw them, and check that you mean the same."
+  },
+  "Mercury-Venus": {
+   "core": "Talking is pleasant between you. {A} say things {b} like to hear, and {b} make conversations friendlier.",
+   "easy": "You agree on what is funny, beautiful and polite. Compliments are believed and criticism is gentle.",
+   "hard": "{B} can be hurt by things {a} say without thinking. Choose kindness over being clever."
+  },
+  "Mercury-Jupiter": {
+   "core": "{B} broaden how {a} think. Conversations turn into plans, trips and things to learn.",
+   "easy": "You learn from each other and give each other good advice.",
+   "hard": "You promise and plan too much, and details get lost. Decide who keeps track of dates and money."
+  },
+  "Sun-Saturn": {
+   "core": "{B} take {ao} seriously and bring structure into {as} life. It is one of the most common contacts in long relationships.",
+   "easy": "You are reliable for each other. {B} give {ao} stability, {a} give {bo} warmth, and you build things that last.",
+   "hard": "{B} can seem critical or controlling, and {a} can feel not good enough. {B} need to say what {b} appreciate, and {a} need to ask for it."
+  },
+  "Moon-Saturn": {
+   "core": "{B} give {as} feelings stability and limits. There is strong loyalty, and it is serious.",
+   "easy": "{A} feel safe because {b} are consistent. {B} feel needed and trusted. It holds in hard times.",
+   "hard": "{A} can feel judged or left alone with emotions, and {b} can feel burdened. The more one withdraws, the more the other needs. Small, regular signs of affection help."
+  },
+  "Mercury-Saturn": {
+   "core": "{B} make {as} thinking more serious and exact. You are good at plans, contracts and practical decisions.",
+   "easy": "You plan well and keep to the plan. You tell each other the truth when it is needed.",
+   "hard": "{B} may correct {ao} or stay silent, and {a} start to choose every word. Make time to talk with nothing to decide."
+  },
+  "Venus-Saturn": {
+   "core": "{B} bring commitment into {as} love life. It may start slowly or with a difference in age or situation, and it can last long.",
+   "easy": "Love is loyal and shown in actions. It gets stronger with the years.",
+   "hard": "One of you holds back affection and the other tries to earn it. Both of you are careful, so say what you need and thank each other for it."
+  },
+  "Sun-Sun": {
+   "core": "Your identities are directly connected. You recognise what the other wants to be.",
+   "easy": "Your goals support each other. Success for one is good for both.",
+   "hard": "You both want to lead. Divide the areas in which each of you decides."
+  },
+  "Sun-Jupiter": {
+   "core": "{B} believe in {ao} and bring {ao} luck. {A} give {bs} generosity a purpose.",
+   "easy": "You open doors for each other. Help comes at the right time, and you dare bigger things together.",
+   "hard": "{B} promise too much and {a} want to believe it. Keep the optimism and check the costs."
+  },
+  "Venus-Jupiter": {
+   "core": "There is generosity and pleasure between you. You enjoy good food, company and travel together.",
+   "easy": "You are kind to each other and good hosts. Money comes easily, and it goes easily.",
+   "hard": "You spoil each other, spend too much and avoid unpleasant subjects. Look at the accounts once a month."
+  },
+  "Mars-Jupiter": {
+   "core": "{B} encourage {ao} to act. Together you are active, and you like trips, sport and new projects.",
+   "easy": "You motivate each other and things usually go well. Good for business and travel.",
+   "hard": "You push each other too far. Agree on a word that means stop."
+  },
+  "Jupiter-Jupiter": {
+   "core": "Your beliefs are directly connected: what you hope for, what you find fair, what you would teach a child.",
+   "easy": "You trust life in the same way and encourage each other at the right time.",
+   "hard": "You believe in different ways to a good life. Leave room for both."
+  },
+  "Jupiter-Saturn": {
+   "core": "{As} optimism meets {bs} caution. Together you can plan something large and finish it.",
+   "easy": "{A} see the chances and {b} see what is needed. Your shared plans are realistic.",
+   "hard": "{A} feel slowed down and {b} feel {b} are the only responsible one. Give each idea a week before judging it."
+  },
+  "Sun-Mars": {
+   "core": "{B} energise {ao} and push {ao} to act. There is desire and competition between you.",
+   "easy": "You are a strong team. {A} set the direction, {b} act, and neither is afraid of the other’s strength.",
+   "hard": "You provoke each other. {B} hurt {as} pride, and {a} get in {bs} way. Physical activity helps, and so does settling things the same day."
+  },
+  "Moon-Mars": {
+   "core": "{B} trigger {as} emotions. {A} can feel protected and desired, and sometimes attacked.",
+   "easy": "You act on feelings quickly and well. {B} protect {ao}, and arguments clear the air.",
+   "hard": "{B} come across too hard and {a} are easily hurt. Lower your voice first, because the tone matters more than the topic."
+  },
+  "Mercury-Mars": {
+   "core": "{B} sharpen how {a} think and speak. You like to debate.",
+   "easy": "You decide and act quickly together, and you are witty with each other.",
+   "hard": "Arguments get sharp. You know each other’s weak points, so do not use them, and let the other have the last word."
+  },
+  "Mars-Mars": {
+   "core": "Your drives are directly connected: how you want, work and fight.",
+   "easy": "You want things at the same time and pull in the same direction. Conflicts are short.",
+   "hard": "Your timing clashes. One pushes while the other stops. Compete in games and cooperate in what matters."
+  },
+  "Mars-Saturn": {
+   "core": "{As} drive meets {bs} discipline. {A} can feel slowed down and {b} can feel rushed, and the work you do together is solid.",
+   "easy": "You work well on long tasks. {A} move things forward and {b} make sure they are done properly.",
+   "hard": "{A} feel blocked and {b} feel pushed. Divide the work clearly, so that each has an own area."
+  },
+  "Mars-Pluto": {
+   "core": "There is a lot of force between you. Together you can achieve much, and against each other you are stubborn.",
+   "easy": "You are strong in a crisis and follow through on what you decide.",
+   "hard": "It can become a power struggle in which neither gives in. Name what you are really afraid of."
+  }
+ },
+ "again": {
+  "same": "The same contact the other way round, at a similar angle. It makes the point above stronger, because it goes both ways.",
+  "other": "The same two planets the other way round, at a different angle."
+ },
+ "areas": [
+  "identity",
+  "money and worth",
+  "communication",
+  "home and family",
+  "romance and fun",
+  "work and health",
+  "partnership",
+  "intimacy and shared money",
+  "travel and beliefs",
+  "career and reputation",
+  "friends and goals",
+  "the unconscious"
+ ],
+ "houses": {
+  "Sun": [
+   "{A} bring {bs} personality out. {B} feel more confident and more visible near {ao}.",
+   "{A} affect {bs} self worth and money. Finances become a shared topic.",
+   "{A} bring talk and movement into {bs} daily life. You are in contact often.",
+   "{A} feel at home with {bo} and affect {bs} family life. Meeting the family comes early.",
+   "{A} bring fun and romance into {bs} life. {B} are more playful and creative with {ao}.",
+   "{A} affect {bs} work and health. {A} help {bo} get organised, and {b} may feel watched.",
+   "{A} look like a partner to {bo}. It is a strong place for commitment.",
+   "{A} touch {bs} private side. Trust, sex and shared money become topics early.",
+   "{A} widen {bs} world. Travel, study and beliefs become shared interests.",
+   "{A} support {bs} ambitions and public image. {B} are proud to be seen with {ao}.",
+   "{A} fit into {bs} circle of friends and plans for the future.",
+   "{A} see a side of {bo} that others do not. {B} may enjoy it and feel exposed."
+  ],
+  "Moon": [
+   "{A} feel comfortable with {bo} and read {bs} moods easily.",
+   "{As} moods affect {bs} sense of security. {B} like to provide for {ao}.",
+   "{A} like to talk to {bo} every day. Contact by message matters.",
+   "{A} feel at home in {bs} home. It is one of the best places for living together.",
+   "{A} enjoy playing and dating with {bo}. Good for romance and for children.",
+   "{A} care for {bs} daily life: food, sleep, health. It can become too much.",
+   "{A} need {bo} as a partner. The relationship feels like a marriage early.",
+   "{A} sense what {b} keep private. The emotional closeness is deep.",
+   "{A} enjoy travel, study and long talks with {bo}.",
+   "{A} are emotionally involved in {bs} career and success.",
+   "{A} feel good among {bs} friends. Friendship is the base.",
+   "{A} sense what {b} hide. {B} can be comforted without words."
+  ],
+  "Mercury": [
+   "{A} talk to {bo} about {bo}, and help {bo} understand {bs} own way.",
+   "{A} have useful ideas about {bs} money and talents.",
+   "You talk all the time. Conversation is easy and frequent.",
+   "{A} bring talk into {bs} home. Family topics come up.",
+   "{A} make {bo} laugh. Humour and games are part of the attraction.",
+   "{A} help {bo} plan and organise. Give advice when it is asked for.",
+   "{A} talk to {bo} as an equal. You discuss things and make agreements.",
+   "{A} ask {bo} deep questions. Secrets and money can be discussed.",
+   "{A} talk with {bo} about travel, beliefs and big ideas.",
+   "{A} have good ideas for {bs} career.",
+   "{A} share {bs} interests and friends.",
+   "{A} guess what {b} do not say. Ask before you interpret."
+  ],
+  "Venus": [
+   "{A} find {bo} attractive, and {b} feel it.",
+   "{A} raise {bs} self worth. You enjoy good things together.",
+   "{A} make {bs} days nicer, with kind words and messages.",
+   "{A} make {bs} home more beautiful and comfortable.",
+   "{A} bring romance. It is one of the best places for falling in love.",
+   "{A} make {bs} working days and habits more pleasant.",
+   "{A} are what {b} look for in love. It is a classic place for marriage.",
+   "{A} attract {bo} strongly. The desire is deep and private.",
+   "{A} and travel go together for {bo}. {B} find {as} beliefs attractive.",
+   "{A} are good for {bs} reputation and career.",
+   "{A} are both friend and lover. Your circles mix well.",
+   "{A} love something {b} keep hidden. The relationship may stay private."
+  ],
+  "Mars": [
+   "{A} energise {bo}. There is physical attraction, and there is competition.",
+   "{A} push {bo} to earn more. Money can also cause arguments.",
+   "{A} make {bs} daily talks lively, sometimes heated.",
+   "{A} bring energy and sometimes conflict into {bs} home.",
+   "{A} bring passion. Dating and fun are intense.",
+   "{A} push {bs} work and habits. {B} get more done and may feel pressured.",
+   "{A} are exciting as a partner and can also be an opponent.",
+   "{A} trigger {bs} strongest desire. Trust and money can cause fights.",
+   "{A} take {bo} on trips and into debates about beliefs.",
+   "{A} push {bs} career. You can also compete.",
+   "{A} get {bs} plans and friends moving.",
+   "{A} stir up hidden anger. Talk about it early."
+  ],
+  "Jupiter": [
+   "{A} make {bo} more optimistic and confident.",
+   "{A} bring {bo} luck with money, and more spending.",
+   "{A} make {bs} daily life more hopeful and social.",
+   "{A} bring growth and warmth to {bs} home.",
+   "{A} bring joy, romance and creative luck.",
+   "{A} improve {bs} work and health.",
+   "{A} are a lucky partner for {bo}. Good for marriage and contracts.",
+   "{A} make it easier for {bo} to trust. Shared money can grow.",
+   "{A} open the world to {bo} through travel and study.",
+   "{A} help {bs} career and reputation.",
+   "{A} help {bs} wishes come true, often through friends.",
+   "{A} protect {bo} quietly and help when {b} need it most."
+  ],
+  "Saturn": [
+   "{A} make {bo} more serious. {B} may feel criticised and become stronger.",
+   "{A} make {bo} careful with money. {B} need praise.",
+   "{A} slow down {bs} talks. Words get more weight.",
+   "{A} bring responsibility into {bs} home. It can feel safe or strict.",
+   "{A} take romance seriously. It is loyal, and it needs more fun.",
+   "{A} bring order into {bs} work and health. It can feel like control.",
+   "{A} commit to {bo}. It is a classic place for lasting marriage.",
+   "{A} touch {bs} fear of trusting. It takes time and then holds.",
+   "{A} test {bs} beliefs and plans.",
+   "{A} help {bo} build a career slowly. {B} may feel judged.",
+   "{A} make {bs} circle smaller and more reliable.",
+   "{A} touch {bs} old fears. Patience is needed."
+  ],
+  "Uranus": [
+   "{A} change how {b} see and present who {b} are.",
+   "{A} change {bs} habits with money, sometimes suddenly.",
+   "{A} bring new ideas into {bs} daily life.",
+   "{A} bring change into {bs} home: a move or a new kind of family life.",
+   "{A} bring exciting and unpredictable romance.",
+   "{A} break {bs} routines and change how {b} work.",
+   "{A} are an unexpected kind of partner. Freedom has to be part of it.",
+   "{A} change how {b} trust and desire.",
+   "{A} change {bs} beliefs and how {b} see the world.",
+   "{A} can change the direction of {bs} career.",
+   "{A} bring new friends and new goals.",
+   "{A} bring hidden things to light, often suddenly."
+  ],
+  "Neptune": [
+   "{A} idealise {bo}. {B} feel special, and sometimes not really seen.",
+   "{A} make money matters unclear. Keep the accounts in order.",
+   "{A} understand {bo} without words, and details get lost.",
+   "{A} make {bs} home dreamy. Practical things may be left undone.",
+   "{A} bring romance and inspiration.",
+   "{A} bring compassion into {bs} daily life. Duties may slip.",
+   "{A} seem like the ideal partner. Keep a realistic view.",
+   "{A} lower {bs} guard. Be clear about money and promises.",
+   "{A} inspire {bs} beliefs. Check facts before following.",
+   "{A} inspire {bs} career and can make goals unclear.",
+   "{A} share {bs} ideals. Choose friends carefully.",
+   "{A} connect with {bo} on an intuitive level."
+  ],
+  "Pluto": [
+   "{A} change {bo} deeply. The effect is strong from the start.",
+   "{A} change what {b} value. Money can become a power issue.",
+   "{A} go deep in every talk. {B} cannot hide much.",
+   "{A} bring up {bs} past and family issues.",
+   "{A} make romance and creativity intense.",
+   "{A} change {bs} habits. Help should not become control.",
+   "{A} transform {bs} relationships. It is not casual.",
+   "{A} reach {bs} most private feelings. Trust is essential.",
+   "{A} change {bs} beliefs for good.",
+   "{A} change {bs} career and ambition.",
+   "{A} change {bs} circle of friends.",
+   "{A} touch {bs} hidden wounds. It can heal or hurt, so be careful."
+  ]
+ },
+ "composite": {
+  "Ascendant": [
+   "Others see you as an active, direct and impatient couple.",
+   "Others see you as a calm and stable couple.",
+   "Others see you as a talkative and youthful couple.",
+   "Others see you as a close and private couple.",
+   "Others see you as a warm and noticeable couple.",
+   "Others see you as a modest and capable couple.",
+   "Others see you as a couple that fits together, friendly and polite.",
+   "Others see you as an intense couple that shows little.",
+   "Others see you as a free and cheerful couple with plans.",
+   "Others see you as a serious and reliable couple.",
+   "Others see you as an unusual and independent couple.",
+   "Others see you as a gentle and dreamy couple."
+  ],
+  "Sun": [
+   "This relationship is about courage and starting things. It needs action and new goals.",
+   "This relationship is about stability. It needs comfort, loyalty and time.",
+   "This relationship is about communication. It needs talk, ideas and variety.",
+   "This relationship is about home and family. It needs closeness and safety.",
+   "This relationship is about joy and creativity. It needs fun, pride and attention.",
+   "This relationship is about helping each other. It needs order and useful work.",
+   "This relationship is about partnership. It needs fairness and time as a couple.",
+   "This relationship is about deep trust. It changes both of you and does not stay superficial.",
+   "This relationship is about meaning and freedom. It needs travel, learning and a shared future.",
+   "This relationship is about building something. It needs goals and patience.",
+   "This relationship is about friendship and independence. It needs its own rules.",
+   "This relationship is about empathy. It needs calm, imagination and forgiveness."
+  ],
+  "Moon": [
+   "Together you feel things quickly and say them directly. Arguments are short.",
+   "Together you feel best with calm, routine and physical closeness.",
+   "Together you feel best when you talk about everything.",
+   "Together you are very emotional and close. Home comes first.",
+   "Together you need warmth, praise and fun.",
+   "Together you show feelings through care and practical help. Be gentle with each other’s mistakes.",
+   "Together you need harmony and may avoid conflict.",
+   "Together your feelings run deep, and you hide some of them. Trust is essential.",
+   "Together you feel best with freedom and something to look forward to.",
+   "Together you keep feelings under control. Plan time for closeness.",
+   "Together you feel like friends and need space.",
+   "Together you absorb each other’s moods. You both need time alone."
+  ],
+  "Mercury": [
+   "You speak directly with each other and decide fast.",
+   "You think slowly together and keep to what you decide.",
+   "You have a lot to say to each other and many ideas.",
+   "You talk about feelings and memories. Tone matters.",
+   "You tell each other stories and like to be heard.",
+   "You solve problems together and notice every detail.",
+   "You look at every side before you decide. Set a deadline.",
+   "You talk about things others keep quiet about.",
+   "You talk about big plans, travel and beliefs.",
+   "You plan well together and take talks seriously.",
+   "You come up with original ideas together.",
+   "You understand each other by hints. Say important things clearly."
+  ],
+  "Venus": [
+   "Love between you needs excitement and a bit of chase.",
+   "Love between you is physical, loyal and steady.",
+   "Love between you needs talk, humour and variety.",
+   "Love between you is caring and needs security.",
+   "Love between you is warm and shown openly.",
+   "Love between you is shown through help and attention to detail.",
+   "Love between you is romantic, fair and polite.",
+   "Love between you is intense and needs complete honesty.",
+   "Love between you needs freedom, travel and laughter.",
+   "Love between you is serious and grows with time.",
+   "Love between you starts with friendship and needs space.",
+   "Love between you is tender and forgiving. Keep it realistic."
+  ],
+  "Mars": [
+   "You act fast and argue fast. It is over quickly.",
+   "You act slowly and finish what you start. Desire is steady.",
+   "You act on ideas and argue with words.",
+   "You act to protect each other. When hurt, you go quiet.",
+   "You act boldly and want recognition. Pride is a sore point.",
+   "You act by improving things. Do not turn it against each other.",
+   "You act best as a team and delay conflicts. Say it before it builds up.",
+   "You act with full intensity. Desire is strong, and so are grudges.",
+   "You act spontaneously and need adventure.",
+   "You act with a plan and reach your goals. Make room for desire.",
+   "You act in your own way. Routine bores you.",
+   "You act on feeling and avoid open fights. Choose one goal at a time."
+  ]
+ },
+ "compositeHouses": {
+  "Sun": [
+   "The focus is on the relationship itself and how you appear together.",
+   "The focus is on money, possessions and shared values.",
+   "The focus is on talk, learning and daily life.",
+   "The focus is on home and family.",
+   "The focus is on romance, fun, creativity and children.",
+   "The focus is on work, health and daily routine.",
+   "The focus is on partnership and commitment.",
+   "The focus is on intimacy, trust and shared money.",
+   "The focus is on travel, study and beliefs.",
+   "The focus is on career and public life.",
+   "The focus is on friends and plans for the future.",
+   "Much of this relationship stays private."
+  ],
+  "Moon": [
+   "Your moods are visible to others.",
+   "You feel secure when money is secure.",
+   "You feel secure when you talk a lot.",
+   "You feel secure at home.",
+   "You feel secure when you have fun together.",
+   "You feel secure with a steady routine.",
+   "You feel secure when you are clearly a couple.",
+   "You feel secure when there are no secrets.",
+   "You feel secure when you have plans and trips ahead.",
+   "You feel secure when you have a common goal.",
+   "You feel secure among friends.",
+   "You feel secure in private, away from others."
+  ]
+ },
+ "compositeAspects": {
+  "Sun-Moon": {
+   "easy": "What you want and what you feel agree. The relationship is balanced and recovers quickly.",
+   "hard": "What you want and what you feel often differ. Make time for both."
+  },
+  "Sun-Venus": {
+   "easy": "You enjoy being together, and affection comes naturally.",
+   "hard": "Affection needs conscious effort."
+  },
+  "Sun-Mars": {
+   "easy": "You have a lot of energy together. Use it for shared projects.",
+   "hard": "You argue easily. Put the energy into something outside the relationship."
+  },
+  "Sun-Jupiter": {
+   "easy": "The relationship brings luck and growth to both of you.",
+   "hard": "You expect and promise too much. Keep plans realistic."
+  },
+  "Sun-Saturn": {
+   "easy": "The relationship is serious and built to last.",
+   "hard": "There are delays and duties. What you build takes time."
+  },
+  "Moon-Venus": {
+   "easy": "You are tender and caring with each other.",
+   "hard": "You want closeness in different ways. Ask what is needed."
+  },
+  "Moon-Mars": {
+   "easy": "You act on feelings quickly, and arguments clear the air.",
+   "hard": "Emotions get heated fast. Calm down before you talk."
+  },
+  "Moon-Jupiter": {
+   "easy": "There is warmth and forgiveness between you.",
+   "hard": "Feelings get exaggerated. Wait a night before acting on them."
+  },
+  "Moon-Saturn": {
+   "easy": "You are dependable for each other, also in hard times.",
+   "hard": "Feelings are held back. Show warmth regularly."
+  },
+  "Venus-Mars": {
+   "easy": "Love and desire go together well.",
+   "hard": "Love and desire do not always match. Talk about what you want."
+  },
+  "Venus-Jupiter": {
+   "easy": "You enjoy life together and are generous.",
+   "hard": "You spend and promise too much."
+  },
+  "Venus-Saturn": {
+   "easy": "Love is loyal and lasts.",
+   "hard": "Love is tested by time, money or distance."
+  },
+  "Mars-Jupiter": {
+   "easy": "You take risks together, and they often pay off.",
+   "hard": "You overdo things. Check the risks first."
+  },
+  "Mars-Saturn": {
+   "easy": "You can work on long projects together.",
+   "hard": "You meet resistance. Change the method and keep the goal."
+  },
+  "Jupiter-Saturn": {
+   "easy": "You balance optimism and caution well.",
+   "hard": "Optimism and caution clash. Decide together."
+  }
+ },
+ "ahead": {
+  "Sun": {
+   "Sun": {
+    "easy": "A good day for the two of you. Do something together.",
+    "hard": "Other things demand your attention. Keep some time for each other."
+   },
+   "Moon": {
+    "easy": "A good day to be at home together.",
+    "hard": "Moods and plans do not match. Ask how the other feels."
+   },
+   "Venus": {
+    "easy": "A pleasant day to spend together or go out.",
+    "hard": "You want different things. Take turns."
+   },
+   "Mars": {
+    "easy": "You have energy. Start something together.",
+    "hard": "Tempers are short. Avoid difficult subjects."
+   },
+   "Ascendant": {
+    "easy": "A good day to meet people or appear together.",
+    "hard": "Others ask a lot of you. Support each other."
+   }
+  },
+  "Venus": {
+   "Sun": {
+    "easy": "Affection comes easily. Good for a date, a gift or making up.",
+    "hard": "You both wait for the other to make the first move. Make it."
+   },
+   "Moon": {
+    "easy": "A tender day. Good for talking about feelings.",
+    "hard": "Something unsaid is under the surface. Say it kindly."
+   },
+   "Venus": {
+    "easy": "One of the best days for love.",
+    "hard": "Tastes and wishes clash a little. Do not take it personally."
+   },
+   "Mars": {
+    "easy": "Desire is strong. Keep the evening free.",
+    "hard": "Your timing is off. Be patient."
+   },
+   "Ascendant": {
+    "easy": "A good day for going out together.",
+    "hard": "One of you would rather be somewhere else. Make separate plans."
+   }
+  },
+  "Mars": {
+   "Sun": {
+    "easy": "Good energy for decisions and action.",
+    "hard": "Pride gets in the way. Keep arguments about the issue."
+   },
+   "Moon": {
+    "easy": "Good for practical work at home.",
+    "hard": "Emotions are raw. Rest before you talk."
+   },
+   "Venus": {
+    "easy": "Passion is strong.",
+    "hard": "Desire and affection clash. Do not pressure each other."
+   },
+   "Mars": {
+    "easy": "Good for sport, work and desire.",
+    "hard": "You want different things. Do them separately."
+   },
+   "Ascendant": {
+    "easy": "A good day to stand up for yourselves.",
+    "hard": "Stress from outside affects you. Do not take it out on each other."
+   }
+  },
+  "Jupiter": {
+   "Sun": {
+    "easy": "A lucky period for the relationship. Good for starting something important.",
+    "hard": "A period of big promises. Choose one and keep it."
+   },
+   "Moon": {
+    "easy": "A warm period for home and family.",
+    "hard": "Feelings and spending get out of hand. Keep both in check."
+   },
+   "Venus": {
+    "easy": "One of the best periods for love, travel and marriage.",
+    "hard": "Too much of everything. Enjoy it and watch the budget."
+   },
+   "Mars": {
+    "easy": "A good period for taking on something bigger.",
+    "hard": "You take on too much. Finish one thing first."
+   },
+   "Ascendant": {
+    "easy": "New opportunities for the two of you.",
+    "hard": "Others expect too much of you. Say no to some of it."
+   }
+  },
+  "Saturn": {
+   "Sun": {
+    "easy": "A good period for commitments and agreements.",
+    "hard": "A period that tests the relationship. Patience pays off."
+   },
+   "Moon": {
+    "easy": "Feelings become steadier. Good for taking on a responsibility together.",
+    "hard": "A cooler period. Show affection regularly and do not judge the relationship by it."
+   },
+   "Venus": {
+    "easy": "Love gets more serious. Good for saying what you want.",
+    "hard": "Love is tested. Give it time before you decide anything."
+   },
+   "Mars": {
+    "easy": "Steady work pays off now.",
+    "hard": "Everything takes longer. Do not let the frustration out on each other."
+   },
+   "Ascendant": {
+    "easy": "Others take you seriously. Good for signing something.",
+    "hard": "Pressure from outside. Protect your time together."
+   }
+  }
+ },
+ "moons": {
+  "new": {
+   "Sun": "A fresh start for the relationship. Begin something together.",
+   "Moon": "A fresh start at home and with your feelings.",
+   "Venus": "A fresh start in love."
+  },
+  "full": {
+   "Sun": "What works between you and what does not becomes clear.",
+   "Moon": "Emotions are strong. Be gentle with each other.",
+   "Venus": "Love is in focus. A good night to be together."
+  }
+ }
+}

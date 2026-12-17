@@ -1,0 +1,83 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0c0a1d"/>
+    </radialGradient>
+    <radialGradient id="siriusGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0e7ff" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#a5b4fc" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="0.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="0.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="16" cy="16" r="15" fill="url(#bg)" stroke="#4f46e5" stroke-width="0.3" stroke-opacity="0.5"/>
+
+  <!-- Constellation lines -->
+  <g stroke="#6366f1" stroke-width="0.3" stroke-opacity="0.6" fill="none">
+    <line x1="7" y1="8" x2="11" y2="14"/>
+    <line x1="11" y1="14" x2="9" y2="22"/>
+    <line x1="7" y1="8" x2="14" y2="10"/>
+    <line x1="14" y1="10" x2="19" y2="12"/>
+    <line x1="19" y1="12" x2="24" y2="16"/>
+    <line x1="24" y1="16" x2="27" y2="11"/>
+    <line x1="19" y1="12" x2="18" y2="19"/>
+    <line x1="18" y1="19" x2="22" y2="24"/>
+    <line x1="11" y1="14" x2="19" y2="12"/>
+    <line x1="9" y1="22" x2="14" y2="25"/>
+  </g>
+
+  <!-- SIRIUS - The brightest star -->
+  <g filter="url(#bigGlow)">
+    <circle cx="7" cy="8" r="2" fill="url(#siriusGlow)" opacity="0.5"/>
+    <circle cx="7" cy="8" r="1.3" fill="#e0e7ff"/>
+    <!-- Cross rays -->
+    <g stroke="#e0e7ff" stroke-width="0.35" stroke-opacity="0.8">
+      <line x1="7" y1="4.5" x2="7" y2="6"/>
+      <line x1="7" y1="10" x2="7" y2="11.5"/>
+      <line x1="3.5" y1="8" x2="5" y2="8"/>
+      <line x1="9" y1="8" x2="10.5" y2="8"/>
+    </g>
+  </g>
+
+  <!-- Major stars -->
+  <g filter="url(#glow)">
+    <circle cx="14" cy="10" r="0.9" fill="#c7d2fe"/>
+    <circle cx="19" cy="12" r="1" fill="#a5b4fc"/>
+    <circle cx="24" cy="16" r="1.1" fill="#c7d2fe"/>
+    <circle cx="27" cy="11" r="0.8" fill="#a5b4fc"/>
+  </g>
+
+  <!-- Secondary stars -->
+  <g filter="url(#glow)">
+    <circle cx="11" cy="14" r="0.7" fill="#818cf8"/>
+    <circle cx="18" cy="19" r="0.65" fill="#818cf8"/>
+    <circle cx="9" cy="22" r="0.6" fill="#6366f1"/>
+    <circle cx="22" cy="24" r="0.55" fill="#6366f1"/>
+    <circle cx="14" cy="25" r="0.5" fill="#6366f1"/>
+  </g>
+
+  <!-- Small accent stars -->
+  <g opacity="0.7">
+    <circle cx="5" cy="13" r="0.3" fill="#4f46e5"/>
+    <circle cx="29" cy="14" r="0.25" fill="#4f46e5"/>
+    <circle cx="13" cy="5" r="0.25" fill="#4f46e5"/>
+    <circle cx="26" cy="21" r="0.3" fill="#4f46e5"/>
+  </g>
+</svg>

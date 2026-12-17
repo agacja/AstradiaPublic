@@ -1,0 +1,530 @@
+{
+ "BTC": {
+  "name": "Bitcoin",
+  "kind": "crypto",
+  "birthDate": "2009-01-03"
+ },
+ "ETH": {
+  "name": "Ethereum",
+  "kind": "crypto",
+  "birthDate": "2015-07-30"
+ },
+ "ZEC": {
+  "name": "Zcash",
+  "kind": "crypto",
+  "birthDate": "2016-10-28"
+ },
+ "HYPE": {
+  "name": "Hyperliquid",
+  "kind": "crypto",
+  "birthDate": "2024-11-29"
+ },
+ "SOL": {
+  "name": "Solana",
+  "kind": "crypto",
+  "birthDate": "2020-03-16"
+ },
+ "DOGE": {
+  "name": "Dogecoin",
+  "kind": "crypto",
+  "birthDate": "2013-12-06"
+ },
+ "XRP": {
+  "name": "Ripple",
+  "kind": "crypto",
+  "birthDate": "2012-06-02"
+ },
+ "GOLD": {
+  "name": "Gold",
+  "kind": "commodity",
+  "birthDate": "1974-12-31",
+  "place": "New York",
+  "market": "xyz:GOLD"
+ },
+ "SILVER": {
+  "name": "Silver",
+  "kind": "commodity",
+  "birthDate": "1933-07-05",
+  "place": "New York",
+  "market": "xyz:SILVER"
+ },
+ "OIL": {
+  "name": "Crude Oil",
+  "kind": "commodity",
+  "birthDate": "1983-03-30",
+  "place": "New York",
+  "market": "xyz:CL"
+ },
+ "SP500": {
+  "name": "S&P 500",
+  "kind": "index",
+  "birthDate": "1957-03-04",
+  "event": "Launched",
+  "place": "New York",
+  "market": "xyz:SP500"
+ },
+ "NASDAQ": {
+  "name": "Nasdaq",
+  "kind": "index",
+  "birthDate": "1971-02-08",
+  "event": "First traded",
+  "place": "New York",
+  "market": "xyz:XYZ100"
+ },
+ "PLTR": {
+  "name": "Palantir",
+  "kind": "stock",
+  "birthDate": "2020-09-30",
+  "event": "First traded",
+  "place": "Denver",
+  "market": "xyz:PLTR",
+  "locationConfidence": "headquarters"
+ },
+ "ANT": {
+  "name": "Anthropic",
+  "kind": "stock",
+  "birthDate": "2026-11-19",
+  "event": "First traded",
+  "place": "San Francisco",
+  "market": "xyz:ANT",
+  "locationConfidence": "headquarters"
+ },
+ "NVDA": {
+  "name": "Nvidia",
+  "kind": "stock",
+  "birthDate": "1999-01-22",
+  "event": "First traded",
+  "place": "Santa Clara",
+  "market": "xyz:NVDA",
+  "ticker": "NVDA",
+  "locationConfidence": "headquarters"
+ },
+ "MU": {
+  "name": "Micron",
+  "kind": "stock",
+  "birthDate": "1984-06-01",
+  "event": "First traded",
+  "place": "Boise",
+  "market": "xyz:MU",
+  "ticker": "MU",
+  "locationConfidence": "headquarters"
+ },
+ "AAPL": {
+  "name": "Apple",
+  "kind": "stock",
+  "birthDate": "1980-12-12",
+  "event": "First traded",
+  "place": "Cupertino",
+  "market": "xyz:AAPL",
+  "ticker": "AAPL",
+  "locationConfidence": "headquarters"
+ },
+ "GOOGL": {
+  "name": "Google",
+  "kind": "stock",
+  "birthDate": "2004-08-19",
+  "event": "First traded",
+  "place": "Mountain View",
+  "market": "xyz:GOOGL",
+  "ticker": "GOOGL",
+  "locationConfidence": "headquarters"
+ },
+ "MSFT": {
+  "name": "Microsoft",
+  "kind": "stock",
+  "birthDate": "1986-03-13",
+  "event": "First traded",
+  "place": "Redmond",
+  "market": "xyz:MSFT",
+  "ticker": "MSFT",
+  "locationConfidence": "headquarters"
+ },
+ "TSLA": {
+  "name": "Tesla",
+  "kind": "stock",
+  "birthDate": "2010-06-29",
+  "event": "First traded",
+  "place": "Palo Alto",
+  "market": "xyz:TSLA",
+  "ticker": "TSLA",
+  "locationConfidence": "headquarters"
+ },
+ "SNDK": {
+  "name": "Sandisk",
+  "kind": "stock",
+  "birthDate": "2025-02-24",
+  "event": "First traded",
+  "place": "Milpitas",
+  "market": "xyz:SNDK",
+  "ticker": "SNDK",
+  "locationConfidence": "headquarters"
+ },
+ "SPCX": {
+  "name": "SpaceX",
+  "kind": "stock",
+  "birthDate": "2026-06-12",
+  "event": "First traded",
+  "place": "Starbase, Texas",
+  "market": "xyz:SPCX",
+  "ticker": "SPCX",
+  "locationConfidence": "headquarters"
+ },
+ "META": {
+  "name": "Meta",
+  "kind": "stock",
+  "birthDate": "2012-05-18",
+  "event": "First traded",
+  "place": "Menlo Park",
+  "market": "xyz:META",
+  "ticker": "META",
+  "locationConfidence": "headquarters"
+ },
+ "AMD": {
+  "name": "AMD",
+  "kind": "stock",
+  "birthDate": "1972-09-27",
+  "event": "First traded",
+  "place": "Sunnyvale",
+  "market": "xyz:AMD",
+  "ticker": "AMD",
+  "locationConfidence": "headquarters"
+ },
+ "AMZN": {
+  "name": "Amazon",
+  "kind": "stock",
+  "birthDate": "1997-05-15",
+  "event": "First traded",
+  "place": "Seattle",
+  "market": "xyz:AMZN",
+  "ticker": "AMZN",
+  "locationConfidence": "headquarters"
+ },
+ "AVGO": {
+  "name": "Broadcom",
+  "kind": "stock",
+  "birthDate": "2009-08-06",
+  "event": "First traded",
+  "place": "Singapore",
+  "market": "xyz:AVGO",
+  "ticker": "AVGO",
+  "locationConfidence": "headquarters"
+ },
+ "INTC": {
+  "name": "Intel",
+  "kind": "stock",
+  "birthDate": "1971-10-13",
+  "event": "First traded",
+  "place": "Santa Clara",
+  "market": "xyz:INTC",
+  "ticker": "INTC",
+  "locationConfidence": "headquarters"
+ },
+ "MRNA": {
+  "name": "Moderna",
+  "kind": "stock",
+  "birthDate": "2018-12-07",
+  "event": "First traded",
+  "place": "Cambridge, Massachusetts",
+  "market": "xyz:MRNA",
+  "ticker": "MRNA",
+  "locationConfidence": "headquarters"
+ },
+ "MSTR": {
+  "name": "Strategy",
+  "kind": "stock",
+  "birthDate": "1998-06-11",
+  "event": "First traded",
+  "place": "Vienna, Virginia",
+  "market": "xyz:MSTR",
+  "ticker": "MSTR",
+  "locationConfidence": "headquarters"
+ },
+ "CRCL": {
+  "name": "Circle",
+  "kind": "stock",
+  "birthDate": "2025-06-05",
+  "event": "First traded",
+  "place": "New York",
+  "market": "xyz:CRCL",
+  "ticker": "CRCL",
+  "locationConfidence": "headquarters"
+ },
+ "ORCL": {
+  "name": "Oracle",
+  "kind": "stock",
+  "birthDate": "1986-03-12",
+  "event": "First traded",
+  "place": "Belmont",
+  "market": "xyz:ORCL",
+  "ticker": "ORCL",
+  "locationConfidence": "headquarters"
+ },
+ "NFLX": {
+  "name": "Netflix",
+  "kind": "stock",
+  "birthDate": "2002-05-23",
+  "event": "First traded",
+  "place": "Los Gatos",
+  "market": "xyz:NFLX",
+  "ticker": "NFLX",
+  "locationConfidence": "headquarters"
+ },
+ "SKHY": {
+  "name": "SK hynix",
+  "kind": "stock",
+  "birthDate": "1996-12-26",
+  "event": "First traded",
+  "place": "Icheon",
+  "market": "xyz:SKHY",
+  "ticker": "SKHY",
+  "locationConfidence": "headquarters"
+ },
+ "NIKKEI": {
+  "name": "Nikkei 225",
+  "kind": "index",
+  "birthDate": "1950-09-06",
+  "civilDate": "1950-09-07",
+  "event": "First published",
+  "place": "Tokyo",
+  "market": "xyz:JP225"
+ },
+ "LLY": {
+  "name": "Eli Lilly",
+  "kind": "stock",
+  "birthDate": "1970-07-09",
+  "event": "First traded",
+  "place": "Indianapolis",
+  "market": "xyz:LLY",
+  "ticker": "LLY",
+  "locationConfidence": "headquarters"
+ },
+ "BRKA": {
+  "name": "Berkshire Hathaway",
+  "kind": "stock",
+  "birthDate": "1988-11-29",
+  "event": "First traded",
+  "place": "Omaha",
+  "ticker": "BRK.A",
+  "locationConfidence": "headquarters"
+ },
+ "WMT": {
+  "name": "Walmart",
+  "kind": "stock",
+  "birthDate": "1970-10-01",
+  "event": "First traded",
+  "place": "Bentonville",
+  "ticker": "WMT",
+  "locationConfidence": "headquarters"
+ },
+ "JPM": {
+  "name": "JPMorgan Chase",
+  "kind": "stock",
+  "birthDate": "1969-03-05",
+  "event": "First traded",
+  "place": "New York",
+  "ticker": "JPM",
+  "locationConfidence": "headquarters"
+ },
+ "V": {
+  "name": "Visa",
+  "kind": "stock",
+  "birthDate": "2008-03-19",
+  "event": "First traded",
+  "place": "San Francisco",
+  "ticker": "V",
+  "locationConfidence": "headquarters"
+ },
+ "XOM": {
+  "name": "ExxonMobil",
+  "kind": "stock",
+  "birthDate": "1999-12-01",
+  "event": "First traded",
+  "place": "Irving, Texas",
+  "ticker": "XOM",
+  "locationConfidence": "headquarters"
+ },
+ "JNJ": {
+  "name": "Johnson & Johnson",
+  "kind": "stock",
+  "birthDate": "1944-09-25",
+  "event": "First traded",
+  "place": "New Brunswick",
+  "ticker": "JNJ",
+  "locationConfidence": "headquarters"
+ },
+ "MA": {
+  "name": "Mastercard",
+  "kind": "stock",
+  "birthDate": "2006-05-25",
+  "event": "First traded",
+  "place": "Purchase, New York",
+  "ticker": "MA",
+  "locationConfidence": "headquarters"
+ },
+ "ABBV": {
+  "name": "AbbVie",
+  "kind": "stock",
+  "birthDate": "2013-01-02",
+  "event": "First traded",
+  "place": "North Chicago",
+  "ticker": "ABBV",
+  "locationConfidence": "headquarters"
+ },
+ "COST": {
+  "name": "Costco",
+  "kind": "stock",
+  "birthDate": "1985-12-05",
+  "event": "First traded",
+  "place": "Seattle",
+  "market": "xyz:COST",
+  "ticker": "COST",
+  "locationConfidence": "headquarters"
+ },
+ "CVX": {
+  "name": "Chevron",
+  "kind": "stock",
+  "birthDate": "1921-06-24",
+  "event": "First traded",
+  "place": "San Francisco",
+  "market": "xyz:CVX",
+  "ticker": "CVX",
+  "locationConfidence": "headquarters"
+ },
+ "KO": {
+  "name": "Coca-Cola",
+  "kind": "stock",
+  "birthDate": "1919-09-05",
+  "event": "First traded",
+  "place": "Atlanta",
+  "ticker": "KO",
+  "locationConfidence": "headquarters"
+ },
+ "CSCO": {
+  "name": "Cisco",
+  "kind": "stock",
+  "birthDate": "1990-02-16",
+  "event": "First traded",
+  "place": "Menlo Park",
+  "ticker": "CSCO",
+  "locationConfidence": "headquarters"
+ },
+ "HD": {
+  "name": "Home Depot",
+  "kind": "stock",
+  "birthDate": "1981-09-22",
+  "event": "First traded",
+  "place": "Atlanta",
+  "ticker": "HD",
+  "locationConfidence": "headquarters"
+ },
+ "MRK": {
+  "name": "Merck",
+  "kind": "stock",
+  "birthDate": "1946-05-15",
+  "event": "First traded",
+  "place": "Rahway",
+  "ticker": "MRK",
+  "locationConfidence": "headquarters"
+ },
+ "GE": {
+  "name": "GE Aerospace",
+  "kind": "stock",
+  "birthDate": "1892-06-23",
+  "event": "First traded",
+  "place": "Schenectady",
+  "ticker": "GE",
+  "locationConfidence": "headquarters"
+ },
+ "BAC": {
+  "name": "Bank of America",
+  "kind": "stock",
+  "birthDate": "1979-06-05",
+  "event": "First traded",
+  "place": "Charlotte",
+  "ticker": "BAC",
+  "locationConfidence": "headquarters"
+ },
+ "PANW": {
+  "name": "Palo Alto Networks",
+  "kind": "stock",
+  "birthDate": "2012-07-20",
+  "event": "First traded",
+  "place": "Santa Clara",
+  "market": "xyz:PANW",
+  "ticker": "PANW",
+  "locationConfidence": "headquarters"
+ },
+ "UNH": {
+  "name": "UnitedHealth",
+  "kind": "stock",
+  "birthDate": "1984-10-17",
+  "event": "First traded",
+  "place": "Minnetonka",
+  "ticker": "UNH",
+  "locationConfidence": "headquarters"
+ },
+ "PM": {
+  "name": "Philip Morris",
+  "kind": "stock",
+  "birthDate": "2008-03-31",
+  "event": "First traded",
+  "place": "New York",
+  "ticker": "PM",
+  "locationConfidence": "headquarters"
+ },
+ "MS": {
+  "name": "Morgan Stanley",
+  "kind": "stock",
+  "birthDate": "1986-03-21",
+  "event": "First traded",
+  "place": "New York",
+  "ticker": "MS",
+  "locationConfidence": "headquarters"
+ },
+ "RTX": {
+  "name": "RTX",
+  "kind": "stock",
+  "birthDate": "1934-09-05",
+  "event": "First traded",
+  "place": "East Hartford",
+  "ticker": "RTX",
+  "locationConfidence": "headquarters"
+ },
+ "AMAT": {
+  "name": "Applied Materials",
+  "kind": "stock",
+  "birthDate": "1972-10-05",
+  "event": "First traded",
+  "place": "Santa Clara",
+  "market": "xyz:AMAT",
+  "ticker": "AMAT",
+  "locationConfidence": "headquarters"
+ },
+ "CAT": {
+  "name": "Caterpillar",
+  "kind": "stock",
+  "birthDate": "1925-08-17",
+  "event": "First traded",
+  "place": "San Leandro",
+  "ticker": "CAT",
+  "locationConfidence": "headquarters"
+ },
+ "TXN": {
+  "name": "Texas Instruments",
+  "kind": "stock",
+  "birthDate": "1953-10-01",
+  "event": "First traded",
+  "place": "Dallas",
+  "ticker": "TXN",
+  "locationConfidence": "headquarters"
+ },
+ "TMO": {
+  "name": "Thermo Fisher",
+  "kind": "stock",
+  "birthDate": "1980-08-27",
+  "event": "First traded",
+  "place": "Waltham",
+  "ticker": "TMO",
+  "locationConfidence": "headquarters"
+ }
+}

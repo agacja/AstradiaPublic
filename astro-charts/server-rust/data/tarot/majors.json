@@ -1,0 +1,90 @@
+{
+"The Fool": [
+["light", "You are at the edge of something new, with more trust than certainty.", "A fresh start, taken on trust and without a map, set this in motion.", "The risk is jumping before you have looked, or treating something serious as a game.", "Your openness helps you. You are not weighed down by how it went last time.", "A new beginning opens, and it asks you to step before you can see the whole road."],
+["mixed", "You are stuck at the edge, either held back by fear or about to leap without looking.", "A leap that went wrong, or one you never dared to take, still colours this.", "Carelessness, or the fear of looking foolish, keeps a good start from happening.", "The hesitation is useful. There is still time to look before you leap.", "The start is delayed or rushed. With a simple plan it can still become a good one."]
+],
+"The Magician": [
+["light", "You have what you need, and what you focus on now can become real.", "Someone's skill and clear intention, most likely yours, made this possible.", "The trouble is doing too much by will alone, or being dazzled by someone who talks well.", "Your skills, your words and your timing are on your side. Use them on one thing.", "An idea turns into something solid, as long as you stay focused."],
+["heavy", "Energy is scattered, or someone is not being straight about what they can do.", "Empty promises, or a talent used badly, lie behind this.", "Tricks, half-truths or plans that are all talk stand in your way.", "You can see through the show now, and that is worth a lot.", "It comes to little unless words are followed by work."]
+],
+"The High Priestess": [
+["mixed", "Not everything is on the table yet, and part of you already knows what is missing.", "This began quietly, with something sensed or kept back rather than said.", "What you do not know, or will not say out loud, is holding things up.", "Your intuition is sharp now. What you notice in silence is worth more than advice.", "Something hidden comes to light in its own time. Waiting serves you better than pushing."],
+["mixed", "You are ignoring what you already sense, or secrets are bending the picture.", "A feeling that was not listened to is at the root of this.", "You are cut off from your own inner voice, and it makes every choice feel wrong.", "The quiet warning you keep pushing away is trying to protect you.", "A secret comes out, or you finally admit what you knew all along."]
+],
+"The Empress": [
+["light", "Things are growing. Care, comfort and time are doing their work.", "Love, care or a generous person gave this its roots.", "Too much comfort, or caring for everyone but yourself, slows you down.", "Warmth and patience help here. What you look after now will flourish.", "It ripens into something full and warm, if you give it time."],
+["mixed", "Growth has stalled, through neglect or through holding on too tightly.", "Care that was missing, or care that smothered, shaped this.", "You give to everyone and run dry, or you hover so close that nothing can grow.", "Noticing what you lack shows you where to put your care, starting with yourself.", "It grows slowly until someone makes room for it."]
+],
+"The Emperor": [
+["light", "Order is needed here, and someone, perhaps you, is ready to provide it.", "A firm hand, clear rules or a father figure shaped how this began.", "Rules, an authority or your own need for control make this harder to move.", "Structure is your friend. A clear plan and firm limits will carry you.", "It settles into something solid and well run."],
+["heavy", "Control has become too tight, or there is no order at all.", "A power struggle, or someone who would not bend, lies behind this.", "Someone insists on being in charge, and it costs everyone.", "Seeing where power is misused lets you stop feeding it.", "The structure does not hold until someone loosens their grip or takes responsibility."]
+],
+"The Hierophant": [
+["mixed", "You are inside a tradition, an institution or a shared idea of how things are done.", "Upbringing, teaching or what you were told is right laid the ground for this.", "Doing it the way it has always been done may be the very thing that blocks you.", "A teacher, a mentor or a trusted method can help you now.", "It goes the accepted way, with the blessing of those who matter."],
+["mixed", "The usual rules no longer fit you, and you know it.", "You were handed a rule that was never really yours.", "Other people's expectations, or your fight against them, take up all the room.", "Your own judgement is ready to be trusted over the rule book.", "You find your own way of doing it, outside the usual path."]
+],
+"The Lovers": [
+["light", "A close bond or a real choice is at the centre, and your values are what decide it.", "A choice of the heart, or a meeting that mattered, started this.", "You want two things at once, and not choosing is also a choice.", "Someone who is truly with you, or clear values of your own, will carry you.", "It leads to a union or a wholehearted yes."],
+["heavy", "Something does not match, between two people or between what you want and what you believe.", "A choice made against your own values still has consequences.", "A mismatch nobody names, or a temptation that splits you, stands in the way.", "Honesty about what does not fit frees you to choose well.", "Two ways part, unless the difference is faced openly."]
+],
+"The Chariot": [
+["light", "You are in motion, holding different forces together by will.", "Determination, and a fight you won, brought you here.", "Pushing harder is not the answer. Your own drive may be running over something important.", "Your focus and nerve are strong enough to win this.", "You get there through effort. A victory is within reach."],
+["heavy", "You are pulled two ways, and forcing it is wearing you out.", "A push in the wrong direction, or a defeat, lies behind this.", "Without one clear aim, your effort works against itself.", "Stopping lets you choose the direction again, and that is half the win.", "It stalls or veers off until you decide where you are going."]
+],
+"Strength": [
+["light", "You are being asked for patience, and you have more of it than you think.", "Quiet courage, kept up for a long time, made this possible.", "You hold back so much feeling that your strength has turned into strain.", "Gentleness is your real power here. It will do what force cannot.", "Calm courage wins it over, slowly and for good."],
+["mixed", "You doubt yourself, or a raw feeling is making decisions for you.", "A blow to your confidence, or a burst of temper, is still at work here.", "Self-doubt is the wall here, more than anything outside you.", "Your soft spot tells you exactly what needs care.", "It goes better once your confidence comes back, and it can come back in small steps."]
+],
+"The Hermit": [
+["mixed", "You have stepped back, or you need to, so that you can hear yourself think.", "A time alone, or a long search for an answer, led here.", "Too much distance keeps help and people away from you.", "Your own experience holds the answer. Quiet will bring it up.", "It leads to a truth you find by yourself, and it will be worth the wait."],
+["mixed", "You are more alone with this than you need to be, or you are avoiding being alone with it.", "Loneliness, or an answer nobody stopped to look for, lies behind this.", "Isolation has become a habit, and it keeps you from the help you need.", "The wish to come back to people is a good guide. Follow it.", "The answer comes late, and it comes through company rather than more thinking."]
+],
+"Wheel of Fortune": [
+["light", "Things are turning, and luck has a hand in it.", "A turn of luck, or simply good timing, brought you here.", "You are waiting for luck to do the work, or trying to stop a wheel that will turn anyway.", "Timing is on your side. When the opening comes, take it.", "A change for the better is coming round."],
+["heavy", "The wheel is turning against you for now, or you are resisting a change.", "A stroke of bad luck, or a change you did not choose, started this.", "Old patterns keep coming round because nothing has been done differently.", "You have seen this before, so this time you can answer it differently.", "There is a low turn first. It passes, and sooner if you do not fight it."]
+],
+"Justice": [
+["mixed", "Cause and effect are at work, and honesty is what counts.", "What was decided or promised earlier is now having its effect.", "A rule, a contract or a truth you would rather not look at stands in front of you.", "Fairness is on your side if you are straight about your own part.", "You get what is fair, which may or may not be what you hoped for."],
+["heavy", "Something is out of balance, and someone is not owning their part.", "An unfair deal, or a truth that was bent, lies behind this.", "Blame is going round instead of responsibility.", "Admitting your own share gives you back the power to put it right.", "The account stays open until it is settled honestly."]
+],
+"The Hanged Man": [
+["mixed", "Everything is on hold, and the pause wants to show you something.", "A sacrifice, or a long wait, shaped this.", "You are waiting for a sign and calling it patience.", "A new angle is your help here. Turn the question upside down.", "It resolves when you let go of the way you thought it had to go."],
+["mixed", "You are stuck, and some of it is your own refusal to give anything up.", "Time lost in waiting, or a sacrifice nobody saw, lies behind this.", "You cling to being stuck because moving would cost you something.", "You are nearly done waiting. You can decide that the pause is over.", "The standstill ends when you choose to end it."]
+],
+"Death": [
+["heavy", "Something is ending, and most of you knows it.", "An ending, perhaps one you did not want, cleared the ground for this.", "Holding on to what is already over is what hurts most.", "The ending itself helps you. It makes room nothing else could make.", "One chapter closes, and a different one begins because of it."],
+["heavy", "An ending is being put off, and everything feels stale because of it.", "Something that should have ended long ago is still being kept alive.", "Fear of change keeps you in a room you have outgrown.", "The slow pace gives you time to say goodbye properly.", "The change comes anyway, only later and with more effort."]
+],
+"Temperance": [
+["light", "You are finding the middle, mixing things that did not seem to go together.", "Patience and a slow healing prepared this.", "Keeping everything smooth may be keeping a necessary decision away.", "Balance and good measure help you. Small amounts, often, will do it.", "It comes right gradually, as the pieces learn to fit."],
+["mixed", "There is too much of one thing here and too little of another.", "An excess, or a balance that was lost, is behind this.", "Rushing and overdoing undo what you build.", "You can feel exactly where it is too much, so you know where to begin.", "It stays uneven until you take something away rather than add more."]
+],
+"The Devil": [
+["heavy", "Something has a hold on you, a habit, a fear, a person or a want.", "An attachment that began as a pleasure has become a chain.", "You tell yourself you have no choice, and that is the chain.", "Wanting something this badly shows you where your energy really is. It can be turned.", "As things go, you tie yourself in deeper. Seeing it clearly is how it changes."],
+["light", "A grip is loosening, and you are starting to see that you can leave.", "A habit or a bond you are breaking out of led to this point.", "The last thread of an old habit pulls hardest just before it snaps.", "You have already begun to free yourself, and that strength is yours to use.", "You get free, one honest step at a time."]
+],
+"The Tower": [
+["heavy", "Something that looked solid is coming down, or is about to.", "A shock, or a truth that came out all at once, started this.", "What you are protecting was built on something that is not true.", "The shake-up helps you. It shows what is real and sweeps away the rest.", "There is an upheaval ahead, and honest ground after it."],
+["mixed", "You are holding up a wall that wants to fall.", "A crisis you just avoided, or one that dragged on, lies behind this.", "Avoiding the break takes more strength than the break itself would.", "You still have time to make the change yourself, before it is made for you.", "The fall is smaller or later, and it is gentler if you begin it yourself."]
+],
+"The Star": [
+["light", "After a hard time, hope is back and something in you is healing.", "A hope that would not go out carried you here.", "You are so busy hoping that the first practical step is still waiting.", "Your faith in this is a real help. People and chances respond to it.", "It heals and brightens, gently and for real."],
+["mixed", "Hope has gone quiet, and you feel further from your dream than you are.", "A disappointment made you stop asking for what you wanted.", "Discouragement is the real obstacle. It makes every door look closed.", "The wish is still there underneath. It only needs a little attention.", "The light comes back slowly, once you do one thing that gives you hope."]
+],
+"The Moon": [
+["heavy", "Things are unclear, and your fears are filling in the gaps.", "Confusion, a dream or something only half seen started this.", "You cannot see properly yet, and worry makes shadows look like facts.", "Your dreams and hunches are picking up what reason misses.", "There is a stretch of uncertainty ahead. It clears if you do not decide too soon."],
+["light", "The fog is lifting, and what frightened you is turning out smaller.", "An old fear, or a misunderstanding that is now fading, lies behind this.", "The leftovers of an old fear still make you flinch.", "You see more clearly than you did, and you can trust that.", "The truth comes out, and it is easier to live with than the fear was."]
+],
+"The Sun": [
+["light", "It is bright here. Things are simple, warm and going well.", "A happy time, or a success, gave this its beginning.", "Everything looks so good that a small, real problem goes unseen.", "Your joy and your openness are what carry this.", "It turns out well, clearly and in plain sight."],
+["mixed", "The good is there, but a cloud is in front of it.", "A joy that was dimmed, or a success that came late, shaped this.", "You cannot quite let yourself be happy about it.", "There is more light here than you notice. Look at what already works.", "It goes well, only later or more quietly than you hoped."]
+],
+"Judgement": [
+["light", "You are being called to decide, and to begin again as someone a little wiser.", "A wake-up call, or a long look back, brought you here.", "You are judging yourself so hard that you cannot answer the call.", "You have learned from the past, and it is ready to be used.", "There is a clear turning point, and you rise to it."],
+["mixed", "You hear the call and pretend you do not.", "An old regret, or a verdict you passed on yourself, is still at work.", "Self-doubt and old guilt keep you from moving on.", "You can forgive yourself now. That is the door.", "The decision is put off until you stop punishing yourself."]
+],
+"The World": [
+["light", "Something is coming full circle, and you are close to whole.", "A long piece of work, or a cycle completed, led here.", "You are finishing and holding on at once, afraid of what comes after.", "All you have learned along the way is with you now.", "It is completed, and you can be proud of it."],
+["mixed", "It is nearly finished, but something is still missing.", "An unfinished chapter has followed you here.", "Loose ends keep you from closing this.", "You are closer than you feel. One or two steps are left.", "The end comes late, once you have tied up what you left open."]
+]
+}

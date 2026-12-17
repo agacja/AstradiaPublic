@@ -1,0 +1,1394 @@
+{
+ "easy": {
+  "Moon": {
+   "Sun": [
+    "Say yes to company",
+    "Start the someday thing",
+    "Ask for what you need"
+   ],
+   "Moon": [
+    "Cook something you love",
+    "Call someone from home",
+    "Have an early night"
+   ],
+   "Mercury": [
+    "Write it down first",
+    "Send the kind message",
+    "Talk it through with a friend"
+   ],
+   "Venus": [
+    "Say yes to a date",
+    "Buy yourself flowers",
+    "Tell someone you missed them"
+   ],
+   "Mars": [
+    "Move your body",
+    "Do the hard task first",
+    "Say no where you mean no"
+   ],
+   "Jupiter": [
+    "Treat someone to lunch",
+    "Plan a trip",
+    "Share good news"
+   ],
+   "Saturn": [
+    "Finish one chore",
+    "Keep a promise to yourself",
+    "Make a simple plan"
+   ],
+   "Ascendant": [
+    "Wear what feels good",
+    "Show up in person",
+    "Take a slow walk"
+   ],
+   "Midheaven": [
+    "Ask for feedback",
+    "Help a colleague",
+    "Make your work visible"
+   ]
+  },
+  "Sun": {
+   "Sun": [
+    "Do what makes you you",
+    "Let yourself be seen"
+   ],
+   "Moon": [
+    "Spend the evening at home",
+    "Look after your family"
+   ],
+   "Mercury": [
+    "Pitch your idea",
+    "Learn something new"
+   ],
+   "Venus": [
+    "Dress up a little",
+    "Make plans with a friend"
+   ],
+   "Mars": [
+    "Start the big task",
+    "Train hard"
+   ],
+   "Jupiter": [
+    "Ask for more",
+    "Say yes to the bigger plan"
+   ],
+   "Saturn": [
+    "Do the work no one sees",
+    "Fix the plan for next month"
+   ],
+   "Ascendant": [
+    "Get a haircut",
+    "Introduce yourself"
+   ],
+   "Midheaven": [
+    "Ask for the role",
+    "Update your work profile"
+   ]
+  },
+  "Mercury": {
+   "Sun": [
+    "Say what you think",
+    "Write the first page"
+   ],
+   "Moon": [
+    "Call your mother",
+    "Write a page in your journal"
+   ],
+   "Mercury": [
+    "Clear your inbox",
+    "Study something hard"
+   ],
+   "Venus": [
+    "Write a love note",
+    "Pay a compliment"
+   ],
+   "Mars": [
+    "Make the hard call",
+    "Argue your case"
+   ],
+   "Jupiter": [
+    "Read something big",
+    "Ask an expert"
+   ],
+   "Saturn": [
+    "Make a list and finish it",
+    "Write the plan down"
+   ],
+   "Ascendant": [
+    "Speak first",
+    "Run your errands"
+   ],
+   "Midheaven": [
+    "Send the proposal",
+    "Meet people in your field"
+   ]
+  },
+  "Venus": {
+   "Sun": [
+    "Do something just for fun",
+    "Let yourself be admired"
+   ],
+   "Moon": [
+    "Make your home lovely",
+    "Hug someone"
+   ],
+   "Mercury": [
+    "Say thank you in writing",
+    "Make up after a quarrel"
+   ],
+   "Venus": [
+    "Go on a date",
+    "Buy something beautiful"
+   ],
+   "Mars": [
+    "Make the first move",
+    "Go dancing"
+   ],
+   "Jupiter": [
+    "Celebrate someone",
+    "Be generous"
+   ],
+   "Saturn": [
+    "Commit to someone",
+    "Put a little money aside"
+   ],
+   "Ascendant": [
+    "Wear your favourite colour",
+    "Smile at strangers"
+   ],
+   "Midheaven": [
+    "Make a good impression",
+    "Ask for a raise"
+   ]
+  },
+  "Mars": {
+   "Sun": [
+    "Go for the goal",
+    "Do a hard workout"
+   ],
+   "Moon": [
+    "Clean the whole house",
+    "Stand up for your family"
+   ],
+   "Mercury": [
+    "Win the debate",
+    "Write fast"
+   ],
+   "Venus": [
+    "Make a bold move",
+    "Ask them out"
+   ],
+   "Mars": [
+    "Train for something",
+    "Start a project"
+   ],
+   "Jupiter": [
+    "Take a smart risk",
+    "Go for the big win"
+   ],
+   "Saturn": [
+    "Grind through the hard task",
+    "Build something that lasts"
+   ],
+   "Ascendant": [
+    "Go for a run",
+    "Lead the way"
+   ],
+   "Midheaven": [
+    "Go after the promotion",
+    "Take charge"
+   ]
+  },
+  "Jupiter": {
+   "Sun": [
+    "Think bigger"
+   ],
+   "Moon": [
+    "Open your home to friends"
+   ],
+   "Mercury": [
+    "Sign up for a course"
+   ],
+   "Venus": [
+    "Enjoy a little luxury"
+   ],
+   "Mars": [
+    "Aim high"
+   ],
+   "Jupiter": [
+    "Make a big plan"
+   ],
+   "Saturn": [
+    "Grow your work step by step"
+   ],
+   "Ascendant": [
+    "Travel somewhere new"
+   ],
+   "Midheaven": [
+    "Go for the big job"
+   ]
+  },
+  "Saturn": {
+   "Sun": [
+    "Take your work seriously"
+   ],
+   "Moon": [
+    "Make your home steady"
+   ],
+   "Mercury": [
+    "Learn something slowly"
+   ],
+   "Venus": [
+    "Keep a promise to someone"
+   ],
+   "Mars": [
+    "Train with patience"
+   ],
+   "Jupiter": [
+    "Make a plan that lasts"
+   ],
+   "Saturn": [
+    "Take stock of your life"
+   ],
+   "Ascendant": [
+    "Look after your health"
+   ],
+   "Midheaven": [
+    "Take on responsibility"
+   ]
+  },
+  "Uranus": {
+   "Sun": [
+    "Try something new"
+   ],
+   "Moon": [
+    "Move the furniture"
+   ],
+   "Mercury": [
+    "Follow a new idea"
+   ],
+   "Venus": [
+    "Meet someone different"
+   ],
+   "Mars": [
+    "Break a habit"
+   ],
+   "Jupiter": [
+    "Take a lucky chance"
+   ],
+   "Saturn": [
+    "Update an old routine"
+   ],
+   "Ascendant": [
+    "Change your look"
+   ],
+   "Midheaven": [
+    "Explore another path"
+   ]
+  },
+  "Neptune": {
+   "Sun": [
+    "Make something"
+   ],
+   "Moon": [
+    "Listen to music alone"
+   ],
+   "Mercury": [
+    "Write a poem"
+   ],
+   "Venus": [
+    "Watch a beautiful film"
+   ],
+   "Mars": [
+    "Go for a swim"
+   ],
+   "Jupiter": [
+    "Help someone in need"
+   ],
+   "Saturn": [
+    "Sit quietly for ten minutes"
+   ],
+   "Ascendant": [
+    "Trust your instinct"
+   ],
+   "Midheaven": [
+    "Dream about your work"
+   ]
+  },
+  "Pluto": {
+   "Sun": [
+    "Let go of an old role"
+   ],
+   "Moon": [
+    "Clear out a cupboard"
+   ],
+   "Mercury": [
+    "Research something deeply"
+   ],
+   "Venus": [
+    "Love with all of you"
+   ],
+   "Mars": [
+    "Train for strength"
+   ],
+   "Jupiter": [
+    "Go after a big change"
+   ],
+   "Saturn": [
+    "Rebuild what is not working"
+   ],
+   "Ascendant": [
+    "Start fresh"
+   ],
+   "Midheaven": [
+    "Take on a big role"
+   ]
+  }
+ },
+ "tense": {
+  "Moon": {
+   "Sun": [
+    [
+     "Decide in a mood",
+     "Give it an hour, then choose."
+    ],
+    [
+     "Push through tiredness",
+     "Rest for twenty minutes first."
+    ],
+    [
+     "Take it personally",
+     "Ask what they meant before you answer."
+    ]
+   ],
+   "Moon": [
+    [
+     "Bottle it up",
+     "Tell one person you trust how you feel."
+    ],
+    [
+     "Skip a warm meal",
+     "Eat something warm at the usual time."
+    ],
+    [
+     "Scroll late into the night",
+     "Put the phone in another room at ten."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Argue by text",
+     "Call, or wait until you can talk face to face."
+    ],
+    [
+     "Reply in the heat of it",
+     "Write the answer now and send it tomorrow."
+    ],
+    [
+     "Overthink one remark",
+     "Ask about it plainly, or let it go."
+    ]
+   ],
+   "Venus": [
+    [
+     "Shop to feel better",
+     "Put it in the basket and decide tomorrow."
+    ],
+    [
+     "Test their love",
+     "Say what you need in plain words."
+    ],
+    [
+     "Compare your life with others",
+     "Name one thing you like about your own."
+    ]
+   ],
+   "Mars": [
+    [
+     "Pick a fight",
+     "Take a walk before you answer."
+    ],
+    [
+     "Drive in a hurry",
+     "Leave ten minutes early."
+    ],
+    [
+     "Snap at someone close",
+     "Tell them you are tense, not angry with them."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Eat past full",
+     "Stop at one plate and wait twenty minutes."
+    ],
+    [
+     "Promise too much",
+     "Say yes to one thing, not three."
+    ],
+    [
+     "Spend big on a whim",
+     "Wait a day on anything that costs a lot."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Work through lunch",
+     "Stop at noon and eat away from the desk."
+    ],
+    [
+     "Be hard on yourself",
+     "Talk to yourself as you would to a friend."
+    ],
+    [
+     "Carry it all alone",
+     "Ask for help with one thing."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Hide how you feel",
+     "Let one person see your real mood."
+    ],
+    [
+     "Judge your face in the mirror",
+     "Look away and do one kind thing for your body."
+    ],
+    [
+     "Rush the morning",
+     "Get up fifteen minutes earlier."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Bring a mood to work",
+     "Name it to yourself, then start the task."
+    ],
+    [
+     "Quit on a bad day",
+     "Write down why, and read it again next week."
+    ],
+    [
+     "Answer the boss in a hurry",
+     "Say you will reply this afternoon."
+    ]
+   ]
+  },
+  "Sun": {
+   "Sun": [
+    [
+     "Prove yourself to everyone",
+     "Pick the one person whose view matters today."
+    ],
+    [
+     "Run on empty",
+     "Sleep eight hours tonight."
+    ]
+   ],
+   "Moon": [
+    [
+     "Ignore what you feel",
+     "Give the feeling five minutes, then decide."
+    ],
+    [
+     "Choose work over rest again",
+     "Block one hour that is only yours."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Talk over people",
+     "Listen to the end of every sentence."
+    ],
+    [
+     "Sign in a hurry",
+     "Read it twice and sign tomorrow."
+    ]
+   ],
+   "Venus": [
+    [
+     "Buy to be liked",
+     "Give your time instead of a gift."
+    ],
+    [
+     "Keep the peace at any price",
+     "Say one honest thing, kindly."
+    ]
+   ],
+   "Mars": [
+    [
+     "Force the deadline",
+     "Move it by a day and do it well."
+    ],
+    [
+     "Win every argument",
+     "Let one point go."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Overbook the week",
+     "Cancel one thing now."
+    ],
+    [
+     "Brag",
+     "Let the work speak, and thank the people who helped."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Doubt everything you made",
+     "List three things that went right."
+    ],
+    [
+     "Say yes out of duty",
+     "Ask yourself if you would choose it today."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Hide at the back",
+     "Speak once in the first ten minutes."
+    ],
+    [
+     "Wear yourself out",
+     "Skip the extra errand."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Fight with the boss",
+     "Ask for a short talk tomorrow."
+    ],
+    [
+     "Chase praise",
+     "Do the next task well and let it be."
+    ]
+   ]
+  },
+  "Mercury": {
+   "Sun": [
+    [
+     "Talk yourself down",
+     "Say it once, without sorry."
+    ],
+    [
+     "Overload your head",
+     "Write three things down and do only those."
+    ]
+   ],
+   "Moon": [
+    [
+     "Read the comments",
+     "Close the tab and talk to a friend."
+    ],
+    [
+     "Talk it to death",
+     "Say it once, then sleep on it."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Send it without rereading",
+     "Read it aloud once, then send."
+    ],
+    [
+     "Book travel in a rush",
+     "Check the date and the time twice."
+    ]
+   ],
+   "Venus": [
+    [
+     "Flirt by text all night",
+     "Make a plan to meet instead."
+    ],
+    [
+     "Gossip",
+     "Talk about ideas, not people."
+    ]
+   ],
+   "Mars": [
+    [
+     "Send the angry email",
+     "Save it as a draft until tomorrow."
+    ],
+    [
+     "Interrupt",
+     "Count to three before you speak."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Promise what you cannot check",
+     "Say you will confirm by Friday."
+    ],
+    [
+     "Skip the small print",
+     "Read the last page first."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Assume the worst",
+     "Ask one question before you decide."
+    ],
+    [
+     "Stay silent to avoid trouble",
+     "Say it short and plain."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Talk before you think",
+     "Pause once before each answer."
+    ],
+    [
+     "Rush between places",
+     "Leave a gap between plans."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Overshare at work",
+     "Keep to the task in hand."
+    ],
+    [
+     "Answer every message at once",
+     "Check messages at two set times."
+    ]
+   ]
+  },
+  "Venus": {
+   "Sun": [
+    [
+     "Need everyone to like you",
+     "Spend time with someone who already does."
+    ],
+    [
+     "Treat yourself too much",
+     "Pick one treat and enjoy it slowly."
+    ]
+   ],
+   "Moon": [
+    [
+     "Eat to soothe a mood",
+     "Make tea and wait ten minutes."
+    ],
+    [
+     "Cling",
+     "Give them space and text tomorrow."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Say only what they want to hear",
+     "Find a kind way to say the true thing."
+    ],
+    [
+     "Text your ex",
+     "Write it in your notes instead."
+    ]
+   ],
+   "Venus": [
+    [
+     "Overspend on pleasure",
+     "Set a sum before you go out."
+    ],
+    [
+     "Settle for less than you want",
+     "Say what you would really like."
+    ]
+   ],
+   "Mars": [
+    [
+     "Mix money and anger",
+     "Talk about the bill another day."
+    ],
+    [
+     "Play hard to get",
+     "Say plainly that you are interested."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Max out the card",
+     "Leave the card at home."
+    ],
+    [
+     "Say yes to everyone",
+     "Keep one evening free."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Hold back love to stay safe",
+     "Show it in one small way."
+    ],
+    [
+     "Stay in a cold mood",
+     "Do one thing that feels warm."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Change yourself to please",
+     "Keep the look you chose."
+    ],
+    [
+     "Hide behind politeness",
+     "Say one real thing."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Flatter the boss",
+     "Show them good work instead."
+    ],
+    [
+     "Rush into an office romance",
+     "Get to know them away from work first."
+    ]
+   ]
+  },
+  "Mars": {
+   "Sun": [
+    [
+     "Push yourself too hard",
+     "Stop at the first sign of pain."
+    ],
+    [
+     "Take on the whole world",
+     "Pick one fight worth having."
+    ]
+   ],
+   "Moon": [
+    [
+     "Snap at home",
+     "Leave the room until you cool down."
+    ],
+    [
+     "Act on a hurt",
+     "Wait until the evening to answer."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Start a war of words",
+     "Say your piece once and stop."
+    ],
+    [
+     "Drive while angry",
+     "Breathe for a minute before you start the car."
+    ]
+   ],
+   "Venus": [
+    [
+     "Push for an answer",
+     "Give them a day to reply."
+    ],
+    [
+     "Spend out of spite",
+     "Wait until you are calm to buy."
+    ]
+   ],
+   "Mars": [
+    [
+     "Look for a fight",
+     "Use the heat on a workout."
+    ],
+    [
+     "Lift too heavy",
+     "Warm up and go lighter today."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Overdo it",
+     "Stop at eighty percent."
+    ],
+    [
+     "Bet on luck",
+     "Back it with a plan, or skip it."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Hit the same wall again",
+     "Try another way in."
+    ],
+    [
+     "Force a stuck thing",
+     "Leave it until next week."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Rush and get hurt",
+     "Slow down on stairs and roads."
+    ],
+    [
+     "Look for trouble",
+     "Relax your jaw and your shoulders."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Fight the boss",
+     "Put your case in writing, calmly."
+    ],
+    [
+     "Burn bridges",
+     "Leave one door open."
+    ]
+   ]
+  },
+  "Jupiter": {
+   "Sun": [
+    [
+     "Overreach",
+     "Take the next step, not ten."
+    ]
+   ],
+   "Moon": [
+    [
+     "Overindulge",
+     "Enjoy it, then stop."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Overpromise",
+     "Say only what you can do this month."
+    ]
+   ],
+   "Venus": [
+    [
+     "Spend like it is payday",
+     "Check the account before you buy."
+    ]
+   ],
+   "Mars": [
+    [
+     "Act on overconfidence",
+     "Ask one person to check your plan."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Believe every promise",
+     "Read the details."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Grow faster than you can hold",
+     "Keep the next step small."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Eat for two",
+     "Eat slowly and stop when full."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Take credit for others",
+     "Name who helped you."
+    ]
+   ]
+  },
+  "Saturn": {
+   "Sun": [
+    [
+     "Lose heart",
+     "Do one small thing that works."
+    ]
+   ],
+   "Moon": [
+    [
+     "Shut your feelings away",
+     "Tell one person how you are."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Think only of what can go wrong",
+     "Write down one thing that could go right."
+    ]
+   ],
+   "Venus": [
+    [
+     "Go cold on love",
+     "Show warmth in one small act."
+    ]
+   ],
+   "Mars": [
+    [
+     "Push against a closed door",
+     "Wait, and try again next week."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Give up on hope",
+     "Keep the goal and change the timing."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Carry more than you can",
+     "Put one duty down."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Ignore tiredness",
+     "Rest before you need to."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Fear the boss",
+     "Ask for clear goals instead."
+    ]
+   ]
+  },
+  "Uranus": {
+   "Sun": [
+    [
+     "Change everything at once",
+     "Change one thing and see how it feels."
+    ]
+   ],
+   "Moon": [
+    [
+     "Run away from home",
+     "Take a day trip instead."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Decide on a sudden thought",
+     "Sleep on it."
+    ]
+   ],
+   "Venus": [
+    [
+     "Leave on an impulse",
+     "Talk it through first."
+    ]
+   ],
+   "Mars": [
+    [
+     "Take wild risks",
+     "Wear the helmet and check the brakes."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Gamble",
+     "Keep what you cannot lose."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Quit in a rush",
+     "Plan the change first."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Shock people for fun",
+     "Surprise them kindly."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Quit without a plan",
+     "Look for the next job first."
+    ]
+   ]
+  },
+  "Neptune": {
+   "Sun": [
+    [
+     "Drift all day",
+     "Set one small goal."
+    ]
+   ],
+   "Moon": [
+    [
+     "Drink to feel better",
+     "Make tea and go to bed early."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Believe every rumour",
+     "Check where it came from."
+    ]
+   ],
+   "Venus": [
+    [
+     "Put someone on a pedestal",
+     "See them as they are today."
+    ]
+   ],
+   "Mars": [
+    [
+     "Fight shadows",
+     "Ask what is real here."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Give away too much",
+     "Give what you can spare."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Escape your duties",
+     "Do the one task that cannot wait."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Lose yourself in others",
+     "Spend an hour on your own."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Hide at work",
+     "Say clearly what you want."
+    ]
+   ]
+  },
+  "Pluto": {
+   "Sun": [
+    [
+     "Try to control it all",
+     "Let one thing go its own way."
+    ]
+   ],
+   "Moon": [
+    [
+     "Dig up old wounds",
+     "Talk to someone you trust instead."
+    ]
+   ],
+   "Mercury": [
+    [
+     "Obsess over one thought",
+     "Write it down and close the notebook."
+    ]
+   ],
+   "Venus": [
+    [
+     "Get jealous",
+     "Ask, and do not accuse."
+    ]
+   ],
+   "Mars": [
+    [
+     "Fight for power",
+     "Ask what you really want."
+    ]
+   ],
+   "Jupiter": [
+    [
+     "Push your beliefs on others",
+     "Ask what they think first."
+    ]
+   ],
+   "Saturn": [
+    [
+     "Hold on to what is gone",
+     "Let the old plan go."
+    ]
+   ],
+   "Ascendant": [
+    [
+     "Control how others see you",
+     "Let them see you as you are."
+    ]
+   ],
+   "Midheaven": [
+    [
+     "Play power games",
+     "Be open about what you want."
+    ]
+   ]
+  }
+ },
+ "signs": {
+  "Aries": {
+   "do": [
+    "Start before you feel ready",
+    "Move fast on small things",
+    "Get some exercise"
+   ],
+   "dont": [
+    [
+     "Rush the details",
+     "Check the last step twice."
+    ],
+    [
+     "Pick a quarrel",
+     "Turn the energy into a workout."
+    ],
+    [
+     "Leave things half done",
+     "Finish one thing before you start the next."
+    ]
+   ]
+  },
+  "Taurus": {
+   "do": [
+    "Eat something good, slowly",
+    "Spend time outside",
+    "Finish what you started"
+   ],
+   "dont": [
+    [
+     "Rush yourself",
+     "Give each thing its own time."
+    ],
+    [
+     "Spend for comfort",
+     "Find a comfort that costs nothing."
+    ],
+    [
+     "Dig in your heels",
+     "Hear one other way to do it."
+    ]
+   ]
+  },
+  "Gemini": {
+   "do": [
+    "Talk to three people you like",
+    "Read something new",
+    "Get your errands done"
+   ],
+   "dont": [
+    [
+     "Do five things at once",
+     "Do two, and do them well."
+    ],
+    [
+     "Pass on a rumour",
+     "Talk about ideas instead of people."
+    ],
+    [
+     "Scroll for hours",
+     "Read one long article instead."
+    ]
+   ]
+  },
+  "Cancer": {
+   "do": [
+    "Stay close to home",
+    "Cook for someone",
+    "Call your family"
+   ],
+   "dont": [
+    [
+     "Take things too personally",
+     "Assume they meant well."
+    ],
+    [
+     "Hide in your shell",
+     "Let one person in."
+    ],
+    [
+     "Live in the past",
+     "Make one plan for next week."
+    ]
+   ]
+  },
+  "Leo": {
+   "do": [
+    "Wear something bright",
+    "Praise someone in public",
+    "Make something to show"
+   ],
+   "dont": [
+    [
+     "Wait for applause",
+     "Enjoy it for yourself."
+    ],
+    [
+     "Make it all about you",
+     "Ask someone about their day."
+    ],
+    [
+     "Hold back your warmth",
+     "Be the first to say hello."
+    ]
+   ]
+  },
+  "Virgo": {
+   "do": [
+    "Tidy one drawer",
+    "Make a list and keep to it",
+    "Look after your health"
+   ],
+   "dont": [
+    [
+     "Fix everyone else",
+     "Help only where you are asked."
+    ],
+    [
+     "Pick at small faults",
+     "Name one thing that is good enough."
+    ],
+    [
+     "Worry over small things",
+     "Write the worry down and do one task."
+    ]
+   ]
+  },
+  "Libra": {
+   "do": [
+    "Make peace with someone",
+    "Make your space beautiful",
+    "Meet a friend for coffee"
+   ],
+   "dont": [
+    [
+     "Try to please everyone",
+     "Choose what you want first."
+    ],
+    [
+     "Sit on the fence",
+     "Make a choice and stand by it."
+    ],
+    [
+     "Avoid a talk you need",
+     "Say it kindly, but say it."
+    ]
+   ]
+  },
+  "Scorpio": {
+   "do": [
+    "Go deep with one person",
+    "Clear out what you no longer need",
+    "Trust your gut"
+   ],
+   "dont": [
+    [
+     "Hold a grudge",
+     "Let one small thing go."
+    ],
+    [
+     "Read their messages",
+     "Ask them directly."
+    ],
+    [
+     "Keep score",
+     "Count what went well instead."
+    ]
+   ]
+  },
+  "Sagittarius": {
+   "do": [
+    "Plan an adventure",
+    "Learn something big",
+    "Say yes to something new"
+   ],
+   "dont": [
+    [
+     "Promise the moon",
+     "Promise one thing and keep it."
+    ],
+    [
+     "Preach",
+     "Ask a question instead."
+    ],
+    [
+     "Skip the details",
+     "Check the dates and the price."
+    ]
+   ]
+  },
+  "Capricorn": {
+   "do": [
+    "Do the hard task first",
+    "Make a plan for the month",
+    "Keep your word"
+   ],
+   "dont": [
+    [
+     "Work through every break",
+     "Stop for lunch, away from the desk."
+    ],
+    [
+     "Be cold to people",
+     "Add one warm word to your messages."
+    ],
+    [
+     "Judge yourself by output",
+     "Count what you learned too."
+    ]
+   ]
+  },
+  "Aquarius": {
+   "do": [
+    "Meet new people",
+    "Try a different way",
+    "Help a cause you believe in"
+   ],
+   "dont": [
+    [
+     "Shut people out",
+     "Answer one message from the heart."
+    ],
+    [
+     "Rebel for its own sake",
+     "Ask what you are for, not only against."
+    ],
+    [
+     "Stay in your head",
+     "Get out for a walk."
+    ]
+   ]
+  },
+  "Pisces": {
+   "do": [
+    "Rest and daydream",
+    "Listen to music",
+    "Be kind to a stranger"
+   ],
+   "dont": [
+    [
+     "Take on the mood of the room",
+     "Take a break on your own."
+    ],
+    [
+     "Escape into a screen",
+     "Go for a walk by water, or take a bath."
+    ],
+    [
+     "Say yes when you mean no",
+     "Say not today, kindly."
+    ]
+   ]
+  }
+ },
+ "moon": {
+  "Aries": "The Moon is in Aries, so the day runs quick and bold.",
+  "Taurus": "The Moon is in Taurus, so the day is slow, steady and fond of comfort.",
+  "Gemini": "The Moon is in Gemini, so the day is curious, chatty and quick to change.",
+  "Cancer": "The Moon is in Cancer, so the day is soft, private and close to home.",
+  "Leo": "The Moon is in Leo, so the day is warm, proud and playful.",
+  "Virgo": "The Moon is in Virgo, so the day likes order, care and useful work.",
+  "Libra": "The Moon is in Libra, so the day leans toward fairness, beauty and company.",
+  "Scorpio": "The Moon is in Scorpio, so the day runs deep, private and intense.",
+  "Sagittarius": "The Moon is in Sagittarius, so the day wants space, truth and something new.",
+  "Capricorn": "The Moon is in Capricorn, so the day is serious, patient and good for work.",
+  "Aquarius": "The Moon is in Aquarius, so the day is open, odd and friendly.",
+  "Pisces": "The Moon is in Pisces, so the day is soft, dreamy and kind."
+ }
+}

@@ -1,13 +1,13 @@
 name: Dependency advisories, licenses and sources
-# cargo-audit and cargo-deny on both Rust lock files, govulncheck on both Go
-# modules, npm audit on the frontend lock file. The Rust policies are deny.toml
-# and .cargo/audit.toml at the repository root. Runs when a lock file, a module
+# cargo-audit and cargo-deny on both Rust lock files, govulncheck on the Go
+# module. The policies are astro-charts/deny.toml, astro-charts/.cargo/audit.toml
+# and astro-charts/govulncheck-accepted.txt. Runs when a lock file, a module
 # file or a policy changes, and on demand.
 on:
   push:
-    paths: ['packages/platform-core/Cargo.lock', 'packages/platform-core/Cargo.toml', 'services/ephemeris/Cargo.lock', 'services/ephemeris/Cargo.toml', 'packages/social-store/go.mod', 'packages/social-store/go.sum', 'packages/go-primitives/go.mod', 'frontend/package.json', 'frontend/package-lock.json', 'deny.toml', '.cargo/audit.toml', '.github/workflows/supply-chain.yml']
+    paths: ['astro-charts/server-rust/Cargo.lock', 'astro-charts/server-rust/Cargo.toml', 'astro-charts/ephemeris-service/Cargo.lock', 'astro-charts/ephemeris-service/Cargo.toml', 'astro-charts/deny.toml', 'astro-charts/.cargo/audit.toml', 'astro-charts/govulncheck-accepted.txt', 'astro-charts/server-go/go.mod', 'astro-charts/server-go/go.sum', '.github/workflows/supply-chain.yml']
   pull_request:
-    paths: ['packages/platform-core/Cargo.lock', 'packages/platform-core/Cargo.toml', 'services/ephemeris/Cargo.lock', 'services/ephemeris/Cargo.toml', 'packages/social-store/go.mod', 'packages/social-store/go.sum', 'packages/go-primitives/go.mod', 'frontend/package.json', 'frontend/package-lock.json', 'deny.toml', '.cargo/audit.toml', '.github/workflows/supply-chain.yml']
+    paths: ['astro-charts/server-rust/Cargo.lock', 'astro-charts/server-rust/Cargo.toml', 'astro-charts/ephemeris-service/Cargo.lock', 'astro-charts/ephemeris-service/Cargo.toml', 'astro-charts/deny.toml', 'astro-charts/.cargo/audit.toml', 'astro-charts/govulncheck-accepted.txt', 'astro-charts/server-go/go.mod', 'astro-charts/server-go/go.sum', '.github/workflows/supply-chain.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,8 +15,11 @@ jobs:
   supply-chain:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: astro-charts
     # Each tool is a release at least two weeks old that builds with the
-    # toolchains below.
+    # toolchains below; cargo-deny 0.21 was too new, 0.22 needs Rust 1.95.
     env:
       CARGO_AUDIT_VERSION: 0.23.0
       CARGO_DENY_VERSION: 0.20.2
@@ -26,13 +29,13 @@ jobs:
         with:
           persist-credentials: false
       - run: rustup toolchain install 1.94.1 --profile minimal && rustup default 1.94.1
-      # The Go the modules declare, so the standard library is checked at the
+      # The Go the module declares, so the standard library is checked at the
       # version CI tests with.
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
         id: go
         with:
-          go-version-file: packages/social-store/go.mod
-          cache-dependency-path: packages/social-store/go.sum
+          go-version-file: astro-charts/server-go/go.mod
+          cache-dependency-path: astro-charts/server-go/go.sum
       - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         id: tools
         with:
@@ -47,42 +50,31 @@ jobs:
       - run: echo ~/supply-chain-tools/bin >> "$GITHUB_PATH"
       - name: cargo-audit (whole lock files)
         run: |
-          cargo audit --file packages/platform-core/Cargo.lock
-          cargo audit --file services/ephemeris/Cargo.lock
+          cargo audit --file server-rust/Cargo.lock
+          cargo audit --file ephemeris-service/Cargo.lock
       # One deny.toml serves both crates, so each run silences the notes about
-      # allowed licenses, license exceptions and ignored advisories that do not
-      # occur in that crate's graph.
+      # entries that only concern the other crate.
       - name: cargo-deny (advisories, bans, licenses, sources)
         run: |
-          cargo deny --manifest-path packages/platform-core/Cargo.toml --config deny.toml --locked check -A license-not-encountered -A license-exception-not-encountered
-          cargo deny --manifest-path services/ephemeris/Cargo.toml --config deny.toml --locked check -A advisory-not-detected -A license-not-encountered -A license-exception-not-encountered
-      # Fails on any vulnerability whose code a module calls.
-      - name: govulncheck (social-store)
-        working-directory: packages/social-store
-        run: govulncheck ./...
-      - name: govulncheck (go-primitives)
-        working-directory: packages/go-primitives
-        run: govulncheck ./...
-  npm:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    defaults:
-      run:
-        working-directory: frontend
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
-        with:
-          node-version: '22'
-          cache: npm
-          cache-dependency-path: frontend/package-lock.json
-      # Exactly the locked packages, and none of their install scripts.
-      - run: npm ci --ignore-scripts
-      # Fails on any published advisory against a locked package, whatever its
-      # severity, development tools included.
-      - run: npm audit
-      # Every installed package's registry signature must verify, and so must
-      # its provenance attestation where it has one.
-      - run: npm audit signatures
+          cargo deny --manifest-path server-rust/Cargo.toml --config deny.toml --locked check -A license-exception-not-encountered
+          cargo deny --manifest-path ephemeris-service/Cargo.toml --config deny.toml --locked check -A advisory-not-detected -A license-not-encountered -A license-exception-not-encountered
+      - name: govulncheck (server-go)
+        working-directory: astro-charts/server-go
+        env:
+          GOWORK: 'off'
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          govulncheck -format json ./... > "$RUNNER_TEMP/govulncheck.json"
+          # IDs of vulnerabilities whose vulnerable code server-go calls.
+          jq -r 'select(.finding.trace[0].function != null) | .finding.osv' "$RUNNER_TEMP/govulncheck.json" | sort -u > "$RUNNER_TEMP/called.txt"
+          { grep -oE '^GO-[0-9]{4}-[0-9]+' ../govulncheck-accepted.txt || true; } | sort -u > "$RUNNER_TEMP/accepted.txt"
+          echo "$(wc -l < "$RUNNER_TEMP/called.txt") called vulnerabilities, $(wc -l < "$RUNNER_TEMP/accepted.txt") accepted in govulncheck-accepted.txt"
+          if comm -13 "$RUNNER_TEMP/called.txt" "$RUNNER_TEMP/accepted.txt" | grep .; then
+            echo "::notice::The accepted IDs above are no longer reported; delete them from astro-charts/govulncheck-accepted.txt"
+          fi
+          if comm -23 "$RUNNER_TEMP/called.txt" "$RUNNER_TEMP/accepted.txt" | grep .; then
+            echo "::error::server-go calls the vulnerable code of the IDs above; update the module, or add the ID with its reason"
+            govulncheck ./... || true
+            exit 1
+          fi

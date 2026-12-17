@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /calendar
+Disallow: /wellbeing
+Disallow: /clanker
+Disallow: /manual-trade
+
+Sitemap: https://astradia.xyz/sitemap.xml

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<title>Astrolabe</title>
+<g fill="none" stroke-linecap="round">
+<circle cx="200" cy="200" r="172" stroke="#000000" stroke-width="15"></circle>
+<circle cx="200" cy="200" r="172" stroke="#FFFFFF" stroke-width="10"></circle>
+<circle cx="200" cy="200" r="150" stroke="#000000" stroke-width="13"></circle>
+<circle cx="200" cy="200" r="150" stroke="#FFFFFF" stroke-width="8"></circle>
+<path stroke="#000000" stroke-width="12" d="M350,200H372 M329.9,275L348.9,286 M275,329.9L286,348.9 M200,350V372 M125,329.9L114,348.9 M70.1,275L51.1,286 M50,200H28 M70.1,125L51.1,114 M125,70.1L114,51.1 M200,50V28 M275,70.1L286,51.1 M329.9,125L348.9,114"></path>
+<path stroke="#FFFFFF" stroke-width="7" d="M350,200H372 M329.9,275L348.9,286 M275,329.9L286,348.9 M200,350V372 M125,329.9L114,348.9 M70.1,275L51.1,286 M50,200H28 M70.1,125L51.1,114 M125,70.1L114,51.1 M200,50V28 M275,70.1L286,51.1 M329.9,125L348.9,114"></path>
+<path stroke="#000000" stroke-width="13" d="M50,200H350 M200,50V350"></path>
+<path stroke="#FFFFFF" stroke-width="8" d="M50,200H350 M200,50V350"></path>
+<circle cx="200" cy="140" r="62" stroke="#000000" stroke-width="13"></circle>
+<circle cx="200" cy="140" r="62" stroke="#FFFFFF" stroke-width="8"></circle>
+<path stroke="#000000" stroke-width="13" d="M96,304L304,96"></path>
+<path stroke="#FFFFFF" stroke-width="8" d="M96,304L304,96"></path>
+</g>
+<g stroke="#000000" stroke-width="3" fill="#FFFFFF">
+<circle cx="200" cy="200" r="15"></circle>
+<circle cx="200" cy="78" r="10"></circle>
+<circle cx="304" cy="96" r="10"></circle>
+<circle cx="96" cy="304" r="10"></circle>
+</g>
+</svg>

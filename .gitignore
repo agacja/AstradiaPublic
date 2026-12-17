@@ -3,6 +3,8 @@ dist/
 target/
 .env
 .env.*
+!.env.example
+!.env.mock
 *.log
 *.tsbuildinfo
 .DS_Store

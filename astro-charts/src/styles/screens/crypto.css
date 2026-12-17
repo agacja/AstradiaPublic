@@ -1,0 +1,140 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Crypto Charts screen — prefix cc-
+   Values from tabs_reference/Crypto Charts - Astradia.dc.html.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Asset tiles ─────────────────────────────────────────────────────────── */
+.cc-tile {
+  display: flex; flex-direction: column; gap: 8px; padding: 14px; text-align: left; width: 100%;
+  border: 1px solid rgba(124, 131, 242, 0.4); border-radius: 10px;
+  background: var(--ad-card); box-shadow: var(--ad-card-shadow); font-family: var(--ad-font);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cc-tile:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(99, 102, 241, 0.25); border-color: rgba(124, 131, 242, 0.4); }
+.cc-tile-top { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.cc-tile-sym { font-family: var(--ad-serif); font-size: 14px; font-weight: 700; letter-spacing: 0.05em; color: var(--ad-ink); }
+.cc-tile-name { font-size: 12px; color: var(--ad-muted); }
+.cc-tile-sun { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: 0.03em; color: var(--ad-brand-3); }
+.cc-tile-price { font-family: var(--ad-mono); font-size: 13px; color: var(--ad-muted); }
+.cc-tile.selected { border-color: transparent; background: var(--ad-grad); box-shadow: var(--ad-grad-shadow); }
+.cc-tile.selected .cc-tile-name, .cc-tile.selected .cc-tile-price { color: rgba(255, 255, 255, 0.8); }
+
+/* ─── Price + outlook row ─────────────────────────────────────────────────── */
+.cc-price-row { display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; align-items: stretch; }
+.cc-price-row > * { min-width: 0; }
+@media (max-width: 900px) { .cc-price-row { grid-template-columns: 1fr; } }
+
+/* ─── Genesis card ────────────────────────────────────────────────────────── */
+.cc-genesis-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .cc-genesis-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .cc-genesis-grid { grid-template-columns: 1fr; } }
+.cc-genesis-label { font-size: 12px; font-weight: 500; color: var(--ad-muted); margin-bottom: 4px; }
+.cc-genesis-value { font-family: var(--ad-serif); font-size: 13px; font-weight: 600; color: var(--ad-ink); overflow-wrap: anywhere; }
+.cc-genesis-value.mono { font-family: var(--ad-mono); }
+
+/* ─── Chart interpretation card ───────────────────────────────────────────── */
+.cc-interp { display: flex; flex-direction: column; gap: 14px; }
+.cc-interp-head { display: flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; color: var(--ad-brand-3); margin-bottom: 4px; }
+.cc-interp-head svg { flex-shrink: 0; }
+.cc-interp-head.spaced { margin-bottom: 8px; }
+.cc-interp p { font-size: 13.5px; color: var(--ad-ink-soft); line-height: 1.6; margin: 0; text-wrap: pretty; }
+.cc-interp .astr-money-houses { gap: 12px; }
+.cc-interp .astr-money-house { padding: 12px; }
+.cc-interp .astr-mh-label { font-family: var(--ad-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.02em; }
+.cc-interp .astr-mh-sign { font-size: 14px; text-transform: none; letter-spacing: 0; }
+.cc-interp .astr-mh-planets { font-size: 12px; }
+.cc-interp .astr-money-house { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.cc-interp .astr-money-house:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(99, 102, 241, 0.2); border-color: #a5b4fc; }
+
+/* ─── Collapsible cards (Fibonacci) ───────────────────────────────────────── */
+.cc-collapse-card { padding: 0; overflow: hidden; }
+.cc-collapse-head {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 14px 16px;
+  background: transparent; border: none; text-align: left; color: inherit; font-family: inherit;
+}
+.cc-collapse-head:hover { background: rgba(199, 210, 254, 0.2); }
+.cc-collapse-head .astr-card-title { margin: 0; }
+.cc-collapse-head .astr-collapse-chevron { margin-left: auto; }
+.cc-collapse-body { padding: 2px 16px 16px; }
+
+.cc-fib-sig {
+  display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 6px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.04em; flex-shrink: 0; white-space: nowrap;
+}
+.cc-fib-sig--bullish { color: var(--ad-bullish); background: rgba(27, 99, 218, 0.12); }
+.cc-fib-sig--bearish { color: var(--ad-bearish); background: rgba(218, 27, 27, 0.1); }
+.cc-fib-sig--neutral { color: var(--ad-neutral); background: rgba(89, 89, 155, 0.12); }
+.cc-fib-desc { font-size: 13px; color: var(--ad-muted); margin: 0 0 14px; }
+.cc-confluence {
+  display: flex; align-items: center; gap: 8px; padding: 9px 12px; margin-bottom: 14px;
+  border: 1px solid rgba(41, 30, 215, 0.35); border-radius: 8px; background: rgba(41, 30, 215, 0.08);
+  font-size: 13px; font-weight: 600; color: #291ed7;
+}
+.cc-confluence svg { flex-shrink: 0; }
+.cc-insight {
+  border: 1px solid var(--ad-brand-border); border-radius: 8px;
+  background: var(--ad-tile-solid); padding: 12px 14px; margin-bottom: 14px;
+}
+.cc-insight-label { font-size: 12px; font-weight: 600; color: var(--ad-brand-3); margin-bottom: 4px; }
+.cc-insight p { font-size: 13px; color: var(--ad-ink-soft); line-height: 1.6; margin: 0; font-style: italic; text-wrap: pretty; }
+/* Minor label only — Fibonacci sub-section titles use .astr-subhead (+ .cc-subhead for the 8px gap below). */
+.cc-label { font-size: 12px; font-weight: 500; color: var(--ad-muted); margin-bottom: 8px; }
+.cc-subhead { margin-bottom: 8px; }
+
+.cc-fib-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+@media (max-width: 900px) { .cc-fib-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .cc-fib-grid { grid-template-columns: 1fr; } }
+.cc-fib-tile { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cc-pair { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; font-family: var(--ad-serif); font-size: 13px; font-weight: 600; color: var(--ad-ink); }
+.cc-pair .cc-arrow { color: var(--ad-brand-2); font-family: var(--ad-font); }
+.cc-fib-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.cc-fib-orb { font-family: var(--ad-mono); font-size: 11px; color: var(--ad-muted); }
+.cc-fib-dir { font-size: 11.5px; font-weight: 600; letter-spacing: 0.03em; }
+.cc-fib-dir--exact { color: #291ed7; }
+.cc-fib-dir--approaching { color: var(--ad-bullish); }
+.cc-fib-dir--separating { color: var(--ad-muted); }
+.cc-fib-tile p { font-size: 12px; color: var(--ad-nav); line-height: 1.5; margin: 0; }
+
+.cc-rows { display: flex; flex-direction: column; margin-bottom: 14px; }
+.cc-row { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--ad-line-soft); flex-wrap: wrap; }
+.cc-row-right { margin-left: auto; font-family: var(--ad-mono); font-size: 11.5px; color: var(--ad-muted); white-space: nowrap; }
+.cc-date-row { padding: 8px 0; }
+.cc-date { font-family: var(--ad-mono); font-size: 12px; font-weight: 600; color: var(--ad-ink); width: 76px; flex-shrink: 0; }
+.cc-date-desc { font-size: 13px; color: var(--ad-ink-soft); }
+.cc-imp { margin-left: auto; font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; border-radius: 5px; padding: 2px 8px; flex-shrink: 0; }
+.cc-imp--high { color: #291ed7; background: rgba(41, 30, 215, 0.12); }
+.cc-imp--medium { color: var(--ad-brand-2); background: rgba(91, 99, 232, 0.12); }
+.cc-imp--low { color: var(--ad-muted); background: rgba(89, 89, 155, 0.12); }
+
+/* Research & accuracy sub-card */
+.cc-research { overflow: hidden; padding: 0; }
+.cc-research-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 11px 14px;
+  background: transparent; border: none; text-align: left;
+  font-family: var(--ad-serif); font-size: 13px; font-weight: 600; letter-spacing: 0.03em; color: var(--ad-ink);
+}
+.cc-research-head:hover { background: rgba(199, 210, 254, 0.25); }
+.cc-research-body { border-top: 1px solid var(--ad-tile-border); padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+.cc-research-body > p { font-size: 13px; color: var(--ad-ink-soft); line-height: 1.6; margin: 0; }
+.cc-research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 560px) { .cc-research-grid { grid-template-columns: 1fr; } }
+.cc-research-tile { border: 1px solid var(--ad-tile-border); border-radius: 8px; padding: 12px; min-width: 0; }
+.cc-research-tile h6 { font-family: var(--ad-font); font-size: 12px; font-weight: 600; color: var(--ad-brand-3); margin: 0 0 8px; }
+.cc-research-tile p, .cc-research-tile li { font-size: 12px; color: var(--ad-nav); line-height: 1.6; margin: 0; }
+.cc-research-tile ul, .cc-research-tile ol { margin: 0; padding-left: 16px; }
+.cc-research-tile p + ul, .cc-research-tile p + ol { margin-top: 6px; }
+.cc-research-tile strong { color: var(--ad-ink); }
+.cc-accuracy { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.cc-accuracy .astr-meter { flex: 1; }
+.cc-accuracy .astr-meter > div { opacity: 1; background: linear-gradient(90deg, #9aa4f6, #5b63e8); }
+.cc-accuracy .astr-mono { font-size: 12px; font-weight: 600; color: var(--ad-ink); }
+.cc-weights { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--ad-nav); }
+.cc-weights > div { display: flex; justify-content: space-between; gap: 8px; }
+.cc-weights .astr-mono { color: var(--ad-ink); }
+.cc-weights > div.highlight { color: var(--ad-brand-3); font-weight: 600; }
+.cc-weights > div.highlight .astr-mono { color: var(--ad-brand-3); }
+.cc-research-foot { font-size: 11.5px; color: var(--ad-muted); font-style: italic; margin: 0; }
+
+/* Chevron rotation for the cc- collapsible heads (mirrors .astr-collapse-head) */
+.cc-collapse-head[aria-expanded="true"] .astr-collapse-chevron,
+.cc-research-head[aria-expanded="true"] .astr-collapse-chevron { transform: rotate(180deg); }

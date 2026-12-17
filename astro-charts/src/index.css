@@ -1,0 +1,165 @@
+/* ── Tailwind v4 — utilities ONLY, no preflight ───────────────────────────────
+ * This app is styled by 23k+ lines of hand-written CSS in App.css. Tailwind's
+ * preflight is a global reset: the default `@import "tailwindcss"` would flatten
+ * every existing button, input and heading — which is exactly why an earlier
+ * attempt set `corePlugins.preflight: false` and then gave up entirely.
+ *
+ * v4 lets us import layers selectively, so we take the theme (design tokens) and
+ * the utilities and leave `preflight.css` out. Result: `className="flex gap-2"`
+ * works everywhere, and not one existing style is touched. Utilities sit in a
+ * later cascade layer than App.css, so they win over legacy rules without
+ * needing !important — which is what makes fixes like the 970px orderbook
+ * override tractable from now on.
+ */
+/* CASCADE ORDER — this is the load-bearing line.
+ *
+ * CSS rule that bit us: UNLAYERED css beats css in ANY @layer. App.css was
+ * unlayered, so it silently overrode every Tailwind utility (a bg-violet-600
+ * button rendered white). Pulling App.css into a `legacy` layer BELOW
+ * `utilities` inverts that: utilities now win, no !important needed, and each
+ * component can be migrated to Tailwind without fighting 23k lines of CSS.
+ */
+/* Two sources used to outrank every Tailwind utility:
+ *   1. App.css — unlayered, 23k lines.
+ *   2. @account-kit/react/styles.css — a full UNLAYERED Tailwind v3 preflight
+ *      (1900 lines, zero @layer), pulled in by a JS import in main.tsx. Its
+ *      `*{border-color:#e5e7eb}` killed all 69 border-<color> utilities (every
+ *      panel got a grey hairline, not an indigo one) and its heading reset
+ *      shrank `.logo h1` from 2.8rem to 16px.
+ *
+ * Both are now pinned to layers. USE TAILWIND'S OWN LAYER NAMES (base /
+ * components) — do NOT invent names like `vendor` or `legacy`: our own
+ * `@layer a, b, c;` order statement gets dropped by the bundler, and any layer
+ * it does not declare is appended AFTER `utilities`, which silently re-inverts
+ * the cascade. Tailwind's own `@layer theme,base,components,utilities;`
+ * statement does survive, so borrowing its names is what actually holds.
+ *
+ * Effective order: theme < base(account-kit) < components(App.css) < utilities.
+ * Verify after any change:  a bare `border border-indigo-200` div must compute
+ * to indigo, not rgb(229,231,235). */
+@layer theme, base, components, utilities;
+@import '@account-kit/react/styles.css' layer(base);
+@import 'tailwindcss/theme.css' layer(theme);
+@import './App.css' layer(components);
+/* Astradia design language (shell + primitives). Same layer, imported AFTER
+ * App.css so it wins ties against the legacy rules; utilities still win. */
+@import './styles/astradia.css' layer(components);
+/* REDESIGN: the redesigned app's own rules (shell reset, focus, scrollbars,
+ * reduced motion). Last in the components layer, so it wins ties against
+ * App.css and astradia.css; Tailwind utilities still win over all three. */
+@import './redesign/redesign.css' layer(components);
+/* Tailwind reads ONLY the page's own files for class names: index.html and
+ * src/. Left to find its sources by itself it reads every file in the project,
+ * the server's code and the research data in scripts/ included, and anything
+ * there that looks like a class name becomes a rule in the page's stylesheet.
+ * The dev server also lists every file Tailwind read as a dependency of this
+ * stylesheet, and the bundle boundary in vite.config.ts refuses the private
+ * ones, so `npm run dev` answered 500 for this file and the page stayed blank.
+ * Markup kept anywhere else needs its own @source line here. */
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@source "../index.html";
+@source "../src";
+
+/* ── REDESIGN design tokens ──────────────────────────────────────────────────
+ * One palette for the whole app (see REDESIGN.md):
+ *   violet  = the brand and the user's own chart, selection, links
+ *   gold    = the contrast colour: light, what flows, what is up, today
+ *   rose    = what is tested, what is down, pressure
+ *   night   = the sky panels (today's weather, live data)
+ * Every pair below was checked for contrast (text >= 4.5:1 on its surface).
+ * The legacy names (surface, card, brand, up, down, ink-*) keep working and
+ * now point at the new values, so screens not yet redesigned stay coherent. */
+@theme {
+  --color-paper: #f4f2fb;
+  --color-vellum: #fdfcff;
+  --color-mist: #ebe7f7;
+  --color-haze: #e2ddf4;
+  --color-line: #e6e0f5;
+  --color-line-strong: #d6cdf1;
+
+  --color-ink: #1f1a3d;
+  --color-ink-soft: #2f2856;
+  --color-ink-2: #4a4468;
+  --color-ink-muted: #6a6490;
+
+  --color-violet: #5646d1;
+  --color-violet-deep: #3a2ca6;
+  --color-violet-ink: #4c3fc0;
+  --color-violet-soft: #ece8fd;
+  --color-violet-wash: #f5f3fd;
+
+  --color-gold: #c08a12;
+  --color-gold-ring: #b8800d;
+  --color-gold-ink: #8a5a00;
+  --color-gold-soft: #fbf1d8;
+  --color-gold-bright: #f2c14e;
+
+  --color-rose: #c8455a;
+  --color-rose-ink: #a8344a;
+  --color-rose-soft: #fbe6ea;
+  --color-rose-bright: #ff9aaa;
+
+  --color-night: #1b1533;
+  --color-night-2: #261e45;
+  --color-night-3: #31285a;
+  --color-night-line: #3f3573;
+  --color-night-ink: #f3effc;
+  --color-night-ink-2: #d3cbec;
+  --color-night-muted: #a99fd0;
+
+  /* legacy names, new values */
+  --color-surface: #f4f2fb;
+  --color-surface-2: #ebe7f7;
+  --color-card: #fdfcff;
+  --color-brand: #5646d1;
+  --color-up: #8a5a00;
+  --color-down: #a8344a;
+
+  --font-display: 'Bona Nova', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-hebrew: 'Frank Ruhl Libre', 'Times New Roman', serif;
+  --font-han: 'Noto Serif SC', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --font-symbols: 'Noto Sans Symbols', 'Apple Symbols', 'Segoe UI Symbol', sans-serif;
+
+  --radius-control: 12px;
+  --radius-card: 24px;
+  --radius-panel: 32px;
+
+  --shadow-pop: 0 18px 32px -22px rgb(31 26 61 / 0.55), 0 2px 6px -3px rgb(31 26 61 / 0.12);
+
+  --animate-skeleton: skeleton 1.6s ease-in-out infinite;
+  @keyframes skeleton {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
+  }
+}
+
+/* MUST stay inside @layer base. Unlayered, this `*` reset outranks every layer,
+ * so `padding:0` silently beat EVERY Tailwind spacing utility — p-4, px-6, m-4
+ * all computed to 0px (only `gap` survived, as it isn't reset here). That is
+ * what made the Tailwind layouts collapse flush against the viewport edge.
+ * In `base` it still resets the browser defaults, but App.css (components) and
+ * the utilities layer both win over it, which is what we want.
+ * Verify after any change:  a bare `p-4` div must compute to padding 16px. */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', system-ui, -apple-system, 'Apple Symbols', 'Segoe UI Symbol', 'Noto Sans Symbols', sans-serif;
+  font-variant-emoji: text;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

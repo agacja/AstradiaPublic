@@ -1,4 +1,4 @@
-name: Public workspace checks
+name: Public source checks
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -21,13 +21,38 @@ jobs:
           curl --fail --silent --show-error --location --remote-name https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt
           sha256sum --check --ignore-missing gitleaks_8.30.1_checksums.txt
           tar -xzf gitleaks_8.30.1_linux_x64.tar.gz
-          ./gitleaks git --redact "$GITHUB_WORKSPACE"
-  frontend:
+          ./gitleaks git --redact --config "$GITHUB_WORKSPACE/.gitleaks.toml" "$GITHUB_WORKSPACE"
+  # The web client, the API, the social service and the astronomy service, as
+  # they are published: the withheld parts are stubs, and everything else is
+  # built and tested as the product's own CI does it.
+  verify:
     needs: boundary
     runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: postgres
+        ports: ['5433:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     defaults:
       run:
-        working-directory: frontend
+        working-directory: astro-charts
+    env:
+      # CI needs checks and test results, not debug symbols or incremental caches.
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_PROFILE_TEST_DEBUG: '0'
+      CARGO_INCREMENTAL: '0'
+      EPHEMERIS_SERVICE_URL: http://127.0.0.1:8091
+      EPHEMERIS_SERVICE_SECRET: local-fixture-secret-not-for-production-2026
+      EPHEMERIS_ALLOW_LOOPBACK: 'true'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -36,85 +61,48 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-          cache-dependency-path: frontend/package-lock.json
+          cache-dependency-path: astro-charts/package-lock.json
+      - run: rustup toolchain install 1.94.1 --profile minimal --component clippy,rustfmt && rustup default 1.94.1
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        with:
+          go-version-file: astro-charts/server-go/go.mod
+          cache-dependency-path: astro-charts/server-go/go.sum
       - run: npm ci --ignore-scripts
-      - run: npm test
-      - run: npm run build
-  social:
-    needs: boundary
-    runs-on: ubuntu-24.04
-    services:
-      postgres:
-        image: postgres:16
+      - name: Provision disposable test schema
+        run: psql postgres://postgres:local-test-only@127.0.0.1:5433/postgres -v ON_ERROR_STOP=1 -f server-rust/schema/legacy.sql
+      - name: Verify the API through the astronomy service
         env:
-          POSTGRES_USER: postgres
-          POSTGRES_PASSWORD: local-test-only
-          POSTGRES_DB: postgres
-        ports: ['55443:5432']
-        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        with:
-          persist-credentials: false
-      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
-        with:
-          go-version-file: packages/social-store/go.mod
-          cache-dependency-path: packages/social-store/go.sum
-      - run: test -z "$(gofmt -l .)"
-        working-directory: packages/social-store
-      - run: go vet ./...
-        working-directory: packages/social-store
-      - run: go test -race ./...
-        working-directory: packages/social-store
+          PLATFORM_TEST_DATABASE_URL: postgres://postgres:local-test-only@127.0.0.1:5433/postgres
+          NOWPAYMENTS_IPN_SECRET: local-ci-webhook-secret-not-for-production
+        run: |
+          set -euo pipefail
+          cargo build --locked --manifest-path ephemeris-service/Cargo.toml
+          ephemeris-service/target/debug/astradia-ephemeris > /tmp/ephemeris.log 2>&1 &
+          ephemeris_pid=$!
+          trap 'kill "$ephemeris_pid" || true' EXIT
+          for attempt in {1..30}; do if curl --silent --fail http://127.0.0.1:8091/health >/dev/null; then break; fi; sleep 0.2; done
+          cargo fmt --manifest-path server-rust/Cargo.toml --check
+          cargo fmt --manifest-path ephemeris-service/Cargo.toml --check
+          cargo test --locked --manifest-path server-rust/Cargo.toml
+          cargo clippy --locked --manifest-path server-rust/Cargo.toml --all-targets -- -D warnings
+          cargo clippy --locked --manifest-path ephemeris-service/Cargo.toml --all-targets -- -D warnings
+      - name: Smoke-test the astronomy service and its source archive
+        working-directory: .
+        run: python3 scripts/smoke-ephemeris.py
+      - name: Web client tests
+        run: node --import ./node_modules/tsx/dist/loader.mjs --test scripts/free-tier.test.ts scripts/class-names.test.ts scripts/birth-form.test.ts scripts/natal-reading.test.ts scripts/birth-timezone.test.ts scripts/sign-in-trace.test.ts scripts/briefing-response.test.ts scripts/candle-message.test.ts scripts/astromap-geo.test.ts scripts/astromap-zones.test.ts scripts/astromap-aspects.test.ts scripts/astromap-carry.test.ts scripts/astromap-lines.test.ts scripts/astromap-here.test.ts scripts/tarot.test.ts scripts/payment-access-watch.test.ts scripts/public-curves.test.ts scripts/bot-strategy-save.test.ts scripts/signal-strength.test.ts scripts/day-line.test.ts scripts/chart-challenge.test.ts scripts/day-outlook.test.ts scripts/landing-doors.test.ts scripts/compare.test.ts scripts/compare-depth.test.ts scripts/found-pages.test.ts scripts/plans.test.ts scripts/reconnect-delay.test.ts scripts/stop-bot-keeps-key.test.ts scripts/order-attempt.test.ts scripts/retry-read.test.ts scripts/bot-status-view.test.ts scripts/social-prefs.test.ts scripts/own-value.test.ts scripts/screen-error-boundary.test.ts scripts/session-refresh.test.ts scripts/transfer-amount.test.ts scripts/friends-list-shape.test.ts scripts/positions-view.test.ts scripts/balance-text.test.ts scripts/action-outcome.test.ts scripts/coin-switch.test.ts scripts/wall-post.test.ts scripts/houses.test.ts
+      - name: Verify Go social service
+        working-directory: astro-charts/server-go
         env:
-          PLATFORM_TEST_DATABASE_URL: postgres://postgres:local-test-only@127.0.0.1:55443/postgres
-  astronomy:
-    needs: boundary
-    runs-on: ubuntu-24.04
-    env:
-      CARGO_PROFILE_DEV_DEBUG: '0'
-      CARGO_INCREMENTAL: '0'
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        with:
-          persist-credentials: false
-      - run: rustup toolchain install 1.94.1 --profile minimal --component clippy,rustfmt && rustup default 1.94.1
-      - run: cargo fmt --manifest-path services/ephemeris/Cargo.toml --check
-      - run: cargo build --locked --manifest-path services/ephemeris/Cargo.toml
-      - run: cargo clippy --locked --manifest-path services/ephemeris/Cargo.toml --all-targets -- -D warnings
-      - run: python3 scripts/smoke-ephemeris.py
-  go-primitives:
-    needs: boundary
-    runs-on: ubuntu-24.04
-    defaults:
-      run:
-        working-directory: packages/go-primitives
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        with:
-          persist-credentials: false
-      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
-        with:
-          go-version-file: packages/go-primitives/go.mod
-          cache: false
-      - run: test -z "$(gofmt -l .)"
-      - run: go vet ./...
-      - run: go test -race ./...
-  platform-core:
-    needs: boundary
-    runs-on: ubuntu-24.04
-    env:
-      CARGO_PROFILE_DEV_DEBUG: '0'
-      CARGO_PROFILE_TEST_DEBUG: '0'
-      CARGO_INCREMENTAL: '0'
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        with:
-          persist-credentials: false
-      - run: rustup toolchain install 1.94.1 --profile minimal --component clippy,rustfmt && rustup default 1.94.1
-      - run: cargo fmt --manifest-path packages/platform-core/Cargo.toml --check
-      - run: cargo clippy --locked --manifest-path packages/platform-core/Cargo.toml --all-targets -- -D warnings
-      # Library code is held to more than its tests are: no integer cast that
-      # can lose or wrap a value, and no string cut at a byte index.
-      - run: cargo clippy --locked --manifest-path packages/platform-core/Cargo.toml --lib -- -D warnings -D clippy::cast_possible_truncation -D clippy::cast_sign_loss -D clippy::cast_possible_wrap -D clippy::string_slice
-      - run: cargo test --locked --manifest-path packages/platform-core/Cargo.toml
+          GOWORK: 'off'
+          PLATFORM_TEST_DATABASE_URL: postgres://postgres:local-test-only@127.0.0.1:5433/postgres
+        run: |
+          set -euo pipefail
+          test -z "$(gofmt -l .)"
+          go vet ./...
+          go test -race ./...
+      - name: Verify production build
+        env:
+          # The wallet SDK bundle exceeds Node's default 2 GiB heap in CI.
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: npm run build

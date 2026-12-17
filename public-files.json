@@ -2,11 +2,8 @@
   "version": 1,
   "purpose": "Explicitly reviewed public files; updates require source and disclosure review.",
   "files": {
-    ".cargo/audit.toml": {
-      "sha256": "de7de39b41bbc4ba5e2a1627bc867164ab523e33bccf6ad5410f81d39fd04648"
-    },
     ".gitattributes": {
-      "sha256": "c25502148c64629ec29fb24f3bbba164abfe227296f091174cfcc49f741bd16b"
+      "sha256": "807b5fabb90425cf56ea5b27068a4a5e31837e749fe801f6c78f33d9e9b17649"
     },
     ".githooks/pre-push": {
       "sha256": "3c2f56ae1463addd446cdaddc80982359de8a42f3d5d579c0d8efef2e8f63a81"
@@ -15,409 +12,1936 @@
       "sha256": "c381497584000d70d052806cdd0ae92786c751feaae6191bb01e18fcad1a75c7"
     },
     ".github/workflows/checks.yml": {
-      "sha256": "fa03729a91633b174e69b2a04ac751905470ee1cf97e8626d04652130a8a5690"
+      "sha256": "23a801e3aa1108a12576b23153661c139c6c3a577b330a34377598f13670b425"
     },
     ".github/workflows/supply-chain.yml": {
-      "sha256": "e75feeaec5ff572a93a33399dfc766753aeb66edfbeef31c4ed63e44c88aeacd"
+      "sha256": "70dd102d60aebc23dcd6e8d2e92e357c4bc2eb06cfa7ebac01ffcd5c0cc34345"
     },
     ".gitignore": {
-      "sha256": "2084f1147fb0a466de89ad773d0d25d7e92b63a17a3a9be223b0288543fc16d6"
+      "sha256": "b308c9afa8e3697290da4b670f72743e96ad21594ac35c249996ca9fcf8c67a3"
+    },
+    ".gitleaks.toml": {
+      "sha256": "bfb965831477fa58d977c03ee6f9121db8bbf5492185a4a7d1932ba6ed9a410d"
     },
     "CONTRIBUTING.md": {
       "sha256": "df3347dee9748642afab39edf06a2b0fa22a1f8616f1fe4243c7daca7aadc220"
     },
     "COPYRIGHT.md": {
-      "sha256": "ae19ea595b8adff64b3f993e375c48b2b0b0448f5afaa1fc817498651b317dc9"
+      "sha256": "b5a4c7336e661a1dc98dd8632fd30a50fc90ae8976f06502a535a7096f5d82c8"
     },
     "README.md": {
-      "sha256": "87437699fd347642de1ff7f5107a581a2803a7ff6e720a032176330172e29b2c"
+      "sha256": "7f7949705e6e4bbe76db440ac1e073ac781d4fb55dcb92bf00990bceedb61ce4"
     },
     "SECURITY.md": {
       "sha256": "b097fabf350f2b99d6f7df3f30f8e248fbc6bbbaf6447873566b6a67c3d795fd"
     },
-    "contracts/signal-summary.schema.json": {
-      "sha256": "078f48cf27e0835240f28fb004e8a1889e78d6456c4ac0968bce23d37993b956"
+    "astro-charts/.cargo/audit.toml": {
+      "sha256": "ba2712f9cbe5fb4cdd2ff661c5d4ccd55d0644da17906dd67c33a62473b1b14b"
     },
-    "deny.toml": {
-      "sha256": "8e8751a05789e3e276cd9ec04fc19918e3efbb347cbb808eaecf8129838cec87"
+    "astro-charts/.dockerignore": {
+      "sha256": "332d271254fd4b82791cbd0a1bf5dca2a649ebf31fa5e57ff1ce7296a5dc1134"
+    },
+    "astro-charts/.env.example": {
+      "sha256": "6f08d5ac8ebfccce17db44eb03c77abfedbbc4f2ce3d590d5f159560157c296b"
+    },
+    "astro-charts/.env.mock": {
+      "sha256": "930c26854d5a7daec9d1aad9018cb1b37724636d8afb32b3a775197f90f06488"
+    },
+    "astro-charts/.gitignore": {
+      "sha256": "1a39713176b993bcb142537050480fcb0da18aedf1d522e407aa2a3fce9d1e72"
+    },
+    "astro-charts/deny.toml": {
+      "sha256": "04fd704e7dee5f08a3f2f19aedc7fe133d71f386c0343aac38b7d04af579c80b"
+    },
+    "astro-charts/ephemeris-service/.dockerignore": {
+      "sha256": "c76686bfbfd97a586579d8b925895ad081c58c6383a361971ce1b81717a1cfe5"
+    },
+    "astro-charts/ephemeris-service/.gitignore": {
+      "sha256": "377d8586d8889e9918ecf007df05a565642529ea6a356e71989c22d1d57effd6"
+    },
+    "astro-charts/ephemeris-service/Cargo.lock": {
+      "sha256": "60190da8e2ff538e7f0a689a3fb4fed678ceb69c60aa4c6e779e4a23ace1923e"
+    },
+    "astro-charts/ephemeris-service/Cargo.toml": {
+      "sha256": "dddacb0dbb8281cd01cec2d496ff4add6f85e7abbe03a263290a0e431b4fba0a"
+    },
+    "astro-charts/ephemeris-service/Dockerfile": {
+      "sha256": "b3ae4f806eadab4afe4118b268edf2750acde38ab4f13bd310ed97a13ff09a01"
+    },
+    "astro-charts/ephemeris-service/LICENSE": {
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    "astro-charts/ephemeris-service/PROTOCOL-LICENSE": {
+      "sha256": "216350b65ad2a5ba17705e017376e3ad6a5d2fd85dcf793306eb725d6bc4961d"
+    },
+    "astro-charts/ephemeris-service/README.md": {
+      "sha256": "1598f063c0013c61f7ba1e8e8007eeffac661778bdb40efdec43739d8f8feae9"
+    },
+    "astro-charts/ephemeris-service/SWISS-LICENSE": {
+      "sha256": "b6345743292c516d07799dfad46f1a641e5270da2160cc4d6bd54594d6faa991"
+    },
+    "astro-charts/ephemeris-service/build.rs": {
+      "sha256": "740f5f00263022bc00b039b4837cbc8dcfa417f24d0970649e4c4b928ff80de4"
+    },
+    "astro-charts/ephemeris-service/clippy.toml": {
+      "sha256": "14ec42fbf076be015a8bf9d2e5cbcda1d735dc2d658e1ed9623798f0686c0665"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/LICENSE": {
+      "sha256": "15808ad767befd8452067f96e191f7e32fbc22a19d1aa2b12967eefa743ee147"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/seas_18.se1": {
+      "sha256": "0afe3f94769b6718082411c2c4fb06bf9d1aaa6c0bc1bad8f8b8725421ef8748"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/seasnam.txt": {
+      "sha256": "ee47c307850c4e4a2c33c2670d4b905224f7e9c08c67b6ed1b4a1cbb7809d3a1"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/sefstars.txt": {
+      "sha256": "e0d8fafc6ea866533cecc2aa0e4ce73094d5c79697da5fe45478c73485cf1b91"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/seleapsec.txt": {
+      "sha256": "fe4414ca92dccccb1be6e16a4ffff7195e484fc33a39acea3151ccd04729216f"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/semo_18.se1": {
+      "sha256": "ecfa54dbf5bc0b5a9bc3e04ed28629a821e98625eacae38f4070593bba0e2980"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/seorbel.txt": {
+      "sha256": "0e12f23e4bb5fa042d0a06c94311ce4f24ccf9ed7e797581b6c9a1f42c0318ed"
+    },
+    "astro-charts/ephemeris-service/data/ephemeris/sepl_18.se1": {
+      "sha256": "0b7e416e3c1be9e6a0dd1d711dae7f7685793a0e7df13f76363a493dc27b6ea1"
+    },
+    "astro-charts/ephemeris-service/src/main.rs": {
+      "sha256": "8b0b340ba44340a0a1f6f9f4e679bd5c78aa583da174fe35226d6b23b8709936"
+    },
+    "astro-charts/ephemeris-service/src/protocol.rs": {
+      "sha256": "a8026d186630aa626621eddbfcda278ba8599d52c5041246f8084ad987602ac0"
+    },
+    "astro-charts/eslint.config.js": {
+      "sha256": "4efe97b16d1200fac0eaf07aa00930a8668b1f96a0be1891ace8c1e712ff0ccb"
+    },
+    "astro-charts/govulncheck-accepted.txt": {
+      "sha256": "bb94aae0b306d77f0cea9f833ecd2238d98d0915efe6296f10ff9b8d87e3aaa9"
+    },
+    "astro-charts/index.html": {
+      "sha256": "48a9e464bf4a15827de4bb9e73558f702c075606b9cc84050f62d657065ff093"
+    },
+    "astro-charts/package-lock.json": {
+      "sha256": "63a7386c637d59bb0ad10ebd57fa5cad1d15db6598b916e622ced955afeb9321"
+    },
+    "astro-charts/package.json": {
+      "sha256": "16f1da0c30429d158018d52f89432dd01e799b08dcaa350e2c7a0ba46842f695"
+    },
+    "astro-charts/public/favicon.svg": {
+      "sha256": "3fb615d04f1f1673ceae4bff591a6b6da59845216522e9cb3a85b5801a714bcf"
+    },
+    "astro-charts/public/landing/app-signals.jpg": {
+      "sha256": "38db5b962af5366ecad18110563181a0a1247e68558433063f8f990671303446"
+    },
+    "astro-charts/public/landing/app-today.jpg": {
+      "sha256": "212d501e604916ae4534103a7ff190d77517fea178cf23d403d41e17c395c434"
+    },
+    "astro-charts/public/landing/astrolabe.svg": {
+      "sha256": "99e9042344eb08d9bdd32518c471ee427f78c921ba82218473064e95e49dea50"
+    },
+    "astro-charts/public/landing/backtest-chart.svg": {
+      "sha256": "cb717e31e4792f23e2d38a357b24fe3510c3baa4185c256e68ad2bd237f63ca9"
+    },
+    "astro-charts/public/landing/cards/uniform-globe.jpg": {
+      "sha256": "abd918313787a645e4c76cd5c5a7a9a90d469c05eb43c9bfa55824053de387e1"
+    },
+    "astro-charts/public/landing/cards/uniform-hermit.jpg": {
+      "sha256": "8d3ce9afbbcc87a70d9e07eac7a6f65b1b43686d88acae7439d4ccf0424db2d0"
+    },
+    "astro-charts/public/landing/cards/uniform-king.jpg": {
+      "sha256": "c9fc7a882720de16350413e3022f058c3a1dae2f0aad227274aec65411a4d454"
+    },
+    "astro-charts/public/landing/cards/uniform-magician.jpg": {
+      "sha256": "3b9e860591a061bcc19552f4b692684a2e9bd9eb93dc69e11bbd6ef8dd28a163"
+    },
+    "astro-charts/public/landing/cards/uniform-merchant.jpg": {
+      "sha256": "8b88764e74c00dea37519a3671e3d6f9e4300fe894fb377dd650265d314aec88"
+    },
+    "astro-charts/public/landing/cards/uniform-wheel.jpg": {
+      "sha256": "6475c3551cfc1c31ff2f65d14d86472273994e32b284a87cde7aa57cf9f368bd"
+    },
+    "astro-charts/public/landing/constellation-wolf.webp": {
+      "sha256": "414f242f1a252ab4e46558d507dc4025a52c541f01ab7cbb295918e18dc552c0"
+    },
+    "astro-charts/public/landing/fog/dense-fog-element.png": {
+      "sha256": "9d7b35f76c23310e5a77282eeb87d4f49c04ca4a46c0f451da01774a781238a3"
+    },
+    "astro-charts/public/landing/fog/fog-element.png": {
+      "sha256": "2c68a27060ebaba41d639e47f45565acc2d62b6f12a4aa6b9f0bed3eaa765beb"
+    },
+    "astro-charts/public/landing/journey-preview.webp": {
+      "sha256": "fcb3b791821a9f4032a808ae6cd099b60072f7ffb3fc160bcb76d424d48578a4"
+    },
+    "astro-charts/public/landing/kabbalah-tree.svg": {
+      "sha256": "32e9a00fc708d1f90b5c8080c886b95bb12aa7bd6113640082770b7a0caf9a48"
+    },
+    "astro-charts/public/landing/lunar-atlas.webp": {
+      "sha256": "98872bc1d83ed85d393c7d2d6a7429b33311bdee9c85c2b5950ed0ed9b15599a"
+    },
+    "astro-charts/public/landing/storm.webp": {
+      "sha256": "39a8adeb7e9aaa6fb39fadb03c2704a96084d4e5b4693baefe4d1ed4a7941ff7"
+    },
+    "astro-charts/public/logo.jpg": {
+      "sha256": "33adf59d9eca50d74de2103480f7dd0af548ddbe5d75aa5c71725322e1162f63"
+    },
+    "astro-charts/public/og.jpg": {
+      "sha256": "3791253d3f3d11f93176f58a74c889bb4e68431ad95b4350a9b9b67db1812c3a"
+    },
+    "astro-charts/public/robots.txt": {
+      "sha256": "7e2ed69d1805472863a086e69bacfacb7ced3862992570f1a680547fbab3dce3"
+    },
+    "astro-charts/public/sirius-logo.jpeg": {
+      "sha256": "6b83ecf5cf3666456be22ee92317a97c069dc7c4add036b4ccdfebc0456f5ca5"
+    },
+    "astro-charts/scripts/action-outcome.test.ts": {
+      "sha256": "e5c2da254f26abdf24b664db480fbaa6726c51013745be2ab7e748fde240b173"
+    },
+    "astro-charts/scripts/astromap-aspects.test.ts": {
+      "sha256": "ed85b5dc8afb483531915a028bf25ccac003fa1fcd92fca190ec51ba4454fea2"
+    },
+    "astro-charts/scripts/astromap-carry.test.ts": {
+      "sha256": "9bfc89c62b756a65c9b0d97274528cc0c3c7128c05d80ac9746f35d2b001eb8d"
+    },
+    "astro-charts/scripts/astromap-geo.test.ts": {
+      "sha256": "fa55efb0baff16775f4c6804bc88b3448430f9c595fea76e3e732ce4f04faf34"
+    },
+    "astro-charts/scripts/astromap-here.test.ts": {
+      "sha256": "5eac6930c8ab28a05e5c7fb516878a53c1acad329c1e48d02b73566e31b21dde"
+    },
+    "astro-charts/scripts/astromap-lines.test.ts": {
+      "sha256": "fccbd34eb6ed115c20f574d7da49bf1d9ed576ac03d0044449d633d80353c17a"
+    },
+    "astro-charts/scripts/astromap-zones.test.ts": {
+      "sha256": "c49c2dfde4a5cae4cc44bac5cc21fe23ee5f6754537a3a5439c47af4f0e4ae3c"
+    },
+    "astro-charts/scripts/balance-text.test.ts": {
+      "sha256": "c92621b8a7c8405ae7d23f1fa631eefb0c6a13010cf2bf43e1ee6ad3be9343b4"
+    },
+    "astro-charts/scripts/birth-form.test.ts": {
+      "sha256": "be07b10fa2dce3068e0721bcf794da9d3486562d2312ee1559dd458f961954df"
+    },
+    "astro-charts/scripts/birth-timezone.test.ts": {
+      "sha256": "4cdb23e9952a03c33b64f760659a5c001dcb81c3c2aeabec013d56c636f8696b"
+    },
+    "astro-charts/scripts/bot-sizing-save.test.ts": {
+      "sha256": "82d5f4965e4fb7c44dec9f8d7767df7185fcdfe0b30752d47c85be2b1b4982ab"
+    },
+    "astro-charts/scripts/bot-status-view.test.ts": {
+      "sha256": "9c27b4c901b1aa79faad2299382cb4c2f0b6f693c7ed068d63b2edb16bd93770"
+    },
+    "astro-charts/scripts/bot-strategy-save.test.ts": {
+      "sha256": "a7e6588e4c4824a3a6bb8e4e7123915f12d8caf95d1a55b7cd6b9d176cd0fe02"
+    },
+    "astro-charts/scripts/briefing-response.test.ts": {
+      "sha256": "6ba08641e6ec91b52cdbb7a78afd24f436a2188413bfb96943a0a243b8d1eba5"
+    },
+    "astro-charts/scripts/candle-message.test.ts": {
+      "sha256": "9f5d8e2f137e1926f32e383969f88089ec2c6b2669e1595e0e65c8da99ced561"
+    },
+    "astro-charts/scripts/chart-challenge.test.ts": {
+      "sha256": "0419c24cdd323c0df803ec7f4465d97d04dd9874a18cfb93073c4a43f7342ff2"
+    },
+    "astro-charts/scripts/class-names.test.ts": {
+      "sha256": "0f2a4929699b210259cb2758ee1e59bb487e43142c08a70fc6caeb86f1f80793"
+    },
+    "astro-charts/scripts/coin-switch.test.ts": {
+      "sha256": "8d13729e496b9a88c012554f969bacdb1e679e15ddd3a395483946e82f73e6e0"
+    },
+    "astro-charts/scripts/compare-depth.test.ts": {
+      "sha256": "9188ae428c6320e69cc6e03cee16e2d639df49a8c4285c6b6c1c4d84327cf3c4"
+    },
+    "astro-charts/scripts/compare.test.ts": {
+      "sha256": "3932fd146a510b38d7fbaf740674d33e4927bff9642e68d73f86ef363956fd2f"
+    },
+    "astro-charts/scripts/day-line.test.ts": {
+      "sha256": "3fab1734420eafea5665e8c59e8800d9dce715157f8c4ffcca5f6360930f55a9"
+    },
+    "astro-charts/scripts/day-outlook.test.ts": {
+      "sha256": "37c8265fd6d4b44515ff909db39bac88d8eab9680db0ad829c0c4bf5974474b3"
+    },
+    "astro-charts/scripts/found-pages.test.ts": {
+      "sha256": "eacb94df4a70cabcab1c83ee04db1da16a1f888fd9b58db13e122f726dbe496c"
+    },
+    "astro-charts/scripts/free-tier.test.ts": {
+      "sha256": "9426e3bd8056fb6691959f808a694f441047b667ea9d63285a035488c2c81cb1"
+    },
+    "astro-charts/scripts/friends-list-shape.test.ts": {
+      "sha256": "d8782fd3f27b3d3f284aef92e40b5fe6de035f0bc5f77f2323f2105dea91a96c"
+    },
+    "astro-charts/scripts/generate-privy-auth-key.mjs": {
+      "sha256": "cf1f1d9e32e9d713714df058775fc7aac9425565c76cb009bcdb31dcd9994fc5"
+    },
+    "astro-charts/scripts/houses.test.ts": {
+      "sha256": "860ebe5fccc29aac1e446ebff20993f1e2aa564157d8a4bb5ca8bcde306dcafe"
+    },
+    "astro-charts/scripts/landing-doors.test.ts": {
+      "sha256": "2373f151d758b81397954aade2cced23af93c3908e95a12bf2bbe03c93aaa182"
+    },
+    "astro-charts/scripts/natal-reading.test.ts": {
+      "sha256": "4283095f53257d9bc755b5633e7e690507f36e9fdcd3dd24f8b45aa4d5be1bce"
+    },
+    "astro-charts/scripts/order-attempt.test.ts": {
+      "sha256": "932959aa70f6762c6c7e0e676b108ab02c3196789c49e3400b5a19ba81c9a235"
+    },
+    "astro-charts/scripts/own-value.test.ts": {
+      "sha256": "61e7365f7273386deda2acd68d3a2c6b6b7b5708024b6a78765bfcd5721c9fca"
+    },
+    "astro-charts/scripts/payment-access-watch.test.ts": {
+      "sha256": "77a305adc81b2247a37baa5ec7cf97308208a478ddde8287cf3b9ac452ed2005"
+    },
+    "astro-charts/scripts/plan-review.test.ts": {
+      "sha256": "0e170c6568fe18f8fe673d9dc7dcd1aef1b5b3b0085c1939f623f29a5db98530"
+    },
+    "astro-charts/scripts/plans.test.ts": {
+      "sha256": "e928c9db7a9c164ee5a3f25dfa5195601954a7d45774edad4f20f377cabdf6cd"
+    },
+    "astro-charts/scripts/positions-view.test.ts": {
+      "sha256": "0ab053b456171a5cc04b976cc7cde3251e5b625b6c015871525a7a20ba3d9449"
+    },
+    "astro-charts/scripts/public-curves.test.ts": {
+      "sha256": "3287b7ecd56991f165aec1b8ef0af75a9ab3e796bfeb49732325bf94a8791cae"
+    },
+    "astro-charts/scripts/public-curves.ts": {
+      "sha256": "2f8cc972def0c53999203b20c1a2a212dd0c936720b975cdf9001af12c1a74b2"
+    },
+    "astro-charts/scripts/reconnect-delay.test.ts": {
+      "sha256": "ea976c3582dfb03a220dd36d67280a1b0fa555f7ed566a21ecac51712b390e2f"
+    },
+    "astro-charts/scripts/retry-read.test.ts": {
+      "sha256": "a9900f8099a45421c019df2e21eaf3aa553562a97d5e251d8c172f2e804157c5"
+    },
+    "astro-charts/scripts/screen-error-boundary.test.ts": {
+      "sha256": "cae463fbf081a94a2c497645ebb1abd697a0e7fa24fee01b3ba6570c45e8e60e"
+    },
+    "astro-charts/scripts/session-refresh.test.ts": {
+      "sha256": "b2e96b048f7e9624d1ffff63b2dc542eb45f4bf893651b2995741255cee64442"
+    },
+    "astro-charts/scripts/sign-in-trace.test.ts": {
+      "sha256": "422e21b15ecc520b2a0b886ebd51cf11eb9e546c4701b087d7a2b02ee938341d"
+    },
+    "astro-charts/scripts/signal-strength.test.ts": {
+      "sha256": "48968d0284ba11c5d55c720f13cc9084a771ce9cf9bf3be44046af981c017512"
+    },
+    "astro-charts/scripts/social-prefs.test.ts": {
+      "sha256": "ceb5390241a6126e918b4e8af5c10e043462487a7466fc607119e0c79dd422ab"
+    },
+    "astro-charts/scripts/stop-bot-keeps-key.test.ts": {
+      "sha256": "78dba474a92d40add859f6215a5af727670ab77bef0f9e1fbde00a79f5c95a31"
+    },
+    "astro-charts/scripts/tarot-data.ts": {
+      "sha256": "caff80fb227495a1937e6d1f9380629f9bf38f3e936847c0fab97f8b2fb63124"
+    },
+    "astro-charts/scripts/tarot.test.ts": {
+      "sha256": "ef0d7f82b3f398eb3845188aeea1e6a09a721179824dddc3b8340acfbc7a7a2f"
+    },
+    "astro-charts/scripts/test-wellbeing.mjs": {
+      "sha256": "2a5f87a0250de6c07dbd7f640a240e03820aa96b40e15559230843753a9ed93e"
+    },
+    "astro-charts/scripts/transfer-amount.test.ts": {
+      "sha256": "c870573524b4d6e9a96df936281f5671bb74695cd5960f88418309073b62128f"
+    },
+    "astro-charts/scripts/verify-privy-wallet.mjs": {
+      "sha256": "e43f448024f14410371b2bd7239c49dcb007d16dae0d06b3c45865600241e099"
+    },
+    "astro-charts/scripts/wall-post.test.ts": {
+      "sha256": "de28014339e532fdecc385451485a24958e2fb5e92c6b0a08288987cccfb783b"
+    },
+    "astro-charts/scripts/wellbeing.test.ts": {
+      "sha256": "ee2ce3bfa5d03d48151289b406808b81abed70976fe3cc20aea1ca7f67660afe"
+    },
+    "astro-charts/server-go/README.md": {
+      "sha256": "cc85f19a38da3789a95236247ecea9fc711631d8d769250ffe70b7c9081a2d7d"
+    },
+    "astro-charts/server-go/go.mod": {
+      "sha256": "57adfcc28106e950d98e4d7499656f804c06175fe7ac236b47288f1a81f40ab2"
+    },
+    "astro-charts/server-go/go.sum": {
+      "sha256": "bcc89660ad2413b2f5d0029137bb3d2a9af550c52b482503ef71ad0335a88f1b"
+    },
+    "astro-charts/server-go/internal/auth/auth.go": {
+      "sha256": "56726a48bce379ad726e3d928f3ec9a9f6b918acf321e8391a25fe57263a240f"
+    },
+    "astro-charts/server-go/internal/auth/auth_test.go": {
+      "sha256": "6e8f7f24f4b938272e2de19f3c523df1bf5499df331626a888789371feb2f40c"
+    },
+    "astro-charts/server-go/internal/dayscore/dayscore.go": {
+      "sha256": "16f5a04b0c36e867c8fc4239d797fadc0ccc9d16d5d60dea08e2a5f3f7581f35"
+    },
+    "astro-charts/server-go/internal/ephem/ephem.go": {
+      "sha256": "ce74a436c1b0caeb97bac9daf7a05857b3bab0b0ee7b0008c5978d9e26e6e034"
+    },
+    "astro-charts/server-go/internal/ephem/ephem_test.go": {
+      "sha256": "d5da32136e5fd626b645a387e8e807ca26a114e295a820f9bcba68da87ca1796"
+    },
+    "astro-charts/server-go/internal/hlinfo/budget.go": {
+      "sha256": "61b8a467d5b44b50d83cb4b5f75d9abeadeb7ffadbb0319c11037bf7959ac1b6"
+    },
+    "astro-charts/server-go/internal/hlinfo/budget_test.go": {
+      "sha256": "b4588a49e36277c09b2e2a36c0449ca7ed3c2864ad3621f90c23add25ac08a10"
+    },
+    "astro-charts/server-go/internal/hlinfo/hlinfo.go": {
+      "sha256": "d9364916829f620aec3941f7a3fe095d205d8b4d0004cee8e6c77a9c9ae9af79"
+    },
+    "astro-charts/server-go/internal/hlinfo/hlinfo_test.go": {
+      "sha256": "b26f454232004162dbb54b20cc11678b618a2702fdc4d3f08eb96f28f5839ebb"
+    },
+    "astro-charts/server-go/internal/httpapi/avatar_test.go": {
+      "sha256": "47a39dd60c53c389e0ede68c60c968602da8ca23617a2c915dbac249b346131d"
+    },
+    "astro-charts/server-go/internal/httpapi/bind.go": {
+      "sha256": "32524b50e494fc27019de3608385c37bd64d543aa45582088c1a6e5e5f449112"
+    },
+    "astro-charts/server-go/internal/httpapi/bodylimit.go": {
+      "sha256": "fee565fd465eb2018d076981ea5a5e4b0b91142e091bf12e5af2c3eb384705c2"
+    },
+    "astro-charts/server-go/internal/httpapi/bodylimit_test.go": {
+      "sha256": "fcd1bed07b8c900f855c4575608b48ba8442552cdb0b9c8193e7aa8c6972d117"
+    },
+    "astro-charts/server-go/internal/httpapi/dberrors_db_test.go": {
+      "sha256": "912bdef24d919fdd62faf4e5b44abf3bdb774feef26b018a1097f7ed8b326886"
+    },
+    "astro-charts/server-go/internal/httpapi/deadline.go": {
+      "sha256": "e4ae66287d514da3580e4c9445c56267917f3f9dbf0829fccd4865a0e5347528"
+    },
+    "astro-charts/server-go/internal/httpapi/deadline_test.go": {
+      "sha256": "296ea530b044c8470203fd6d5f4443c4c44fc87233549241c9439d108befa9ed"
+    },
+    "astro-charts/server-go/internal/httpapi/etag_test.go": {
+      "sha256": "d8a9008acbcb096ce1a49e46378595137f8347e62ec3ac3801ccff988148e32a"
+    },
+    "astro-charts/server-go/internal/httpapi/friendrequest_test.go": {
+      "sha256": "66ba31b76e4a4d7cbe2443fbdc0c9763c0e50d466b2fc5a28f3aa2dea915b6a1"
+    },
+    "astro-charts/server-go/internal/httpapi/insights.go": {
+      "sha256": "c6952681c66f663d38566ebd9fcbbf41c445df5b3308f8608d627031f4f13223"
+    },
+    "astro-charts/server-go/internal/httpapi/pnl_db_test.go": {
+      "sha256": "9782f8e294f74912e91a7a176aba896819820b6b0665d073f44b7b4ff2139f76"
+    },
+    "astro-charts/server-go/internal/httpapi/push.go": {
+      "sha256": "12f5f3c9480aaa26870cb84f69f978d66d23f71d65d546ce228416a543a38487"
+    },
+    "astro-charts/server-go/internal/httpapi/push_db_test.go": {
+      "sha256": "143337a3ef228dd30aba2f2285ac6fbd5f4c3fbfe6714886004994c81af58cde"
+    },
+    "astro-charts/server-go/internal/httpapi/respond_test.go": {
+      "sha256": "562a1cee80bb4322907ad39c64c9384b70deb106393906b69f838d6aec66e571"
+    },
+    "astro-charts/server-go/internal/httpapi/responses.go": {
+      "sha256": "89f2615472becd859fd7ef216c775cef2fdcd8d889aaee94df12588e4088978a"
+    },
+    "astro-charts/server-go/internal/httpapi/roundtrips_db_test.go": {
+      "sha256": "febc7722784cea7955c208faeb2c58a550e150a40e90129fb9d33de8a25eac3e"
+    },
+    "astro-charts/server-go/internal/httpapi/safety.go": {
+      "sha256": "5c9f49475b4b9eae61191554acd6948921a9f0e283221d6fbb4049b634e43ae1"
+    },
+    "astro-charts/server-go/internal/httpapi/safety_db_test.go": {
+      "sha256": "25115aa6797e96dacb9373385eea2864a71530ba9ecf11b342054bae5264e21f"
+    },
+    "astro-charts/server-go/internal/httpapi/social.go": {
+      "sha256": "75097bec0969c12d1e70f8c9dafd58cc3d82db174497d502457f49f94206d6e9"
+    },
+    "astro-charts/server-go/internal/httpapi/social_db_test.go": {
+      "sha256": "fd0ab3e0714803f9344db9fdc462ce6789cd85b7d16754d5386d871ab86c7947"
+    },
+    "astro-charts/server-go/internal/httpapi/social_test.go": {
+      "sha256": "59e19b7f7d0bbff425d02f43973cc74c7b7f2e79a943e58fb9fe5d46309c73c9"
+    },
+    "astro-charts/server-go/internal/httpapi/strict_db_test.go": {
+      "sha256": "a654b9742ee59dc9fadc61914933a959864727f1f90f3ce96e92c1606fc5d4e5"
+    },
+    "astro-charts/server-go/internal/httpapi/track.go": {
+      "sha256": "2de505ee1a16bef97f3c30ecb9dabae3a6df6bc160db50e3ecfea1d0e7de3423"
+    },
+    "astro-charts/server-go/internal/httpapi/track_test.go": {
+      "sha256": "5f95863f0044408480c0d8befc5a071301f2894227e7f5579f566518261f5e22"
+    },
+    "astro-charts/server-go/internal/httpapi/wall_db_test.go": {
+      "sha256": "fa3a1163a1f3bf183988f01c12565973db27a776dfb589c32da92aec38bd6188"
+    },
+    "astro-charts/server-go/internal/push/apns.go": {
+      "sha256": "f17cf08f492b25bc1630b74fc3fce5d80b5e4030bcd51fe7b47a3c6cbc5d7385"
+    },
+    "astro-charts/server-go/internal/push/apns_test.go": {
+      "sha256": "1272538668959ad9c5954fb3eb7743cae165b53f49885e6ebbd0a2fa60ad61ad"
+    },
+    "astro-charts/server-go/internal/push/notifier.go": {
+      "sha256": "d5cca720683ddf4f6183857aebc452d481c8866abae2931ae5cc3c185401796e"
+    },
+    "astro-charts/server-go/internal/push/notifier_test.go": {
+      "sha256": "6bf65bdcfe79188572e8d4de86306c938380bbc77935eb369b48810c315db359"
+    },
+    "astro-charts/server-go/internal/store/indexes.go": {
+      "sha256": "5b177277711d0fa783779525f7763881d594e0d18fa385f9ab6367d74a4c1336"
+    },
+    "astro-charts/server-go/internal/store/migrate_db_test.go": {
+      "sha256": "7d8f5cb5f4e811b06fb9e086b32b4e3fda94a6ec8eaaaad0010dd568922de565"
+    },
+    "astro-charts/server-go/internal/store/push.go": {
+      "sha256": "f6d898a51e367a9a2b737ab88b1f5e94dd5938ab0b10e7c2ea059ecffb092568"
+    },
+    "astro-charts/server-go/internal/store/push_db_test.go": {
+      "sha256": "f7449135b267f5f5748539fb28b0ce0e56093aabf65c46d1832d5b17c41f847b"
+    },
+    "astro-charts/server-go/internal/store/reads_db_test.go": {
+      "sha256": "305e839428beb76abd27e1d367ced9b59b38264a69ebfdfbd82d91d5dd56dafc"
+    },
+    "astro-charts/server-go/internal/store/safety.go": {
+      "sha256": "572cc76e7576dbcaedc8dbf63569dd85cc3e964d78f55d9871ee0198c891bdbe"
+    },
+    "astro-charts/server-go/internal/store/social.go": {
+      "sha256": "9afea121d906aa61c1aef1ca2a66860f32c0633424f65ad2f6290de438b1dc7b"
+    },
+    "astro-charts/server-go/internal/store/social_db_test.go": {
+      "sha256": "fb29320c100008c6e340c81294f0a9577cebb351fca8f25984971a654d5ee329"
+    },
+    "astro-charts/server-go/internal/store/social_test.go": {
+      "sha256": "c416b984814ad4bdc6e14e1755ffb81347fc511a8ee8ea8d34584331338b8dc2"
+    },
+    "astro-charts/server-go/internal/store/social_unit_test.go": {
+      "sha256": "ec1b8fa6723e7a4f077ac8afce26a9fad227948857ad1f845632338e8b693b4b"
+    },
+    "astro-charts/server-go/internal/store/store.go": {
+      "sha256": "8f0a2075b830fe3dc20071e948c484c062c0c93b7926a6fce463b2b774441918"
+    },
+    "astro-charts/server-go/internal/store/store_db_test.go": {
+      "sha256": "ac05d3ef8228ce9e28c37f6e57057459e0f157e0dd50354fc18d717bf6a605ab"
+    },
+    "astro-charts/server-go/internal/store/storetest/storetest.go": {
+      "sha256": "5c6b9ae1b8614ad9bf834f4700705dfabacab63402dd17c7e6336dc901aa1e3c"
+    },
+    "astro-charts/server-go/internal/synastry/synastry.go": {
+      "sha256": "4053b7c67e68b64726764d78bf340168e65f85de0a3b60b267eeea2f92845eab"
+    },
+    "astro-charts/server-go/internal/synastry/synastry_test.go": {
+      "sha256": "8c67ec973cba87594b0004d59e1df354860f67f520558c2fab8b42fcf915eb46"
+    },
+    "astro-charts/server-go/internal/track/origin.go": {
+      "sha256": "e3723e82bc8ad3e27f3fe2eeaf9b71e96c047760afd9e5259200672730279322"
+    },
+    "astro-charts/server-go/internal/track/track.go": {
+      "sha256": "ed55e8aeddf9d6bd67b4eeac86e56b09153ac42b315982ba9a76259b4ec460de"
+    },
+    "astro-charts/server-go/main.go": {
+      "sha256": "3e4d2a59a74731dc8a209354490e59fcc03f1d6c4fcaa7998ac0ae07450e3cfe"
+    },
+    "astro-charts/server-go/main_db_test.go": {
+      "sha256": "d09a2bdd25d87408f9f82cedc55f79beeab0a409d8c85ad537b4c24a2aacd298"
+    },
+    "astro-charts/server-go/main_test.go": {
+      "sha256": "a17534b909d44d8dd3295614e9089a8d98954884de7a49f01c5eb7047ef48ee2"
+    },
+    "astro-charts/server-go/memlimit.go": {
+      "sha256": "e58bce056cf9db06bc72b9cb63f4d9b2d3fc4d270015fcc8e32d98646861d042"
+    },
+    "astro-charts/server-go/migrations/000001_users_hl_key_cipher.down.sql": {
+      "sha256": "e71b3d8a24ba3432ed2223dce92af2b4c22f4a22d4a11341524893098267e5c5"
+    },
+    "astro-charts/server-go/migrations/000001_users_hl_key_cipher.up.sql": {
+      "sha256": "c41b196b6037e514fe2d67bb22a0361b026797b1850060450e9d11b32cf450c8"
+    },
+    "astro-charts/server-go/migrations/000002_social.down.sql": {
+      "sha256": "8f0eaa797d17b5fa94698e40f17687dafd2a6f9e66f792d5af0839284885d59f"
+    },
+    "astro-charts/server-go/migrations/000002_social.up.sql": {
+      "sha256": "99e392e208a3e48418fcb71a41e94e638a0f344f50dafdc210cc9c242bb29886"
+    },
+    "astro-charts/server-go/migrations/000003_synastry_status.down.sql": {
+      "sha256": "edd74e5b967303db4f23c1e4b20264fab3b95a41c5242bf90aa33469e4b87ff8"
+    },
+    "astro-charts/server-go/migrations/000003_synastry_status.up.sql": {
+      "sha256": "406b000bd3582154d41730d9aafd1c4668d178efc5c1da8de9a3a6c2a7ac4c59"
+    },
+    "astro-charts/server-go/migrations/000004_avatar.down.sql": {
+      "sha256": "539777e9a6884eb45c003699f7ee1ea69b2a761d8131f7503fb5b5d746b0aa48"
+    },
+    "astro-charts/server-go/migrations/000004_avatar.up.sql": {
+      "sha256": "0d602dc4cd63b94c347050c5c34e81809797b28125f6f2721d1b694bb6dc81f5"
+    },
+    "astro-charts/server-go/migrations/000005_wall.down.sql": {
+      "sha256": "b8bd86712a89b831208fc58760cb17f4c779441717775212e57ce9958219f6df"
+    },
+    "astro-charts/server-go/migrations/000005_wall.up.sql": {
+      "sha256": "fddb0170fe4361e40f0e78ab7100a7c04b4ad04f502d13856fd85154ef3edf87"
+    },
+    "astro-charts/server-go/migrations/000006_nick.down.sql": {
+      "sha256": "d067dcbd209baf37e493e6ba968294b2bc5521a1f8aa10c6ed737cd13dd9dd7a"
+    },
+    "astro-charts/server-go/migrations/000006_nick.up.sql": {
+      "sha256": "022f3e3efac44cba12f8268d8b6abdd3d833a7a3dbe7c8bf9d4f69c5caddc241"
+    },
+    "astro-charts/server-go/migrations/000007_seen.down.sql": {
+      "sha256": "5b2055c8205255448bb32cc2647a11c006551af0fee43a2488700a20b941a0d8"
+    },
+    "astro-charts/server-go/migrations/000007_seen.up.sql": {
+      "sha256": "7f2c3651acc3c59d62f6b1dd81fd96967c4b6f0d0e39f27b0f20cc13377e6566"
+    },
+    "astro-charts/server-go/migrations/000008_safety.down.sql": {
+      "sha256": "a3363fec2cdb9dc85ad658d2322ae2132952be96ad859312d8ac9107c2c1ba08"
+    },
+    "astro-charts/server-go/migrations/000008_safety.up.sql": {
+      "sha256": "d8c3a1d38efd8c26a57e7bc8915ceea63e6210cdd9b960a3438145a836ecccdd"
+    },
+    "astro-charts/server-go/migrations/000009_bans.down.sql": {
+      "sha256": "0959e66ff44766a7f06296167ff389ed3d244e6bc42bf15616619a6eca9f9194"
+    },
+    "astro-charts/server-go/migrations/000009_bans.up.sql": {
+      "sha256": "2f8c365712885311f9307cb209a481c1fc5b2eacecf4399047dfd35401ce553b"
+    },
+    "astro-charts/server-go/migrations/000010_push_devices.down.sql": {
+      "sha256": "4b56527d035a3791ec3668778701f1f29727d7c60b83b8a09ff253e1fb578a6d"
+    },
+    "astro-charts/server-go/migrations/000010_push_devices.up.sql": {
+      "sha256": "4f23af9ebcc6d9b48b30a2b8fb11848e074f53b5f29dbc727d6d4c79356f0ebc"
+    },
+    "astro-charts/server-go/migrations/000011_shared_pnl.down.sql": {
+      "sha256": "e58dfa79b93a7ad958ce6693a8258eaccae851b16987e1c8dbc6cbec147a3632"
+    },
+    "astro-charts/server-go/migrations/000011_shared_pnl.up.sql": {
+      "sha256": "95f12627f14b054a191fae4308256bf705dbf873bf74727bdce09dac370c219f"
+    },
+    "astro-charts/server-go/migrations/embed.go": {
+      "sha256": "c210350aa0704705d266f4b1144634eb613c4b4ffe646ceaf3c487e3092a4694"
+    },
+    "astro-charts/server-rust/.env.example": {
+      "sha256": "1cf6832690075ebd4f6f35d1753ad6b03570a44bc643135c095e8f782d890cbd"
+    },
+    "astro-charts/server-rust/.gitignore": {
+      "sha256": "377d8586d8889e9918ecf007df05a565642529ea6a356e71989c22d1d57effd6"
+    },
+    "astro-charts/server-rust/Cargo.lock": {
+      "sha256": "b82373c35007a90d251f00a3c067073c721b415951722014efcfb113b31f4073"
+    },
+    "astro-charts/server-rust/Cargo.toml": {
+      "sha256": "c29f81fae74001be061c1a29885209e7266c549b5904299902be53471c786dbe"
+    },
+    "astro-charts/server-rust/Dockerfile": {
+      "sha256": "f180f6efa35dae3cb4fdac51ed6ebc9781ba702dbc97ce534dde0499d220b9bd"
+    },
+    "astro-charts/server-rust/README.md": {
+      "sha256": "72c2f69beb46395c6232ebb3b4661edad991ea084307de1ef0b665b2d9c2931f"
+    },
+    "astro-charts/server-rust/clippy.toml": {
+      "sha256": "14ec42fbf076be015a8bf9d2e5cbcda1d735dc2d658e1ed9623798f0686c0665"
+    },
+    "astro-charts/server-rust/data/animal-figures.json": {
+      "sha256": "c9a9195b9d0aee46f70343358811ff11a8e52dfb6cc8798d2172c3bd227f1a5b"
+    },
+    "astro-charts/server-rust/data/asset-skies.json": {
+      "sha256": "1e9c003aad2323d60e80f479456f73b038eb42f4dcd8f6eae50105bc3cec489a"
+    },
+    "astro-charts/server-rust/data/assets.json": {
+      "sha256": "c36089523bf1a4d50f5d558c60d39f6bb5b990191f5e24810eb59ff8224e8220"
+    },
+    "astro-charts/server-rust/data/audio-briefings.sql": {
+      "sha256": "0e1eca9bfcc92e6961f6ec7c7ce54ce117c52616a3c285c3c1bf38870bb8036a"
+    },
+    "astro-charts/server-rust/data/cartography-text.json": {
+      "sha256": "e2912b965c41d2e4b7457c5e750d9fae8c605356135e094f7c28c41445aa3e86"
+    },
+    "astro-charts/server-rust/data/cartography-themes.json": {
+      "sha256": "037f2cbf897686a37e0e18d0b69cd5ed7d0fa819b002936c2a84e90d3ce82b24"
+    },
+    "astro-charts/server-rust/data/compare-depth.json": {
+      "sha256": "84420f2e9ae8a14ca10da3d1510f182c5e2e044965fb6aed4d967359889dd8b2"
+    },
+    "astro-charts/server-rust/data/day-dos.json": {
+      "sha256": "e71c9ccdc8f89ec986cd3cd8f5f1db6abf4fff9cf92e66e8e54df0bca40a9281"
+    },
+    "astro-charts/server-rust/data/day-lines.json": {
+      "sha256": "3a3f12145d12ae11d7c65e3e0c25170c296e5aa5e63cf04a49e182d7fafeb20a"
+    },
+    "astro-charts/server-rust/data/global-text.json": {
+      "sha256": "e843474919f767941db6935d66da11f73a0b25f0863529694c0c04caf88d02ca"
+    },
+    "astro-charts/server-rust/data/pages.json": {
+      "sha256": "a15ec968386210c13c190b8e3344cea52fd9b1995a48871d2584ed37b78afedc"
+    },
+    "astro-charts/server-rust/data/privacy.html": {
+      "sha256": "1f9bf3e4e9fa391515c96a173ef3706594d3d157e817b13fd7e06428a1a6ef3c"
+    },
+    "astro-charts/server-rust/data/tarot/base.json": {
+      "sha256": "627ee898879f4fd27e2ef76dd1d8c556f90d1487ab976af815ba6172c7a5e276"
+    },
+    "astro-charts/server-rust/data/tarot/cups.json": {
+      "sha256": "a72e8d8b67d4c64b33141c77f4ec2efc5bab481de3d747f13441cd672c7e2c85"
+    },
+    "astro-charts/server-rust/data/tarot/majors.json": {
+      "sha256": "8ad71f2ba57d0ad25425ab430d073db7960fb08fd4823c47ff079d3fb9467b9d"
+    },
+    "astro-charts/server-rust/data/tarot/pentacles.json": {
+      "sha256": "881efbe28ce03e45567e89c72d83986cba4d56b94c25d8838e5e57978e622148"
+    },
+    "astro-charts/server-rust/data/tarot/swords.json": {
+      "sha256": "b4763ca1b1f1e6e3dc8be448fd5b718c09f81dbbe589ef097e29116ee47ba6eb"
+    },
+    "astro-charts/server-rust/data/tarot/wands.json": {
+      "sha256": "74dfa3f027088998c059c637d4e6ee2ed8e50ed703bee31fc65c33487047e94b"
+    },
+    "astro-charts/server-rust/data/terms.html": {
+      "sha256": "4c4862fb24d5a368183b4d5196c8528cd30f25eb2db65b52476002490e1b1120"
+    },
+    "astro-charts/server-rust/data/wealth-famous.json": {
+      "sha256": "ac79d1711694b27141993d2fbc01cbd48499368b57f79bbd0b37501bd80bea05"
+    },
+    "astro-charts/server-rust/schema/legacy.sql": {
+      "sha256": "e470114e055d67d748133cc6142a44d7395a674cfa62f871378764eb3f2cacdb"
+    },
+    "astro-charts/server-rust/src/api.rs": {
+      "sha256": "03638c04cc4b57d632dd270c8e975ace8d17d3257341c89dc9d55bd9168f4d88"
+    },
+    "astro-charts/server-rust/src/bin/api.rs": {
+      "sha256": "1f789b34fbfb6f56a667dfb989c37466431df31922816df704a574de2c5abbef"
+    },
+    "astro-charts/server-rust/src/closes.rs": {
+      "sha256": "74129387d1594016a12527ded0f1f2874392e27e4c78a3d5b0bca8cf57456228"
+    },
+    "astro-charts/server-rust/src/display/calendar.rs": {
+      "sha256": "71411e659c3c62c4a2534a714cb780be6a69a0c16fa3109f4950ae759389c9f3"
+    },
+    "astro-charts/server-rust/src/display/cartography.rs": {
+      "sha256": "47c48199d6b791a9feb273fe38a9e6b933d1c7422242e1ab5d98b0f77e406398"
+    },
+    "astro-charts/server-rust/src/display/celestial.rs": {
+      "sha256": "e8a00bab0ad311bf75c09425cbd9c5b1d066756b07edbbb3054db32d3f68a268"
+    },
+    "astro-charts/server-rust/src/display/kabbalah.rs": {
+      "sha256": "2876c687149721af1d6c214bc5eb2fb6998d929ed0e23b50e54592d31ac4e881"
+    },
+    "astro-charts/server-rust/src/display/life_themes.rs": {
+      "sha256": "6a4b34e596662f9bf38dec5d0c5dfe04a2cec5f06b41c92f2af9fc984f764163"
+    },
+    "astro-charts/server-rust/src/display/mod.rs": {
+      "sha256": "324a3dd8b7185d57241d6419ea236a3ab9e1dd0e862cbc79ee8198070901242a"
+    },
+    "astro-charts/server-rust/src/engine.rs": {
+      "sha256": "4171ca33b3880c33343d67285d0472b654e48abce3c8b4b4d44330dedfc1cf38"
+    },
+    "astro-charts/server-rust/src/ephemeris.rs": {
+      "sha256": "ff74f5e915512d4a11b1110f42745c965ba949e9e4bda94c8751c5872fa226f9"
+    },
+    "astro-charts/server-rust/src/exchange.rs": {
+      "sha256": "41c60dae65cb0bf240f341528f86853ef482b81b2293677aec43fa265ba80e3e"
+    },
+    "astro-charts/server-rust/src/flight.rs": {
+      "sha256": "5af6514b184a5aef153e567b12086c4a171d77ead4872b1cac316d284036bb0d"
+    },
+    "astro-charts/server-rust/src/lib.rs": {
+      "sha256": "7c7aba6c1617e850e0bf1d420b82f617b95baffc776c50fc674e56e2aef9ee0f"
+    },
+    "astro-charts/server-rust/src/model.rs": {
+      "sha256": "12215dd60fd40b3029ff59814241a15a9f2dd6efc74e7f2fe7c07f0ef5827bd8"
+    },
+    "astro-charts/server-rust/src/order_ids.rs": {
+      "sha256": "fa49979a97f90808637a799d258a5188fce8fca9d7c39a5edb04d2aaad3894f9"
+    },
+    "astro-charts/server-rust/src/platform/access.rs": {
+      "sha256": "4d9f0a04eca8ca06f3b08ecf895b005cda9222a1ac363cb6d1c4c5df1032fafc"
+    },
+    "astro-charts/server-rust/src/platform/activity.rs": {
+      "sha256": "9024d4dac2effda97d065ac88ef38f3f17367c36c399cbcf9692b6ae27f5126c"
+    },
+    "astro-charts/server-rust/src/platform/affiliate.rs": {
+      "sha256": "d44ce9630f99717351d62bc4295ba5cb4ad545ad29bf43b9cccd7d5a38d108e0"
+    },
+    "astro-charts/server-rust/src/platform/analysis.rs": {
+      "sha256": "23cc4b21435e298d5ef73785ecf4a0c38aa7459de5e9e99669343d3d812fcf59"
+    },
+    "astro-charts/server-rust/src/platform/apple.rs": {
+      "sha256": "01af172b9d4f0fe2f109fce35c517676e351887e7295cce5034c5f6d51f79368"
+    },
+    "astro-charts/server-rust/src/platform/apple/AppleRootCA-G3.cer": {
+      "sha256": "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/apple-receipt-signing.der": {
+      "sha256": "4c381556c16121e605d1fc2eef6d0de4e072ed65964fe72f575f19711e84c417"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/apple-wwdr-g6.der": {
+      "sha256": "bdd4ed6e74691f0c2bfd01be0296197af1379e0418e2d300efa9c3bef642ca30"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-intermediate-unmarked.der": {
+      "sha256": "a2a81300c1e391413512776d851bd70ae4ce72e439fc4786bfd84436af24f6a1"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-intermediate.der": {
+      "sha256": "70d2e514c90bdb9ce57d0b204a47cbedd449e2c981b2704a4d2d4266b3264d8e"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-root.der": {
+      "sha256": "c35815abb0278256fa57604943d2f6e079c9295f72415a95c57f1a580c1bb76d"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-signer-key.pk8": {
+      "sha256": "cd85a71372f89ca1859508593d99f5205ae989ccd436ce96eb17152218af65e2"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-signer-under-unmarked.der": {
+      "sha256": "18951ea669c41706aedc4c8822910e5a1ef738d1e2b15123e2eaf526bd9a67b0"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-signer-unmarked.der": {
+      "sha256": "15ec13af0bf0a0e43e52be6131dc566e8d761a387d4b73725389e4d7e17dddb3"
+    },
+    "astro-charts/server-rust/src/platform/apple/fixtures/test-signer.der": {
+      "sha256": "598eadf3b662c9e4f8fdaa115032e93c1cb8032eac197006a880c6ec29955de9"
+    },
+    "astro-charts/server-rust/src/platform/apple/signed.rs": {
+      "sha256": "230e8aa64f8c9a6e311a49cc4cf8036e9a0b95b0da63eec8f1076fc9b6d8e124"
+    },
+    "astro-charts/server-rust/src/platform/apple/spins.rs": {
+      "sha256": "8d47b94ca6baa019faf55a0f669916e294c7e34c522d5179a5cb80e617b2a1a9"
+    },
+    "astro-charts/server-rust/src/platform/apple/tests.rs": {
+      "sha256": "0ef285575d31e2ce941421af30fe8fae80294d8f492c4ce3de0dcdbb495cecfd"
+    },
+    "astro-charts/server-rust/src/platform/arcana.rs": {
+      "sha256": "49aa1882aba0af331d7bae4081640abc2e7bee4efe7b15ec835efbd90f53d0b8"
+    },
+    "astro-charts/server-rust/src/platform/arcana/campaigns.rs": {
+      "sha256": "8fe7b9ab47128b5dba0f1df248a1f68b900ac3cdabfac3b372ed907afb0179fb"
+    },
+    "astro-charts/server-rust/src/platform/arcana/companions.rs": {
+      "sha256": "db032496785070310e9177e20357a918cb677111dc2dc6aeccc90e9dbd5be1b0"
+    },
+    "astro-charts/server-rust/src/platform/arcana/equipment.rs": {
+      "sha256": "56915ca08aa9c1196a8fa3857b20b2db739de18d9c9624300453156750aae6be"
+    },
+    "astro-charts/server-rust/src/platform/arcana/foes.rs": {
+      "sha256": "14fe032c486e474a6c3550f449e4754a094468263ee9977d5b8e9d644d6d66d1"
+    },
+    "astro-charts/server-rust/src/platform/arcana/gifts.rs": {
+      "sha256": "fac8d83d7704caa616ddf3ab4a8c9b82f2fbb11bffdac76f3b83b15387523be9"
+    },
+    "astro-charts/server-rust/src/platform/arcana/progression.rs": {
+      "sha256": "11b40ed19445ec7e81911b5a97e933d0a74e32847a4777ad022b160e58c86b9f"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road.rs": {
+      "sha256": "2460e7c35a92f8e4c0cc672a753bbb58e987213e20bf757b379249beab0d2b5f"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/mirror.rs": {
+      "sha256": "60ea2185cc59bd00bfe7c829494c814a6c53ac8000e67a477ff0a694c12739e1"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/moonwater.rs": {
+      "sha256": "c5d2725c4436cb1fa9e835696dfa1add2e671c9b76b438a3c1f54707de318a32"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/rites.rs": {
+      "sha256": "70a7d9ded1df4a179c195af7daa73a1a508a10622eee593e7a87126174a26a89"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/secrets.rs": {
+      "sha256": "1a1a9bdb2bbb78a78cdf76785fb3b1a226430fcaada5c3abf01d1973e5500612"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/secrets/tests.rs": {
+      "sha256": "30468b8fa6d9cb87d1629e7c1ebe563c7be83c8bfa4b76d5ff94b5868edd30c0"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/sorcery.rs": {
+      "sha256": "82edc5c0413b924619cabdcaa56aa8c4b4d8028a797f484a4d45c147e4f693d8"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/starlit.rs": {
+      "sha256": "f0d0c81b032419d6c08457298210bbfac4dbf7cc5e6c64811ac15123eece344b"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/starlit/tests.rs": {
+      "sha256": "bc0ab5458be962ea84235c232e9dd6c161e370e4283a9f5e751e291600c5d206"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests.rs": {
+      "sha256": "6880e2f36551cffa5497c8a6080151f9f8050d65b85dcb5a3815bf4a31ac7350"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/mirror_duel_tests.rs": {
+      "sha256": "f1d500e7311083726b2e143efc4bfc8670919887314316ca39535eb12f687e45"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/moonwater_duel_tests.rs": {
+      "sha256": "cb8017d1d96453af79ed83951abe02e03e7fc3fcd9596fbf48f34b03d54b3f7d"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/moonwater_roundtrip_tests.rs": {
+      "sha256": "22d3c2324c5ee9369e8c91371e9aceb772eef37abcccae8d749dcc767fdae1aa"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/moonwater_spell_tests.rs": {
+      "sha256": "14f31346e192b88194ddcdfe3d90640f22756e55250a62a53e4955ff69a93993"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/moonwater_tests.rs": {
+      "sha256": "c28578bded2e03707ab970ed57bbd53434bc63e75d5168f8ff219f3b0f36b50b"
+    },
+    "astro-charts/server-rust/src/platform/arcana/road/tests/sorcery_tests.rs": {
+      "sha256": "f000a605e2102d10059616bf43edf7fa0586cbaaf760cbe5374dcbdf8f02649e"
+    },
+    "astro-charts/server-rust/src/platform/arcana/roster.rs": {
+      "sha256": "3ef33a7c6e258765360789e9f0546e2ab96f1d845502d48b5872b8a3cc31ca27"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules.rs": {
+      "sha256": "ee70989335d2a744471305b5fff056c6095a5642a558ebe45700ecd92a980b36"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/arena.rs": {
+      "sha256": "fac3138e28ab51f7a26e6d04c02859af289aa4db863b4353c087201ab52d11c4"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/duel.rs": {
+      "sha256": "99d74ddf6fd68533a761f236b1fcf852043a41e97ffa48bea16db50cf3546409"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/mirror_tests.rs": {
+      "sha256": "1e66960bacea0172f456eb8927631d7eb70f5892307caeda295de2bd8b93b855"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/tarot_balance_tests.rs": {
+      "sha256": "b2cc2d5012fc9c1e85dbeb55277531f75b1b91fe9336c75d62361a7d5817ccdf"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/tarot_tests.rs": {
+      "sha256": "435c54cb3ba120b3593dc844b6645a78ddc0fb1e6e026a71f747db1a2e8e828b"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/tests.rs": {
+      "sha256": "bb7080139763fb328f7946427ebb6596b1e2867a0fab01b0cb8c8555a0172f83"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/transits.rs": {
+      "sha256": "3a6c0e0e86e8c3845911a63aee278c3c1c861786aec2da8bba2bbf0bd1035990"
+    },
+    "astro-charts/server-rust/src/platform/arcana/rules/visions.rs": {
+      "sha256": "aef7dda6a3ddc71251f9996a83b334190df563d4d966cbf7af2440b467c7eda2"
+    },
+    "astro-charts/server-rust/src/platform/arcana/sanctum.rs": {
+      "sha256": "95ebcdd5458ec37aa56d17364c15f52abdd5e1de823bc00a0c677604f30c0407"
+    },
+    "astro-charts/server-rust/src/platform/arcana/sky.rs": {
+      "sha256": "ff6c91b38cbe0e1ab9fa87e876e40f923f48417ac4723fe5a5f4752dae1f6a19"
+    },
+    "astro-charts/server-rust/src/platform/arcana/sky/composition.rs": {
+      "sha256": "2252a12a1774271d7f037c8b59f3b89c1acd7ab3023e5d86b3ecdd1fd42504ec"
+    },
+    "astro-charts/server-rust/src/platform/arcana/store.rs": {
+      "sha256": "401808d023d06bf53daec5828eb8ea88b2801eee38a08544524fc7d617f4fb40"
+    },
+    "astro-charts/server-rust/src/platform/arcana/tarot.rs": {
+      "sha256": "a7f68f81412fdaa6c0152feccedd9a17d5d5532b0910155b0779a2d420091589"
+    },
+    "astro-charts/server-rust/src/platform/arcana/tests.rs": {
+      "sha256": "d6e1a6a3e7ee03a54f103f9b25f6be024a12a0ad2b315ca0882b2e8c86bb56fe"
+    },
+    "astro-charts/server-rust/src/platform/arcana/tree.rs": {
+      "sha256": "bce2a8bacb625419234ec06779f58fe10ebdc529f745b44d5e1e753978713a21"
+    },
+    "astro-charts/server-rust/src/platform/arcana/trials.rs": {
+      "sha256": "e0c298455586037345f8656c9af03ce1e2c9bca66c03d6ae3329a427912e4406"
+    },
+    "astro-charts/server-rust/src/platform/arcana/view.rs": {
+      "sha256": "0faf4f1319168faff84c7fb2b509c13cd5ad705d88d3435b8752de62eea2afdf"
+    },
+    "astro-charts/server-rust/src/platform/auth.rs": {
+      "sha256": "b5ef326850300f36f05792643c7ffd6a4ccd5605e50bbe525ba245fb30f841d5"
+    },
+    "astro-charts/server-rust/src/platform/auth/password.rs": {
+      "sha256": "d04e9b1159ca0420d8b8636d448485f9f4ce5561701fa33b88d0c79401a17f3e"
+    },
+    "astro-charts/server-rust/src/platform/billing.rs": {
+      "sha256": "d99fe747d485fe0e2630a89c9a3bd96112b9e9c4f06a5844568baeed6b99393c"
+    },
+    "astro-charts/server-rust/src/platform/billing/renewal_tests.rs": {
+      "sha256": "0e8ba2f8bc7d107c28baf850b699280f9e05d9938ee75086dbb5d2081f075d8c"
+    },
+    "astro-charts/server-rust/src/platform/birthcards.rs": {
+      "sha256": "eca43669ecb3bedbd636fb4a8f1c1075d03328028e7845f025270b5f377b4dff"
+    },
+    "astro-charts/server-rust/src/platform/briefings.rs": {
+      "sha256": "a16172f696038d4608edd29c5acbade2429e3c2b5892a017ee3e6c6c40069250"
+    },
+    "astro-charts/server-rust/src/platform/briefings/tests.rs": {
+      "sha256": "e63b107752bef1431cf76e271a377647ea30da7b05cf0b1aacdc07510289dbd1"
+    },
+    "astro-charts/server-rust/src/platform/challenge.rs": {
+      "sha256": "342b5d6c3cfae87d7e480a299df7826d5d48ab26677b6b6be02fb95e6911ac78"
+    },
+    "astro-charts/server-rust/src/platform/charts.rs": {
+      "sha256": "0c6a8be96b00a7c466ce1fbfc35f87ebcfd020524a65e52683c3df45bbc2a74f"
+    },
+    "astro-charts/server-rust/src/platform/chinese.rs": {
+      "sha256": "cb976a760ae995a3b6c0bf76d389d84e1faa41f722ff5451aa02b06761bb7d94"
+    },
+    "astro-charts/server-rust/src/platform/coins.rs": {
+      "sha256": "a6dfdac3ec645c61eae3986ec757b9ea6fdfa7c145933547ce115d722a5334b2"
+    },
+    "astro-charts/server-rust/src/platform/compare.rs": {
+      "sha256": "7ce971d15658d4cf951e0ff31125ba9e37803ffd1d75a378d7a58222f0ba7890"
+    },
+    "astro-charts/server-rust/src/platform/compare/depth.rs": {
+      "sha256": "9d11034084eedb5b4fd09adf5bc29d64c8ceb537bc5b08eff1c7c86e8a2b4e3d"
+    },
+    "astro-charts/server-rust/src/platform/compare/depth/tests.rs": {
+      "sha256": "a4b01b09c7802df8badef50b4099c1baa3878512749869acaf8d92cc074c0b02"
+    },
+    "astro-charts/server-rust/src/platform/compare/tests.rs": {
+      "sha256": "4fd97ce62e617caf4c98e19794fea7b3ba653e04fb3df5271a875da08813d655"
+    },
+    "astro-charts/server-rust/src/platform/comparison.rs": {
+      "sha256": "dc15ae909e0882b7273062febdcc486e5a8db4b6b0474844cf7dabbf2c7baa31"
+    },
+    "astro-charts/server-rust/src/platform/dayline.rs": {
+      "sha256": "b6edf66ceae5045746439f8240d92161f1453c2d308c02f225aa12cb18f4491b"
+    },
+    "astro-charts/server-rust/src/platform/dayline/pick.rs": {
+      "sha256": "e9e685e509a37790335475f9b5a70bd2e770ada989cc561e3093a401ca8b6e43"
+    },
+    "astro-charts/server-rust/src/platform/dayline/pick/tests.rs": {
+      "sha256": "70dafb150543ae1439651ca8cac08daac8429419485971a6d7539a05ab15e0e5"
+    },
+    "astro-charts/server-rust/src/platform/db.rs": {
+      "sha256": "97b11ebb895a1ab20bd8cbf989fd81556f52d1c93cff36fe9ebea47970bacfe1"
+    },
+    "astro-charts/server-rust/src/platform/deletion.rs": {
+      "sha256": "c4ec7c0cbef5fd66b601037b5c9a2f1e53ddec3ea601443f7cc3675b42cc867f"
+    },
+    "astro-charts/server-rust/src/platform/durable.rs": {
+      "sha256": "a88e376e82aed7959b3f7a551d1612b0777c684f41ad9dbe390f07f02b094da0"
+    },
+    "astro-charts/server-rust/src/platform/financial.rs": {
+      "sha256": "d2ff15692362a7dc7ec0dee49647b3e01dfdbeda36cdccf5f09f56d97c6cc48c"
+    },
+    "astro-charts/server-rust/src/platform/forecasts.rs": {
+      "sha256": "486b60d1e50ee8e0037ef6ab098eaed08736185f315c303b9abea8484a0f05a5"
+    },
+    "astro-charts/server-rust/src/platform/hosting.rs": {
+      "sha256": "1010f16e8b4f0daae5997c7c8de0c545eb2b96dd07d04165508a6e6f42babaf6"
+    },
+    "astro-charts/server-rust/src/platform/medical.rs": {
+      "sha256": "8d2a88668d0f0aff77c042f36a968c827481b5717d5c7c2bb2c8de5170e08bc8"
+    },
+    "astro-charts/server-rust/src/platform/mod.rs": {
+      "sha256": "8eda8280fbb48c3e78878a4be19911145228b3daa3b33039f30c538da5fb3779"
+    },
+    "astro-charts/server-rust/src/platform/moderation.rs": {
+      "sha256": "979fe6108619d7c38103df3799dde4a9c6bf18089b74afdc867f1d9a9d9565ee"
+    },
+    "astro-charts/server-rust/src/platform/operations.rs": {
+      "sha256": "914e142b4c6115c588c02649871d705ba7bf5eff5cb32d7e4e24e42fa5c4f32c"
+    },
+    "astro-charts/server-rust/src/platform/oracle.rs": {
+      "sha256": "1eaf634571de7962bed4f0afc4aded4558d7df542bb5ea7f0192d6396d3a9147"
+    },
+    "astro-charts/server-rust/src/platform/oracle/career.rs": {
+      "sha256": "9c1aab327d3d2d07f95c33b57bed14804e72468b8f16e4eaadbafbcc83282027"
+    },
+    "astro-charts/server-rust/src/platform/oracle/love.rs": {
+      "sha256": "4b5fe655550d54347417f9ca4d4809d5bb4e837e0718e74ddc5559eabf20c67c"
+    },
+    "astro-charts/server-rust/src/platform/oracle/tests.rs": {
+      "sha256": "4e9308f5c93e13c897bdae2f55dc02fd3b75146e5bccfce110c09c9f9b29b8a7"
+    },
+    "astro-charts/server-rust/src/platform/oracle/vedic.rs": {
+      "sha256": "8571eb0c9aab21c6c9994b902a18435bd91c368b74fac647716d986ed7872bf1"
+    },
+    "astro-charts/server-rust/src/platform/oracle/vedic/career.rs": {
+      "sha256": "372a1dd3631fef94b3e848ea54c2316e51829e11979c8469d8a9534d5e8dbceb"
+    },
+    "astro-charts/server-rust/src/platform/oracle/vedic/love.rs": {
+      "sha256": "7137dc59d70b02cd7b3c5c11eb6924ce846710404942f05c6a4d9f785115c27e"
+    },
+    "astro-charts/server-rust/src/platform/oracle/vedic/wealth.rs": {
+      "sha256": "0e51f2a0c215297cabad8d4d08c6e7a4ea30b83f2c85533047ed8e388ae4da30"
+    },
+    "astro-charts/server-rust/src/platform/oracle/wealth.rs": {
+      "sha256": "e9fe469d36b62c61d563b8e2bf9f8faf435a360eb3857a4dd3d437a2c40612e5"
+    },
+    "astro-charts/server-rust/src/platform/oracle/wealth/tests.rs": {
+      "sha256": "8104e9e79e8ed214d699e1d64facd0cd05c5443092e6b404eb52df49cdd3d35f"
+    },
+    "astro-charts/server-rust/src/platform/pages.rs": {
+      "sha256": "621acdbd302c14c6cd1a7d6e69c54ddf3384609aff528ebb449c1aa6d4b40737"
+    },
+    "astro-charts/server-rust/src/platform/pages/tests.rs": {
+      "sha256": "136bc742239a900441cc14cd9579cc3ef1e52d46acc48db8f39b9df9523f535c"
+    },
+    "astro-charts/server-rust/src/platform/settings.rs": {
+      "sha256": "ad73c42d29cf0823cd6d141284b336b4a93af17e90dc5e88ca197d5712de2382"
+    },
+    "astro-charts/server-rust/src/platform/signal_log.rs": {
+      "sha256": "89f0983a532e83547eaea0ddee269ceca3489f8ea185ee5a87b4581d16586fb3"
+    },
+    "astro-charts/server-rust/src/platform/signals.rs": {
+      "sha256": "0547381d7c282986f9aa48a53dd6f34cd41c5e6475d000a29fb87a41320513c8"
+    },
+    "astro-charts/server-rust/src/platform/sky.rs": {
+      "sha256": "389b7d69e824c5c7cd69672f233e9bcb8c35d1c7f36b632895c498263121e887"
+    },
+    "astro-charts/server-rust/src/platform/tarot.rs": {
+      "sha256": "88fd262e5bc1e85d1f9cd26edfb89178ffd7f3f6d0131f5becb160556c3f89cd"
+    },
+    "astro-charts/server-rust/src/platform/tarot/deck.rs": {
+      "sha256": "366f2c15e59bfc92a93c59fa34f07ddca29a15183474cd35449b65b36d2ba1a5"
+    },
+    "astro-charts/server-rust/src/platform/tarot/moon.rs": {
+      "sha256": "e6d33ba0d55c5d5ebd9029179abb0591903c1a74146412d7fac88e4fdb0dafc6"
+    },
+    "astro-charts/server-rust/src/platform/tarot/reading.rs": {
+      "sha256": "b21aec2082e98d19e3aad987df03d1656eb149aa64c6c04b9484ec67ef95858c"
+    },
+    "astro-charts/server-rust/src/platform/tarot/spreads.rs": {
+      "sha256": "a8a11c0d1bf85922df940749f29510a798b9fa36accdf79e6d3a8c83eaca544b"
+    },
+    "astro-charts/server-rust/src/platform/tarot/tests.rs": {
+      "sha256": "1e21c65a3e7640532688e0b0d9f849d8cc3cdaaeea811f6aa22a1f2d6d117406"
+    },
+    "astro-charts/server-rust/src/platform/tarot/words.rs": {
+      "sha256": "84a475e264617f36d4ffd8abb3af80c58fc7797ddb79a9469dbf98b39bb75743"
+    },
+    "astro-charts/server-rust/src/platform/totems.rs": {
+      "sha256": "2ca58689899cdd7b2103f22175fff80822d307830c47cf7cca5382a17d6613a2"
+    },
+    "astro-charts/server-rust/src/platform/upkeep.rs": {
+      "sha256": "ac89bf51ab74e8b4cece52ca22c4c6852bb9f4959a238b8e77d5acdd7c2e2735"
+    },
+    "astro-charts/server-rust/src/platform/upkeep/tests.rs": {
+      "sha256": "89e205382926b2346a20b3f7bea4a119181c590c6ddb4772b8288a1c2241c321"
+    },
+    "astro-charts/server-rust/src/platform/wallet.rs": {
+      "sha256": "8115518fc9a9732066df73556949268e4cf386b7e3e3824a4daef9652d071135"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing.rs": {
+      "sha256": "3b0bedd4cd30002cd26ca8652dfafde57166ab5fc1004ffe395afbda504b6201"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/hermetic.rs": {
+      "sha256": "6a8584f60363db34a0e89226be28665be804b347b3d682bf900c734df71485a8"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/hermetic/personal.rs": {
+      "sha256": "38d37a9bb02b75141ae46852290b7a76168ecb2ad2cbed551453c1e8dcb85c62"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/insights.rs": {
+      "sha256": "7151b78148678989c75b8b795f14d5b5e1f483e7e57c015d6077b392d0516935"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/insights/tests.rs": {
+      "sha256": "5550d070fe0ea2eb48ca471efab5125104afa13ffd25c806fba53c3756eea2a8"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/sleep.rs": {
+      "sha256": "31a55ba06c721b87b2916c1cc874274084088cb892967315f40e18de701e4784"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/sleep/tests.rs": {
+      "sha256": "f8756c25c18aed7a927b84c156920f39273414f169bc6f22c0a78d621b3861ca"
+    },
+    "astro-charts/server-rust/src/platform/wellbeing/tests.rs": {
+      "sha256": "30e4c03c8ae110881ac91d1736773e494054cb248ac915b6af5d382e367f18a6"
+    },
+    "astro-charts/server-rust/src/platform/wheel.rs": {
+      "sha256": "220ef8c3597807cd5140fbfc02434cd202b9e79adc4c0ade56d83d68fd34e44f"
+    },
+    "astro-charts/server-rust/src/platform/wheel/tests.rs": {
+      "sha256": "4fc0e556ba08455748a70f117d498359d7e7c37df52f8e55175f292df22f0157"
+    },
+    "astro-charts/server-rust/src/runtime.rs": {
+      "sha256": "c2e83022e3bdc3dd95b8f41b908ff8e1f8d84c458b7ad6e306f9d56245c87282"
+    },
+    "astro-charts/server-rust/src/security.rs": {
+      "sha256": "a5abf4a3f7a1d0dfbff05a270e950ef6335dc505ddda2a0ff5033d6ad6c79522"
+    },
+    "astro-charts/server-rust/src/signing.rs": {
+      "sha256": "155e1b2706616e6e946e6f5b29d8e5a5b25a279c2f1a481495f71b9eb427ee48"
+    },
+    "astro-charts/server-rust/src/state.rs": {
+      "sha256": "8b975d1c737d5e1ed67456eab740bb9c9b1232940655326460e1ec9fff79a53e"
+    },
+    "astro-charts/server-rust/src/strategy.rs": {
+      "sha256": "a0f280be1a8e319214d49a4a7df779e434bab6e61a6eb4e306b4e1da901723e4"
+    },
+    "astro-charts/server-rust/src/transits.rs": {
+      "sha256": "1352cd75961b684fdd755c191ec14d536053d884c4e13fea10a3a88f8d7a91c2"
+    },
+    "astro-charts/server-rust/src/vault.rs": {
+      "sha256": "d67e83de6c1b6fdf5a1822fd3cbedd2ce427660a3479ea85e53d81447b626425"
+    },
+    "astro-charts/server-rust/src/withheld.rs": {
+      "sha256": "4ed4385151643ae74637380396bc095328fb673cb4b4235eeccb8a4948902997"
+    },
+    "astro-charts/server-rust/tests/fixtures/vault.json": {
+      "sha256": "9b5e378420fc44296be3f05eb66428e091c8044c68f46cd4943f5d851f4bdbb7"
+    },
+    "astro-charts/src/App.css": {
+      "sha256": "1cf6e324df060cc1032124c3452a559dbe5ca41242b741071eb6dfb80037ff9f"
+    },
+    "astro-charts/src/App.tsx": {
+      "sha256": "cfb8883d3f02f69d188ff89233a99e45eb3eac45354a3e78e24c651156bfdc50"
+    },
+    "astro-charts/src/components/AssetSignalSummary.tsx": {
+      "sha256": "45a914d1c01a957166f0a50af2f289302337868b2110d13deb41788966d1407b"
+    },
+    "astro-charts/src/components/AstroCartography.tsx": {
+      "sha256": "515b55954721f5577b9e8b18d94fb9dc6852319a84924767f783b51481a53952"
+    },
+    "astro-charts/src/components/AstroClanker.tsx": {
+      "sha256": "46762d07ca6ae26cd8fade9243ccaa8ac59d4ab2e524230c3498d1420932e32e"
+    },
+    "astro-charts/src/components/AstroMapReadings.tsx": {
+      "sha256": "8c01ef64281a07a61c71aeb120f52065607e029067704f15ff3eea230f7595bb"
+    },
+    "astro-charts/src/components/BacktestPerformance.tsx": {
+      "sha256": "487121b21ea2a9ffc68589219a9e945325d1e388f74a741ef7b1564987b83fe0"
+    },
+    "astro-charts/src/components/BirthCards.tsx": {
+      "sha256": "19304c865ba2e315f8ba5cc932f84ff26fd12449a04be4c1635ab3626d723934"
+    },
+    "astro-charts/src/components/BirthDataForm.tsx": {
+      "sha256": "1cd2b648dc519d573422bc3f84cde845ba3bca081132859de6b072f68b50accb"
+    },
+    "astro-charts/src/components/BirthTotemCard.tsx": {
+      "sha256": "a9449c6457fc5b3342c15cb65ac500e3f4ca19611ba8f3f59abb55548d9a34f7"
+    },
+    "astro-charts/src/components/BotStrategySelect.tsx": {
+      "sha256": "66bdd39cc90541828df3d7ffc7d52f5c43e1b74af7f2ebaf37f93a7bb8e831a6"
+    },
+    "astro-charts/src/components/ChineseAstrology.tsx": {
+      "sha256": "478cddcd35b9ff600b9d0ec16dcff21856d83f6f8aba9761371bf13a3ac52776"
+    },
+    "astro-charts/src/components/CommodityChartSection.tsx": {
+      "sha256": "b06465819d4f02d939c2ee8805ee070bed9f0826c26f09d79f9e131a717c0b25"
+    },
+    "astro-charts/src/components/CommodityRealTimeChart.tsx": {
+      "sha256": "eb27ea923505306037c8d8faf1015f9158f8436bab2043d58595f10c763da910"
+    },
+    "astro-charts/src/components/CryptoChartSection.tsx": {
+      "sha256": "3d5e3de31b7761e7637e83fe59992061e9e20a4c9d60b872ab0834346beb06ea"
+    },
+    "astro-charts/src/components/CryptoComparison.tsx": {
+      "sha256": "4abe3ec4c55f99cf23fb285d17b5f2d38e1545d88144b85b5af1f70dde790889"
+    },
+    "astro-charts/src/components/CustomCryptoSection.tsx": {
+      "sha256": "fb8fda0bc807e0526a90736ffb1c997e671158efa82bcba2cfdc33e33947568f"
+    },
+    "astro-charts/src/components/DailyAudioBriefing.tsx": {
+      "sha256": "2511e4832161607399094513208ec71471f495d5be183b4fad8bf1ce925d4438"
+    },
+    "astro-charts/src/components/DayPlans.tsx": {
+      "sha256": "e0026119bcdd434c7e81fdaa038b840bcdaeca15d4c4d28302c0198d442f5a17"
+    },
+    "astro-charts/src/components/EquityCurves.tsx": {
+      "sha256": "b8793f63fdfbb09391261bbaec80769475cde8ca57e1a92e997e43cc08dc117d"
+    },
+    "astro-charts/src/components/HermeticJournal.tsx": {
+      "sha256": "a2be1f6af750e5adf8cfba1d11b1e309755eda98973f83594f853fe6d64a2cbf"
+    },
+    "astro-charts/src/components/HyperliquidChart.tsx": {
+      "sha256": "97d48615cf2c53617776748da413ca52275c12812faa515cadf193ff81169870"
+    },
+    "astro-charts/src/components/KabbalahAstrology.tsx": {
+      "sha256": "015686669ce43b5cf58ca4711d73d6a9f645c88f5c51586591e0e9aa66ad3b90"
+    },
+    "astro-charts/src/components/KabbalahPersonal.tsx": {
+      "sha256": "f0c1ff379c7a0ef294996d4ba0470fb534af5e36c304b5016296c87695f9d7ad"
+    },
+    "astro-charts/src/components/KabbalahTree.tsx": {
+      "sha256": "70da2dc24ac3cd475cfa9050abb6b23e3297b5da85f7813c5eb95fadad5dc28c"
+    },
+    "astro-charts/src/components/ManualTrading.tsx": {
+      "sha256": "19de1d5f441f6df86f90da49dd5924014dae21e4d0ad74877bb4ff06c206549e"
+    },
+    "astro-charts/src/components/MarketOverview.tsx": {
+      "sha256": "9c16c978ef6c211c08c8a1019b5586e25769656518eda61c3b89075e0716a9cb"
+    },
+    "astro-charts/src/components/MedicalAstrology.tsx": {
+      "sha256": "c3cca78ac6948063b1d53d05d5aaef0fc5503e605170e3fcd8c04030ec83837d"
+    },
+    "astro-charts/src/components/MusicPlayer.tsx": {
+      "sha256": "6f9b45939854777faedae42b1007d417147bc768bf8e8ee8b8e502c6522a2d89"
+    },
+    "astro-charts/src/components/NatalChartWheel.tsx": {
+      "sha256": "83588430c2550683481be95f4c1611e2da26c6c3fe47e650e2d8cf049c6206ba"
+    },
+    "astro-charts/src/components/NativeAmerican.tsx": {
+      "sha256": "c4b6580b001f63159d713251365cb048a9a1420d8da8375b72043f881ff6053e"
+    },
+    "astro-charts/src/components/Oracle.tsx": {
+      "sha256": "dad5dce12d756e30259465bdb4811e407361d6b09c66d19328a6f0dac7375247"
+    },
+    "astro-charts/src/components/PersonalCalendar.tsx": {
+      "sha256": "19f1dd285b6397171b8de1093723407dde238722f852a897eb91de86493df167"
+    },
+    "astro-charts/src/components/PersonalChartSection.tsx": {
+      "sha256": "706c7ce70c35ee6c751b620f2d863b66959f7598ca901490d4f0a557bb7ff996"
+    },
+    "astro-charts/src/components/PositionSizeSelect.tsx": {
+      "sha256": "fb0d1d065d8c1eedc1f470eca85b4114be5829fe2d28a598f7594db72478d195"
+    },
+    "astro-charts/src/components/PrivyAgentSetupButton.tsx": {
+      "sha256": "eb4e37a4a3a4a755874afb93c1a82c508f99f19eda6fb4e00b8651f6944ba5cc"
+    },
+    "astro-charts/src/components/PrivyManualTrading.tsx": {
+      "sha256": "c5671f681f69e9df45dace85285f18b330afdb41e66e58abf08aa31af7093142"
+    },
+    "astro-charts/src/components/RealTimeChart.tsx": {
+      "sha256": "a1ed0ce8fda44d6808e17b4d6645651f5d99f273a72108e329f78f9850c08852"
+    },
+    "astro-charts/src/components/ScreenErrorBoundary.tsx": {
+      "sha256": "a6cd3140bdaa5d754e1e854881d4a3d1c89c279cb46bf98ee49acef6c3f1d780"
+    },
+    "astro-charts/src/components/ShareButton.tsx": {
+      "sha256": "0e9d39d0e38693611308a5a96f6c32abcdf252d62edeac2ac62c04df3abb6d35"
+    },
+    "astro-charts/src/components/SignalSource.tsx": {
+      "sha256": "fe39774839802d4e21f2099180db5f9fac55d4f876bc049574f8fdc7d580dcac"
+    },
+    "astro-charts/src/components/SleepDiaryFields.tsx": {
+      "sha256": "55470551d75173e95cf45207f1a420fae13705deaa22b9409693760740d50d60"
+    },
+    "astro-charts/src/components/SocialDashboard.tsx": {
+      "sha256": "ff862388c934531228d5bf4241415eb55b4af858837089675eb536b89b8bc0fc"
+    },
+    "astro-charts/src/components/SubscriptionBanner.tsx": {
+      "sha256": "757961f8fb964215463ba4561f6ae58306297b7d32f2006eb63b58b9affcb3cf"
+    },
+    "astro-charts/src/components/TarotLogo.tsx": {
+      "sha256": "d0a44339cc2b5c941ed496e052dc6bcc8b3bb4497c859b79810f371508b0469c"
+    },
+    "astro-charts/src/components/TarotReading.tsx": {
+      "sha256": "3a781570566c0804ec181bb3550cb19c4f4b716a60821146e8e0fb60dfa4a309"
+    },
+    "astro-charts/src/components/TarotSection.tsx": {
+      "sha256": "cdb2fe0410e69ba39071d82da0035f8fbdb3ddba4b437fad8c6847e9582ec77a"
+    },
+    "astro-charts/src/components/TransitTracker.tsx": {
+      "sha256": "bc393c82faee4c484085100bf3b8b51cf75e4ebf7a0d810995c16a598ed158c2"
+    },
+    "astro-charts/src/components/TrumpChartSection.tsx": {
+      "sha256": "d85c614854578f3b4593fe676c4960ed03acc1698fce37b782dfd3b743fd402e"
+    },
+    "astro-charts/src/components/UpgradeCard.tsx": {
+      "sha256": "849547578232bf202b34239ff54413a69a26cad73d329bf8b022d64aa9cafeea"
+    },
+    "astro-charts/src/components/WeightedOutlook.tsx": {
+      "sha256": "a47cf91423105241057a52af8cef194799c5ffab81d68870cf038e4a3943730a"
+    },
+    "astro-charts/src/components/WellbeingReading.tsx": {
+      "sha256": "224be33a1eb8f6d112a252b7ccc5fbfa55216a10aad818dba7f8a3f861d7477c"
+    },
+    "astro-charts/src/components/WellbeingSection.tsx": {
+      "sha256": "7ab4cd021ed3a19aeccb13cdfff8f8232053f720ce298194910014bc2e07f9ed"
+    },
+    "astro-charts/src/components/YourDay.tsx": {
+      "sha256": "ae17f1cc7e6aafd2edb58ecfe75f679ce4c091b06a4e3c7e12543ee7e40edc1e"
+    },
+    "astro-charts/src/components/bot/BotActivity.tsx": {
+      "sha256": "ea10e7ec61083b5ca5382fe9f667bc6ba7bfb838b33002ff9dd4ec03dbb74e76"
+    },
+    "astro-charts/src/components/bot/BotCoins.tsx": {
+      "sha256": "467425328cc629c6627c20b8ea6c6873bf1d288600bc9a0fd0a7f3f6518651d1"
+    },
+    "astro-charts/src/components/bot/BotHero.tsx": {
+      "sha256": "e996d8c8f95eec6f0f7e1597c8083ba73c675fc7471f0d06821c70c9aa573ea0"
+    },
+    "astro-charts/src/components/bot/BotOutlook.tsx": {
+      "sha256": "99e0cbb32e74e2e730c9cc85601238fce56e54fd6518fed19b00619b5c0e6105"
+    },
+    "astro-charts/src/components/bot/BotPositions.tsx": {
+      "sha256": "bd6aedc9d01303fa79f233b9a5ab1c36de63b8e4691f20dc29a2eb0d4c288199"
+    },
+    "astro-charts/src/components/bot/BotSetup.tsx": {
+      "sha256": "21f78da780e0ca405d05f0cdc082e4886224bc5bc3a3dedc7ad0dfa69a9ec7c1"
+    },
+    "astro-charts/src/components/bot/BotWallet.tsx": {
+      "sha256": "58fc8fc69df60ac30d3c015a8a47c8e57b4a168d3788a0c0e372ab639c525c45"
+    },
+    "astro-charts/src/components/bot/MarketBar.tsx": {
+      "sha256": "46739af4225f04679951b99f886374b593f61ed44d631003a5ea1bc081fb4472"
+    },
+    "astro-charts/src/components/bot/OrderBook.tsx": {
+      "sha256": "c2f5fde9ecef0e292fcc3342a83737644f996a719106094bae39352e1e5aac5d"
+    },
+    "astro-charts/src/components/bot/PositionsTable.tsx": {
+      "sha256": "937302f33d18f237de0e03cb26792cabf841e41d83c005c0786c5935e0839239"
+    },
+    "astro-charts/src/components/bot/TransferSheet.tsx": {
+      "sha256": "d6c129e71abc73a80a9514fd6061c0c2726652eb9723b43e110d4d1d186c75c0"
+    },
+    "astro-charts/src/components/bot/calls.ts": {
+      "sha256": "f37d5a71ec61c6f309a6910adea3060c345d06ac2565a2276d63ef7a10af47c0"
+    },
+    "astro-charts/src/components/bot/format.ts": {
+      "sha256": "322b4e8810ea42943b899a7f797f75358e14b5d365ea29255335fb37493e8959"
+    },
+    "astro-charts/src/components/bot/ui.tsx": {
+      "sha256": "4fbf9867f24f322a2e8e56c086edbc719a47b8f9775f7f525a23a8ddb9e8c944"
+    },
+    "astro-charts/src/components/compare/ComparePage.tsx": {
+      "sha256": "2a35649f5125ce5b759c7b5fc72a3f7c90a12e201e4fe581e14e66f8c0bdc81e"
+    },
+    "astro-charts/src/components/compare/Depth.tsx": {
+      "sha256": "c56e8317ade4788c687bfd08300f35bc73fbc46e15a0f0f161df5ac69af01fdb"
+    },
+    "astro-charts/src/components/compare/LinkPanel.tsx": {
+      "sha256": "13e0bf12d60a7f27cf50a66bba5104b4234b49906b83aa82dd7f202483db1a25"
+    },
+    "astro-charts/src/components/compare/Reading.tsx": {
+      "sha256": "bd9d236783b48e999e96fad3ce4f94e8422059fe6bbb2d68311dfc32c4f5b42f"
+    },
+    "astro-charts/src/components/compare/WithPage.tsx": {
+      "sha256": "debcbd9af5b200a660be81df79e196787aaa6097cc24ddbbd80c508d7c7791de"
+    },
+    "astro-charts/src/components/found/FoundPage.tsx": {
+      "sha256": "3b35abbffead04ba22cc0625efefbc20d635cc666727a14d4ade0c92ac0d5caa"
+    },
+    "astro-charts/src/components/found/paths.ts": {
+      "sha256": "276174553a880224f198f0e8fa5a6bd1e212f69982a8d9bc4911d32e52be2864"
+    },
+    "astro-charts/src/components/landing/FogEffect.tsx": {
+      "sha256": "f17541ad3927029c35e22a4a7b3ba1a7d7ed74333d4cb75a9934941f568b8a39"
+    },
+    "astro-charts/src/components/landing/LandingPage.tsx": {
+      "sha256": "299edc0e32512bea4172ca78ad811c61a60f22cd4f9c086fdccb4eccd502ddf1"
+    },
+    "astro-charts/src/components/landing/LandingShowcase.tsx": {
+      "sha256": "f9527d2a6e82aeb65c83d006e98b4dd441fbe6464fb598befadc12e398e8fe80"
+    },
+    "astro-charts/src/components/landing/doors.tsx": {
+      "sha256": "3b47e80b0caeab47d3595bfcaeab23eaada757c9b9998caf843e7ab39b27f4bb"
+    },
+    "astro-charts/src/components/landing/feature-deck.ts": {
+      "sha256": "ace621d493e7be1c65fb1db6e68dbde7c5b94f1c61a3c817a2383b195db7dc19"
+    },
+    "astro-charts/src/components/landing/landing-v2.css": {
+      "sha256": "2c8cab9e87507bc233413872dfcc300212ceeaf81401376a57fe4c00785d5819"
+    },
+    "astro-charts/src/components/payment/CryptoPaymentRecovery.tsx": {
+      "sha256": "0594875757c75f3a49781c478c752d26c996008f77db4fb0ab24fa1cf8d5091d"
+    },
+    "astro-charts/src/components/payment/PaymentModal.tsx": {
+      "sha256": "b00f17fcb731fda3f566053157660590dda2d04770814527aa6d9f9ede8c602b"
+    },
+    "astro-charts/src/components/payment/PaywallPage.tsx": {
+      "sha256": "6ac41ea5c22bdb18afb923f8146ada740b4bd9a829be5de34732641c55c218a5"
+    },
+    "astro-charts/src/components/payment/plan-review.ts": {
+      "sha256": "2bc0077d9eaf391b63f046a03cd78a5fe0c8c1b819785ae3c5275101424d9792"
+    },
+    "astro-charts/src/components/personal-chart.css": {
+      "sha256": "074bd63c1dea48956fd61689fa173f587b7cb8abb220dba71841de5acd7dde82"
+    },
+    "astro-charts/src/components/signals/AssetFilter.tsx": {
+      "sha256": "6b2e5d826e0738fdc81084dc6f3f7fb7e5e71804a06f9864eb97580e594c976c"
+    },
+    "astro-charts/src/components/signals/SignalChart.tsx": {
+      "sha256": "2ca677c7a0cf82ab80a2b62a88fe4260eee1feee7e4802e220ecc01f6578fed5"
+    },
+    "astro-charts/src/components/signals/SignalsPage.tsx": {
+      "sha256": "b32bb61b827fc35c0bde1dea9f2cd793e2dc9355c6c8caab9810afd5e05148e6"
+    },
+    "astro-charts/src/components/signals/asset-birth.ts": {
+      "sha256": "e501af5d9a27fc5b8fcb237e18a7985410cf1f6eba3ad7ec953c10dfccb1724c"
+    },
+    "astro-charts/src/components/signals/assets.ts": {
+      "sha256": "5e33089203b315fcc2e9b3674e469b2577900cbd7312e7a656c1d74729c6855b"
+    },
+    "astro-charts/src/components/signals/kabbalah.ts": {
+      "sha256": "e9a651f74e6bd007428418626d690def6ca5d1c17351e4d0906eb2e3ecae2dd6"
+    },
+    "astro-charts/src/components/social/SynastryWeave.tsx": {
+      "sha256": "e6fdd3d1cf9c197daa1c9720776cc3247a370bc3def762cea1c26b1e6f3f3337"
+    },
+    "astro-charts/src/components/social/avatar.tsx": {
+      "sha256": "a5bb3d17a51327740847a04ca211634b4814f215fe1b325521b1e823852d0d93"
+    },
+    "astro-charts/src/components/social/format.ts": {
+      "sha256": "ac8f6ef6e7fe735490abd43b0cddcbcd7173163cb313050a8e921fc67d5cd4ae"
+    },
+    "astro-charts/src/components/social/icons.tsx": {
+      "sha256": "e753c0e39338fa4732dbc066785eef2567ddab66695f0ed5cb0f1355fe38eab9"
+    },
+    "astro-charts/src/components/social/profile.tsx": {
+      "sha256": "b4d4c8b20de400e7d4893de632f1e3327cbd8434abcb28ea9d25771878035903"
+    },
+    "astro-charts/src/components/social/sheets.tsx": {
+      "sha256": "19a7531e1a19b1e2c386f7ac27a6a78f6e5668304ebd346620b15e39c8751504"
+    },
+    "astro-charts/src/components/tarot/SpreadChooser.tsx": {
+      "sha256": "b4ff72de105faaa5ca7b91e7a6857001f895ee88c0b2fe36dc0c17c62892a76f"
+    },
+    "astro-charts/src/components/tarot/SpreadReading.tsx": {
+      "sha256": "67ed528cd340730d89e33feb18f72a9751636592017c94a79fe2d51f7be7cfa1"
+    },
+    "astro-charts/src/components/tarot/SpreadTable.tsx": {
+      "sha256": "d72805cfaa0004912396bba1fd5e980b93e5015dbc245d06b455444db9777524"
+    },
+    "astro-charts/src/components/tarot/cards.tsx": {
+      "sha256": "7b1bfaf83d43986f8e9b5d0a7e8f7b3d94d10b883121244b8b3d6337b6cca311"
+    },
+    "astro-charts/src/components/tarot/positions.ts": {
+      "sha256": "54653498ba54ba7c2a4bebbd906ef080ad88cc846c88460b53e294850183b26c"
+    },
+    "astro-charts/src/components/tarot/spreads.ts": {
+      "sha256": "5cacfac6d0cb990db88cf2f8d7a49e5850aaaf2c5fb1b183439b6435e8a1f976"
+    },
+    "astro-charts/src/components/ui/AstroExplainModal.tsx": {
+      "sha256": "a91239ff7d2ae69ae784f2ebb3753e7d806ff7d19820d5c56c6593fcf49fcd9a"
+    },
+    "astro-charts/src/components/ui/Glyph.tsx": {
+      "sha256": "5002c64764df45e099587e193a453f83db7619756fdce74668855d7d8cc8c20d"
+    },
+    "astro-charts/src/components/your-day/AdviceSheet.tsx": {
+      "sha256": "ff94020840dde6514e5faefd499189e84b561c9ee98e0d49bfcde2ea6899bdf1"
+    },
+    "astro-charts/src/components/your-day/ChartChallengePage.tsx": {
+      "sha256": "171002939af8eadf9c4ef808b73bbaaabca4306d955235c627c7a76c9f881aeb"
+    },
+    "astro-charts/src/components/your-day/DayLayout.tsx": {
+      "sha256": "e896c107d21fe59ce3867aa5af445ede0003a6eea8dfcd5d574ffbb78c03c90a"
+    },
+    "astro-charts/src/components/your-day/GuestDay.tsx": {
+      "sha256": "fd8360f90335b3094d7a9ee64e0564433557308ae2df4689b048903e53f02441"
+    },
+    "astro-charts/src/components/your-day/JournalDailyReading.tsx": {
+      "sha256": "094c04afde51567c24001af4e74284bc13d1d37c96349f3ae9caaa23a3867c8b"
+    },
+    "astro-charts/src/components/your-day/LineSheet.tsx": {
+      "sha256": "07f546bcb773abf520df13c244089fa5a743cb16dedb69e8181ee682e85776fe"
+    },
+    "astro-charts/src/components/your-day/SkyShader.tsx": {
+      "sha256": "360fc2db0b85cf1675ae64721f19e05c4800e661d2e8624a0170c1d51df78f38"
+    },
+    "astro-charts/src/components/your-day/catalogue.ts": {
+      "sha256": "ca11836e8eaef92117cf5ea31ac8aa3b951e81be7d53b34a77ef9158038bc153"
+    },
+    "astro-charts/src/components/your-day/challenge.ts": {
+      "sha256": "74654215d65f9891e84f6174290d5753c4dbdb2ff7eeddaf0e28d14045dc4288"
+    },
+    "astro-charts/src/components/your-day/faces.tsx": {
+      "sha256": "6f5dcf4afd1e2ae9dd7a7d02fdec0688fc6dc1c02d6a92f491f0b403d8eb767f"
+    },
+    "astro-charts/src/components/your-day/here.ts": {
+      "sha256": "c6d1fd869df4f88f808f7e17ab2a8ba7c3ca0c6babdf1eee68eff3a9d55d8968"
+    },
+    "astro-charts/src/components/your-day/line.ts": {
+      "sha256": "c6176eef09ba88654cba9621ae7a64a3d77373b0d26a563e59debb61fee621f7"
+    },
+    "astro-charts/src/config/alchemy.ts": {
+      "sha256": "de2a47ecdfc8c877a9bd1f2859162e58635a5ecb938cc9dcf69207afa6bc3bfb"
+    },
+    "astro-charts/src/config/privy.ts": {
+      "sha256": "7e1df200e5d30784db7e93ada802371da621946e89f4372314902ead7a889e4b"
+    },
+    "astro-charts/src/config/privyMigration.ts": {
+      "sha256": "cd7b3657aeba20652776e0785856531178ca63e4058e1aa86a01bd06f40f77bb"
+    },
+    "astro-charts/src/contexts/AuthContext.tsx": {
+      "sha256": "42ec6b522b55bf5541e6a10d86a834c65a0e564f0ab567db88da2dd156eef649"
+    },
+    "astro-charts/src/contexts/GuestAuthProvider.tsx": {
+      "sha256": "3b6fa2410f94052e0d62275a4e89867302a9b07ee584a3e17b699352e5338534"
+    },
+    "astro-charts/src/contexts/PrivyAuthProvider.tsx": {
+      "sha256": "5a789d3392adf802a7e570604774d376b47b5f6f38d9291e289c7f3c20676fd6"
+    },
+    "astro-charts/src/data/public-curves/BTC.json": {
+      "sha256": "392a675e323a01248f6fdd77dd8fe08e0246091a81f9345218700fadd9d51002"
+    },
+    "astro-charts/src/data/public-curves/DOGE.json": {
+      "sha256": "56552610678197f6418f727e2bd3e9444d52858aef8643a54a2e02d072df0e68"
+    },
+    "astro-charts/src/data/public-curves/ETH.json": {
+      "sha256": "159c98126b65a83a3c21cdb9a41430ad1c3113392e569bc0d94f7209fee1d848"
+    },
+    "astro-charts/src/data/public-curves/GOLD.json": {
+      "sha256": "187213cac8135174875bea7049d0753705c2202c6bd258f5ee0852a346af96d3"
+    },
+    "astro-charts/src/data/public-curves/HYPE.json": {
+      "sha256": "fcba7bdc9a410b41ad73bfc1cb8df411d10779785852a22eebac220f34d0f318"
+    },
+    "astro-charts/src/data/public-curves/OIL.json": {
+      "sha256": "77454cb2b3ed81d04862e71ff9c482d82942a6935232086aae960b6518eb24b2"
+    },
+    "astro-charts/src/data/public-curves/SILVER.json": {
+      "sha256": "c123a2c1efa4cdd088c73a6eb5d65658c1e53135cb011b3f375dc9b68bb99745"
+    },
+    "astro-charts/src/data/public-curves/SOL.json": {
+      "sha256": "5722d8159797dca4332f66f3b45ed3705565f79c8096359d0afc9e9bda042113"
+    },
+    "astro-charts/src/data/public-curves/ZEC.json": {
+      "sha256": "09f8753d5a5389a4c7304f32f8d185c74e0642db055b70c2d98773fab0d8b3f3"
+    },
+    "astro-charts/src/hooks/useAssetBotSignal.ts": {
+      "sha256": "585a06c1b494d53b9449b812807f2d9350f4b919d3f0dcb363822c5c23ff3e85"
+    },
+    "astro-charts/src/hooks/useBotSignals.ts": {
+      "sha256": "b065b195a9a777ffdcccaf53fff3e051f39294f713b07cb6532013c053be1362"
+    },
+    "astro-charts/src/hooks/useChartComparison.ts": {
+      "sha256": "5df23dada4a9039ed0733aa97bf7ca424ff4c8a2dc05b51391dbf7cd86c19760"
+    },
+    "astro-charts/src/hooks/useCryptoSignals.ts": {
+      "sha256": "683916a541563ef50814c06bdc3691d55e24637b7d94bf8aa456d21537f13c48"
+    },
+    "astro-charts/src/hooks/useCustomCryptoSignals.ts": {
+      "sha256": "e70b4e7ed001042244985a5635934422018cc17bab43cd6aa8f7d5aee03f895a"
+    },
+    "astro-charts/src/hooks/useHyperliquid.ts": {
+      "sha256": "ec570974f9672deb843e682d5115fa7f1f0bfdf34dd31ab34196c65a33a2faa0"
+    },
+    "astro-charts/src/hooks/useLocalDay.ts": {
+      "sha256": "1beb31e7f9908f2e266f40fd45fbf04632de63dfbe9a56b8ecfce402ff23d81e"
+    },
+    "astro-charts/src/hooks/usePaymentAccessSync.ts": {
+      "sha256": "243e9b9a42f85a626b660c4bb647558d84261249f6182de93bfd80f86f874f50"
+    },
+    "astro-charts/src/hooks/usePrivyAgentSetup.ts": {
+      "sha256": "4b0da4ce64a6b07510c02fd23cb6ade7435bfa6f28a908886936f19ac4b1ff99"
+    },
+    "astro-charts/src/hooks/useServerSignals.ts": {
+      "sha256": "9dab9445b4006a0c803764460d0647ac5d7eb6aaae5d93123854ce27be0e91ef"
+    },
+    "astro-charts/src/hooks/useTradingConfig.ts": {
+      "sha256": "db999acc065b80af5c538dd0396f7aa2f5d7d6245adac90f881390e200d50161"
+    },
+    "astro-charts/src/index.css": {
+      "sha256": "a6d02972d31d1b39d65c7594ad9678133bb0f8399b5e63bfae9c4de6b3d16f06"
+    },
+    "astro-charts/src/lib/hyperliquid.ts": {
+      "sha256": "963ab7119edc49c8257de5e307fdf0e9be01491ae20af9dbdf991d7196a5f3e3"
+    },
+    "astro-charts/src/main.tsx": {
+      "sha256": "39ca6a0ba8ecf794f1b1caa5187176679370eac017057b0d1ea170d5ba1d2540"
+    },
+    "astro-charts/src/mocks/MockAuthProvider.tsx": {
+      "sha256": "b3919a36090ef1b62feceabbabfe6c1f37151d734adfd9f2e543e46ad9477197"
+    },
+    "astro-charts/src/mocks/fetch.ts": {
+      "sha256": "974527f7e443c00aa8a7147b5f35d3ec409990a2d91cb018cffeb20b9c3ffdb5"
+    },
+    "astro-charts/src/mocks/fixtures/oracle.ts": {
+      "sha256": "2e0ae006432335963dafbcf0871ab55706d55ea34eed54b12aca15400be5be8e"
+    },
+    "astro-charts/src/mocks/handlers/astrology.ts": {
+      "sha256": "429b961c8581add6d55396d87a366fedaa56fbfccb0a615d3ff59a71e0400f1e"
+    },
+    "astro-charts/src/mocks/handlers/auth.ts": {
+      "sha256": "fb2d4de48571e4c299851e5ee807d62b72a1966e5d4d7aa9643231ab849c9602"
+    },
+    "astro-charts/src/mocks/handlers/bot.ts": {
+      "sha256": "4b58929e18440fcb12c8086394da0760ed2f34b1366727695f1b79ddac170319"
+    },
+    "astro-charts/src/mocks/handlers/briefings.ts": {
+      "sha256": "f869f78cfed6185ea3d42ca831f51880561f59bf768509b6e20f9bbfd9e9e30b"
+    },
+    "astro-charts/src/mocks/handlers/index.ts": {
+      "sha256": "999c0ffb0edae7a3b6e44d875e0b114e55f51a5eed585ff1db997934ce082907"
+    },
+    "astro-charts/src/mocks/handlers/kabbalah.ts": {
+      "sha256": "67cd1c5c60a757571a9fcb570fa69e56ae4fe77674e78e5e876c535c60f57994"
+    },
+    "astro-charts/src/mocks/handlers/markets.ts": {
+      "sha256": "3513f1ffe51e2fa6b0c4891d46318b3f03397e8ab2bc75b519815f51c2e091a3"
+    },
+    "astro-charts/src/mocks/handlers/payments.ts": {
+      "sha256": "c79751bd0bd4301c74746ce4a0996b30426799137c5ffea17cb8cae696e0a3e3"
+    },
+    "astro-charts/src/mocks/handlers/research.ts": {
+      "sha256": "375312ba8c348b3fac75a47551762564b400d420c938ccbd0f92b1823391bc51"
+    },
+    "astro-charts/src/mocks/handlers/social.ts": {
+      "sha256": "c767ab50b65c41b8a9bf2f71c20d74804d97e9c806b05ba6a8a10f1e5e82b22a"
+    },
+    "astro-charts/src/mocks/handlers/trading.ts": {
+      "sha256": "b7f94db55243b06a8ad11837de1c3064476bfbaf3a5b927e2c2055045c523fbf"
+    },
+    "astro-charts/src/mocks/handlers/wellbeing.ts": {
+      "sha256": "e8a059b81b1a14afa5aec8bfa5ce80fa587988d7c3109be1e0bd8d32003af506"
+    },
+    "astro-charts/src/mocks/index.ts": {
+      "sha256": "543b3d2ab8865188754b60b6022e2f653d2349a52bc813fb37c0f06a9c6de9b2"
+    },
+    "astro-charts/src/mocks/mode.ts": {
+      "sha256": "e44fef4e9ae46d5317f793fc1a1813db24e3ca55307b5dd34a9d87e99fc4916d"
+    },
+    "astro-charts/src/mocks/user.ts": {
+      "sha256": "2870a7d7e5e39bdb3dfc9152baa6efc833484a944077ce651b13a2a1d6c2add7"
+    },
+    "astro-charts/src/redesign/redesign.css": {
+      "sha256": "bf33d1d7654e0d53fea8ebc40f6dd2d4030af6e1664de252b38e2e34def0ca5f"
+    },
+    "astro-charts/src/redesign/shell/AppShell.tsx": {
+      "sha256": "1f150380c3dc258b82038a91c762aa8233d5ecb9644ceb5c0482e60f52bab1b6"
+    },
+    "astro-charts/src/redesign/shell/SoundControl.tsx": {
+      "sha256": "f71612a872816d8accc247497731f04340bc85ceac97e1ee51f39f7073e31a72"
+    },
+    "astro-charts/src/redesign/shell/nav.ts": {
+      "sha256": "959c80e1eabaffb8571ba08f2cfa8ee0d31d3890d6cdf36be94cb5e7514e83e4"
+    },
+    "astro-charts/src/redesign/ui/AssetLogo.tsx": {
+      "sha256": "c3ac4cf562bf0981bbd558ef28d43bd16ef390226d899c34804e4f20fec28e7d"
+    },
+    "astro-charts/src/redesign/ui/Button.tsx": {
+      "sha256": "a2c951ccdddd055403db29e3a7ebe67d45168df6fb2c35518aec68661e64a067"
+    },
+    "astro-charts/src/redesign/ui/Collapse.tsx": {
+      "sha256": "56a6cbd030f88f70f3e345b312abbaecf21947da33fb5570046c2ee4266f9f5b"
+    },
+    "astro-charts/src/redesign/ui/Icon.tsx": {
+      "sha256": "1cdb43b9c8436100d315552c97d3837d932d7d9ade374bbee3becd51282ddabb"
+    },
+    "astro-charts/src/redesign/ui/Layout.tsx": {
+      "sha256": "811e9122ec56bdaf161caa86432af51de35ffd5ccb1191816ac979371c562461"
+    },
+    "astro-charts/src/redesign/ui/Marks.tsx": {
+      "sha256": "c23bb08b34e475a0d99e2189d4c967855a1797efec15aa75681a53dbbf6285b7"
+    },
+    "astro-charts/src/redesign/ui/Segmented.tsx": {
+      "sha256": "270ecbb6b98d9c1791bccb17baebb81d838745f4e4f1bf2724d68bf1c6ec9c6a"
+    },
+    "astro-charts/src/redesign/ui/Sheet.tsx": {
+      "sha256": "7cdb852b1e3fe60afb2a0fac62db7c7815c46f6e3a1862839ead2a9eaa97c4be"
+    },
+    "astro-charts/src/redesign/ui/Skeleton.tsx": {
+      "sha256": "537258edb1d06ddf58d7bee930557e164678d67610aad876098a78769c177176"
+    },
+    "astro-charts/src/redesign/ui/assetMarks.ts": {
+      "sha256": "27be9808313d1cc07d33faf6c270ad8f837ad24833a3bb9efc1e8102da65e3df"
+    },
+    "astro-charts/src/redesign/ui/cn.ts": {
+      "sha256": "653811a37056355ced62b4b933d0495729bf8b7a2c2dadc82590b0d2f4b686f2"
+    },
+    "astro-charts/src/redesign/ui/form/DateTimePickers.tsx": {
+      "sha256": "4643de48b6ead1c62a10cbfcf55955f1a4f6426b902c0bdbcf5949d1780ccc5a"
+    },
+    "astro-charts/src/redesign/ui/form/Field.tsx": {
+      "sha256": "25ccc6a7db4d5ce4b09e36604ec0f336ea62f8dadd09457939af498657152d3f"
+    },
+    "astro-charts/src/redesign/ui/form/PlaceSearch.tsx": {
+      "sha256": "a4161cd7dc8a7448c21026090ac7ce68a7fc4d4bf6682b54f9f4a2b7d3b4ad13"
+    },
+    "astro-charts/src/redesign/ui/form/Stepper.tsx": {
+      "sha256": "a0bb02201d814f0db74b89fb45bd4beab867c3c33a959f0a337f1479ab25af4f"
+    },
+    "astro-charts/src/redesign/ui/form/Wheel.tsx": {
+      "sha256": "b6c118eeec9dc232eea2e1f306d770f0e1364d6c5baaff9b50cfc862938f7ec6"
+    },
+    "astro-charts/src/redesign/ui/form/dates.ts": {
+      "sha256": "d144ff25391836acc0fd07589df4738613b76c6483b33107410b8906a9a04e7a"
+    },
+    "astro-charts/src/redesign/ui/form/places.ts": {
+      "sha256": "b8decfcb0d15b0699ae566d505354dc611bc070f24b161fd0110ca7cbe9809fa"
+    },
+    "astro-charts/src/redesign/ui/index.ts": {
+      "sha256": "3bf48668cb64559b125a859c9697a7cb1bd22bea897db6dcf111f50b06fb1460"
+    },
+    "astro-charts/src/redesign/ui/motion.ts": {
+      "sha256": "9d9683527e257cc1be81b3f2c4972aa31f414496d48b944e289dffc9bc59b39d"
+    },
+    "astro-charts/src/redesign/ui/text.ts": {
+      "sha256": "1286fc5168f821daabe09062f13af050389da433e9ca14efe7d426bcfc849db1"
+    },
+    "astro-charts/src/styles/astradia.css": {
+      "sha256": "be264d5de15be385d3668dd1e8b7cc58d62f293f59cc6561cab40347295ab000"
+    },
+    "astro-charts/src/styles/screens/crypto.css": {
+      "sha256": "16d5015e11ca90577b59bf0903091d0f59ca032baf0905e1113c7a8e86b3c5a0"
+    },
+    "astro-charts/src/utils/action-outcome.ts": {
+      "sha256": "9d0bc879292953f3ac4caa28f3ceddb0da2b39396d22d6e65d417c64f15757c0"
+    },
+    "astro-charts/src/utils/api.ts": {
+      "sha256": "9bc5757444234a740a0569728d149924a41fc1f4a9a814ae97b68affc1bfe037"
+    },
+    "astro-charts/src/utils/astro-explain.ts": {
+      "sha256": "6c9415818e6f19edf2d6354f33c3aaa52f86566fb5dd2e930fbeb3d3298fa2a9"
+    },
+    "astro-charts/src/utils/astrocartography.ts": {
+      "sha256": "66594ee941a36168ff3eb5f5023a64545feda265f37c24f3addd46484fbcdabc"
+    },
+    "astro-charts/src/utils/astrology.ts": {
+      "sha256": "ffcf624ee88ca8420de0af2cd3215dd0a84e5a51b539763662d706f26b8fa4c6"
+    },
+    "astro-charts/src/utils/astromap-aspects.ts": {
+      "sha256": "8a5fced5bb436c4bdc5a10e04048bd42110a71e8491cd6888bb270687858392a"
+    },
+    "astro-charts/src/utils/astromap-carry.ts": {
+      "sha256": "9066caca0783bbc0502a871e62adc44b16458e3f919ace95ca38f71fadd1bff5"
+    },
+    "astro-charts/src/utils/astromap-geo.ts": {
+      "sha256": "24070063437652271fe0bf2e04c47749a64d0b53ddfef669d3c3bbf32a6044e6"
+    },
+    "astro-charts/src/utils/astromap-here.ts": {
+      "sha256": "38788df80710ef0e41d3dd53920305b07228cc61f0ac15d3847f3a12d17b9109"
+    },
+    "astro-charts/src/utils/astromap-zones.ts": {
+      "sha256": "ccc071c73b522402e7e68934d69781e4c2014782a985df493962d192868e8fb2"
+    },
+    "astro-charts/src/utils/audio-briefing-api.ts": {
+      "sha256": "74af38bdd4b3b28cc079960ecb963b983db95d2ee519797aaf41e25c6595c3eb"
+    },
+    "astro-charts/src/utils/avatar-initial.ts": {
+      "sha256": "e15cd98530bd55a6b845b820b1c0fc381fa7ecbaf0d50fac40d30b976fd277a8"
+    },
+    "astro-charts/src/utils/balance-text.ts": {
+      "sha256": "df7a86db917eacff6e224a3804af87daaef79c44038723b5801f01e15ab47a88"
+    },
+    "astro-charts/src/utils/birth-form.ts": {
+      "sha256": "9bb61dc2206ddc7071bcca21159f776edef7e6e7dc9ad5936d1c3ddd41a46495"
+    },
+    "astro-charts/src/utils/birth-timezone.ts": {
+      "sha256": "86a781238fa364d26a0bdfb84dc8ddc5c4852499c0158ae6397e0af5d389d2cf"
+    },
+    "astro-charts/src/utils/birthData.ts": {
+      "sha256": "f003f44b5759cb24d2ef24871c5b7f045d22148b15087f665185dfd0bb53cb9f"
+    },
+    "astro-charts/src/utils/bot-signal.ts": {
+      "sha256": "cdbc256549827aff608ccdb9238808b5259eb095602f2e36d99438557711e015"
+    },
+    "astro-charts/src/utils/bot-sizing-api.ts": {
+      "sha256": "997067de1de3305481a2fac96b5469588e9005230dbcf1285f82e905637e4662"
+    },
+    "astro-charts/src/utils/bot-status-view.ts": {
+      "sha256": "a1ee4565ab1408a46a391af4f1b8f03edea5f9222acd1f00761108ecb5a9a9cf"
+    },
+    "astro-charts/src/utils/bot-strategy-api.ts": {
+      "sha256": "94f0f3c2d6fe9462087785ee7bf424e056b0d897144e6651db937c3863d6f5cd"
+    },
+    "astro-charts/src/utils/briefing-response.ts": {
+      "sha256": "ccb5477c6d0857c26b77858d8175b34dc629ac1443e56ab62d83d1b15759adb7"
+    },
+    "astro-charts/src/utils/candle-message.ts": {
+      "sha256": "6db2545b11fab9ec2073c65ffdb755c6761f3ab5e0426454a42b348a8c89cecc"
+    },
+    "astro-charts/src/utils/coin-switch.ts": {
+      "sha256": "8e358f89e44a9534a8a562713362f838d7cf0a0ed3f51eb1cf265a8ec9164454"
+    },
+    "astro-charts/src/utils/commodity-feed.ts": {
+      "sha256": "661d2028dd04b32f2f6f70db574d4177c3da03d3355804ee7fc7f3390bd3c526"
+    },
+    "astro-charts/src/utils/day-outlook.ts": {
+      "sha256": "c9d7261ae7006f75fb7c3eb805c4073594bd4bb28ba1e7d8e582764c56a5cd47"
+    },
+    "astro-charts/src/utils/day-plans.ts": {
+      "sha256": "2fba8f3a8932244bcd2b57b5f530c6fcf7bd8dccea48ed339f5c1292ea79f441"
+    },
+    "astro-charts/src/utils/feature-access.ts": {
+      "sha256": "d44c3440e783e1b944211b1450bea17404bcbdedded4b53f984c8c0c58ff2865"
+    },
+    "astro-charts/src/utils/houses.ts": {
+      "sha256": "c502c58d2cf2bdf150f593477cec705711b0a88234ee77656fc67758b062b6c4"
+    },
+    "astro-charts/src/utils/kabbalah-personal.ts": {
+      "sha256": "cc7fb579a8f2f2a4431958105ae5e28c9e0ba64b9c43a763ccb96b2d0218e665"
+    },
+    "astro-charts/src/utils/map-focus.ts": {
+      "sha256": "c059b9c8467aef99b525f0e8e1d9e258e2032238deb6cf6cc9360e17bbd8566f"
+    },
+    "astro-charts/src/utils/maplibre.ts": {
+      "sha256": "34b73fbc0efa924748696c3881b308c560d5e792fa7cf21c072d4b62885c10ed"
+    },
+    "astro-charts/src/utils/market-format.ts": {
+      "sha256": "ff592f8e0ffb3f50e84acaa039e8379e8aa49ee8c605b5c0a129d4ceeceeec36"
+    },
+    "astro-charts/src/utils/natal-reading/aspects.ts": {
+      "sha256": "fec8dc56a4c26cd2fc0a71016097bbfc6a58ac537ca5422177a9ad6d5bd1e413"
+    },
+    "astro-charts/src/utils/natal-reading/houses.ts": {
+      "sha256": "2c677533292f3d8c17b629c1a4dc6c1cfc089f68e3be2efa1b6070e7d69e2a05"
+    },
+    "astro-charts/src/utils/natal-reading/index.ts": {
+      "sha256": "1a8db2b447f760d3122613ee5d07387719495196871e98bb74392abd7df48f65"
+    },
+    "astro-charts/src/utils/natal-reading/signs.ts": {
+      "sha256": "5049342f835fd92c2bfffd859870254dc3c5015612028c81ae16547aa296e18d"
+    },
+    "astro-charts/src/utils/order-attempt.ts": {
+      "sha256": "d94890eb6143c231ef1f4f68888b6d5f24175eeb7eef8daf479fd1fd8bd3d7be"
+    },
+    "astro-charts/src/utils/own-value.ts": {
+      "sha256": "aa901825aed1e026c17a0cb2535c899dfcfb5df1eae783cb84f1be07fbe537c1"
+    },
+    "astro-charts/src/utils/page-title.ts": {
+      "sha256": "e3ededfc333078bcd4cbec933080e2fef32e7a282058a03c98a30ec283927fa0"
+    },
+    "astro-charts/src/utils/payment-access-watch.ts": {
+      "sha256": "6ca86607d5691360732ae6b7c01ae1243aee7c343d73391a540fd68366814fb1"
+    },
+    "astro-charts/src/utils/people.ts": {
+      "sha256": "53ea20cd426e72996746d8cb8644e04b3b5e73dc3fed5cbd4f55f10a7421f196"
+    },
+    "astro-charts/src/utils/place.ts": {
+      "sha256": "92f578f61c3b4faa237f3aa91f5f29ef1c7e9527cb8769ecfca26e953c8ad064"
+    },
+    "astro-charts/src/utils/plans.ts": {
+      "sha256": "6b1c807f5741ea382b2b124aae2eb91c0ae823403a2fbd757a0809a4ddbdf811"
+    },
+    "astro-charts/src/utils/positions-view.ts": {
+      "sha256": "1031a62b64dc408b851b65d89e3289efc64fff917b94b605a0516bf198049db2"
+    },
+    "astro-charts/src/utils/reading-system.ts": {
+      "sha256": "67dde000d9a2e313fbb6d1deb8998448427a3261e3d13b578e6f0c2912f76764"
+    },
+    "astro-charts/src/utils/reconnect-delay.ts": {
+      "sha256": "d79bba1fd7a3280d3201027398725653b73a2df39555560ac312cc11a269260e"
+    },
+    "astro-charts/src/utils/retry-read.ts": {
+      "sha256": "21f09f43ae6b92d5af43cd7f10e6ed3c85474862789f622860cd7bdf4a98269e"
+    },
+    "astro-charts/src/utils/scoring-version.ts": {
+      "sha256": "6e56d953bd7384040264f46f55091df55bab94cd2838ddc0024a7cfb2fd4e301"
+    },
+    "astro-charts/src/utils/session-refresh.ts": {
+      "sha256": "8903ad0abda005831891fc5f479742f1759254a6f2cb9f32182c50ef1b3d6a6e"
+    },
+    "astro-charts/src/utils/share-card.ts": {
+      "sha256": "6a771ce848393eb0f6e9ab6a21e9e15633ec541793e34e89d125239650879f35"
+    },
+    "astro-charts/src/utils/sign-in-trace.ts": {
+      "sha256": "39c906b7b430911ec041f384b9b39136ec8c8de32571535cfbfe1df8543608eb"
+    },
+    "astro-charts/src/utils/signal-strength.ts": {
+      "sha256": "f560e0a9dbf2d91c4f0fbe4e33a3f3fe4f4d8a5db3e60d2ee269a86b4be00f56"
+    },
+    "astro-charts/src/utils/social-prefs.ts": {
+      "sha256": "de1c65439e43498f6e038b25b0c6ca29fc19963cb9d0ad765492f2a162d0ad64"
+    },
+    "astro-charts/src/utils/tarot-cards.ts": {
+      "sha256": "f74afcca2cb3ddf934d8e70ba5bf053e790b43d1a81da24df60197bd4235a690"
+    },
+    "astro-charts/src/utils/tarot-meanings.ts": {
+      "sha256": "d0adb3a9e786963b2608e57b13b0e2fb68b7dfed34625aef28c4f69ac1abf7a3"
+    },
+    "astro-charts/src/utils/tarot.ts": {
+      "sha256": "b4011d222c14739a8782094dd82557ca4e7a6c5b55b84ef55c0b09c22de98cdd"
+    },
+    "astro-charts/src/utils/transfer-amount.ts": {
+      "sha256": "a85b6efb2275e97dac3977f841a2809c047ba0b35c2e98f07eb2a5940a91d38f"
+    },
+    "astro-charts/src/utils/wall-post.ts": {
+      "sha256": "dec77bda274e70e9495eb124996eafaf337a0bf51e9858b7279946a795a02243"
+    },
+    "astro-charts/src/utils/wellbeing-api.ts": {
+      "sha256": "3e97d00ab4043e6523e456a467083aa426b7f2ec1ea4b9d86c4659360be03be7"
+    },
+    "astro-charts/src/utils/wellbeing.ts": {
+      "sha256": "b040060337b2b089a88707946f9273d451295e923cd60e2fbf1282701d0040b1"
+    },
+    "astro-charts/tailwind.config.js": {
+      "sha256": "f3480cb03471569d20134d7b44d5aa394e283f4117b5ac21eab85929cd74b829"
+    },
+    "astro-charts/tsconfig.app.json": {
+      "sha256": "922bc5bfb41bdc0768023b2487d54b3ae23c587d999024d4f32cde879ae6f4d8"
+    },
+    "astro-charts/tsconfig.json": {
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    "astro-charts/tsconfig.node.json": {
+      "sha256": "c3dd0fb522feba3596713f51b95bd53d781d845d24aedbfa2ac093d8b39c5120"
+    },
+    "astro-charts/vite.config.ts": {
+      "sha256": "9006e51aa37ccb6fa720e7b0e55847efd7aa7c8b58a114104586923c53354042"
     },
     "docs/ARCHITECTURE.md": {
-      "sha256": "f7c8f9f2cf64e0262f74fd8aac3de5f7a9de33dc2f5d25a17a4e644c6f8f3599"
+      "sha256": "32aa98da6a5ed955c93b16cf2e67a57755245ec07e0285791fbcf1fb482e425d"
     },
     "docs/AUDIO-BRIEFINGS.md": {
-      "sha256": "76309fe775e5199fe2e1ed7ce905fb835686de23845f6e0a3cc060096171d572"
+      "sha256": "f9726197913da879bc3a3c0a2ccd3967e4d39b3e16ed1775bed156869fd62516"
     },
     "docs/EXECUTION-SAFETY.md": {
-      "sha256": "c71b37c18371d6b68f8bf594a89d3b6cc79d0e29d4662931259ecffe737233fa"
-    },
-    "docs/PROVENANCE.md": {
-      "sha256": "c861f6922aed1315304236036d5b446fcfdc4572d8476514c7a842bd387b6ab0"
+      "sha256": "c20934d1beac85b9788b985987d1e6bdc4dc3156f80e527384184147d45add85"
     },
     "docs/PUBLIC-BOUNDARY.md": {
-      "sha256": "7edad45b93d4a1345999dcef4d3e90250bf1783e0867ebdeb92bf2cd7792de7b"
-    },
-    "docs/REVIEWING.md": {
-      "sha256": "2d398bc6259b5e2a367efc446407933ebfe9a442284378dacbaf5fb7c05367e7"
+      "sha256": "52fe255f49d6b569398055cd0cbbd8eab4969c9f3799cacd154e3889a5fffda8"
     },
     "docs/SECURITY-MODEL.md": {
-      "sha256": "582c4ca83a382e5b159000a0453a2e6b1c19177ba797ed2be889d11e42655e99"
+      "sha256": "7fd6b0e020c164ea54122391067ad86ee32a85eeb3d4945d5ade51d1ecb237f2"
     },
     "docs/schema/audio-briefings.sql": {
       "sha256": "4feab863e15080f704ae874e4dc8d1fa749f514b43eb1b92a4461a72a8be5719"
     },
-    "frontend/index.html": {
-      "sha256": "e9cabdb00c905fed80e9ccf93e0baec5e73f49e27ce0c0b70026f7443d6f5877"
-    },
-    "frontend/package-lock.json": {
-      "sha256": "c86e007d2e39ce5375e7a0561979a3d6faf387435e1f9a47c56a3eaa879d39b0"
-    },
-    "frontend/package.json": {
-      "sha256": "02908910b98f371095ee69dba3a471aef08cc96240894ffa5c89da02b37f1a6f"
-    },
-    "frontend/src/App.tsx": {
-      "sha256": "bdcfb6274d08a378e3c5c58d240bfe19b29534fb00d8a7ec19b79ad04a345216"
-    },
-    "frontend/src/components/ChartWheel.tsx": {
-      "sha256": "e1757ad4380354c3a32b7c4be137109104486bda7696a65ee49edf00e6eb9068"
-    },
-    "frontend/src/components/DailyAudioBriefing.tsx": {
-      "sha256": "818f4059386fede5de31268661b4235cc504a350936278e279ddda43740ee26b"
-    },
-    "frontend/src/components/Glyph.tsx": {
-      "sha256": "152293123f8280424530e8e7d81f8de83ab0dc9a38fdab71f9a07746d6b5a769"
-    },
-    "frontend/src/components/HyperliquidChart.tsx": {
-      "sha256": "f7b5b6e53bfcbe7137fe13aa7240bd3be25859e7b69630bff16f02af1be879f3"
-    },
-    "frontend/src/contracts.ts": {
-      "sha256": "42cdd8d7cbbc8f0c627e94b18ff33463a29dcd137c316d395e56679c98532e41"
-    },
-    "frontend/src/lib/guards.ts": {
-      "sha256": "70f4f2094f2111c46a26d5f859f2c9b90ff9fd0a9147e6cd3f78788be3f89470"
-    },
-    "frontend/src/lib/hyperliquid-candles.ts": {
-      "sha256": "4f1d1653ccb96fef9d21268312938bad62adb217c2c51c1bc49a940d9abd7d6f"
-    },
-    "frontend/src/main.tsx": {
-      "sha256": "4297818d8c70228a30bb2c16a877a28eda1d0d94fa6de8c9ebcc87cbd6f865ae"
-    },
-    "frontend/src/redesign/ui/AssetLogo.tsx": {
-      "sha256": "a0241dd06db24fef7e6d7d61f0060ea957eaaf48ac42b421801d005fe763b671"
-    },
-    "frontend/src/redesign/ui/Button.tsx": {
-      "sha256": "a2c951ccdddd055403db29e3a7ebe67d45168df6fb2c35518aec68661e64a067"
-    },
-    "frontend/src/redesign/ui/Collapse.tsx": {
-      "sha256": "2bc7d34dfe9caee7e0628590728c7a7e3b0ba7df49b6d5d64c424e16f7aca35c"
-    },
-    "frontend/src/redesign/ui/Icon.tsx": {
-      "sha256": "981b0f3ff587ceb91f742883e406e887b29210aea5d70d294568bc47fdcc9d74"
-    },
-    "frontend/src/redesign/ui/Layout.tsx": {
-      "sha256": "3d80e37396a037d0e6a4ae0e4ff9d684b8c3b3d804f3f26ff5568f23068f086f"
-    },
-    "frontend/src/redesign/ui/Marks.tsx": {
-      "sha256": "c23bb08b34e475a0d99e2189d4c967855a1797efec15aa75681a53dbbf6285b7"
-    },
-    "frontend/src/redesign/ui/Segmented.tsx": {
-      "sha256": "0ed29807deeccb5069697cc11d7d80a562c276c436ffa1940f4e42e0ba92cce3"
-    },
-    "frontend/src/redesign/ui/Skeleton.tsx": {
-      "sha256": "537258edb1d06ddf58d7bee930557e164678d67610aad876098a78769c177176"
-    },
-    "frontend/src/redesign/ui/assetMarks.ts": {
-      "sha256": "27be9808313d1cc07d33faf6c270ad8f837ad24833a3bb9efc1e8102da65e3df"
-    },
-    "frontend/src/redesign/ui/cn.ts": {
-      "sha256": "653811a37056355ced62b4b933d0495729bf8b7a2c2dadc82590b0d2f4b686f2"
-    },
-    "frontend/src/redesign/ui/index.ts": {
-      "sha256": "00f1db5e0003d54bab1d1de176d84deba88189dd6fda6198b8ab70d856736b8b"
-    },
-    "frontend/src/redesign/ui/motion.ts": {
-      "sha256": "62d381782a3af0b9e7a3545c838ae208fc80e15d392597caf964950c100088bc"
-    },
-    "frontend/src/style.css": {
-      "sha256": "d047aef97d7154bba264f0510c003a30a6cf2eeef6c841de97497e43dd9ca673"
-    },
-    "frontend/src/utils/astrocartography.ts": {
-      "sha256": "b984d151721d4acd5226f525f544c705e043482641e5289c2d198a5c1b173a13"
-    },
-    "frontend/src/utils/audio-briefing-api.ts": {
-      "sha256": "a62814da67ba610413a375186b873861bbb94abac11e8000bd74a8ced5de4715"
-    },
-    "frontend/src/utils/birthData.ts": {
-      "sha256": "f033617311bbf69f85356cc2e1c89f6762f9ab434c2cd569f14b04000ada047e"
-    },
-    "frontend/src/utils/briefing-response.ts": {
-      "sha256": "ccb5477c6d0857c26b77858d8175b34dc629ac1443e56ab62d83d1b15759adb7"
-    },
-    "frontend/src/utils/candle-message.ts": {
-      "sha256": "6db2545b11fab9ec2073c65ffdb755c6761f3ab5e0426454a42b348a8c89cecc"
-    },
-    "frontend/src/utils/chart-types.ts": {
-      "sha256": "fb6b30012949b5ce3aa8700913a5bed4709cb26244c023ef05160416d82e010e"
-    },
-    "frontend/src/utils/feature-access.ts": {
-      "sha256": "47ed22b8a5e19c66e380889e330f605b666c3f69aad7127d8971c59c63ecacf0"
-    },
-    "frontend/src/utils/payment-access-watch.ts": {
-      "sha256": "6ca86607d5691360732ae6b7c01ae1243aee7c343d73391a540fd68366814fb1"
-    },
-    "frontend/src/utils/reconnect-delay.ts": {
-      "sha256": "d79bba1fd7a3280d3201027398725653b73a2df39555560ac312cc11a269260e"
-    },
-    "frontend/src/utils/session.ts": {
-      "sha256": "7dd44836d5183e3ebb687df1eceafdaf700adb1d40b19cd41082b4857def0ab4"
-    },
-    "frontend/src/vite-env.d.ts": {
-      "sha256": "0ba8bce6f2c184c6a0f40191e8ca117d6dfcd77468fbb86bf07cabd70c3f7fbb"
-    },
-    "frontend/tests/astrocartography.test.ts": {
-      "sha256": "1a591bfe732a8e93375ca07a77b62fc15b790eeba2634530494ac05111903cd5"
-    },
-    "frontend/tests/birth-instant.test.ts": {
-      "sha256": "6dac95dcb2e23a71276ffa875e3fa7ba88c28942aa1af26d94c0d26aa70a28e7"
-    },
-    "frontend/tests/briefing-response.test.ts": {
-      "sha256": "6ba08641e6ec91b52cdbb7a78afd24f436a2188413bfb96943a0a243b8d1eba5"
-    },
-    "frontend/tests/candle-message.test.ts": {
-      "sha256": "9f5d8e2f137e1926f32e383969f88089ec2c6b2669e1595e0e65c8da99ced561"
-    },
-    "frontend/tests/contracts.test.ts": {
-      "sha256": "e59f9c0ae3de007cd2e35b7ba37fc7f57a5a8004b118d8dc7ac8dc4245b5e464"
-    },
-    "frontend/tests/free-tier.test.ts": {
-      "sha256": "3f372f7173a66e88429436fc5f0405bdf439358639a96aab1a8c373dc1080155"
-    },
-    "frontend/tests/hyperliquid-candles.test.ts": {
-      "sha256": "527afd2ff0c20892c30e4e7117898b8d1b51e22485569e8bd34c3fea6c047da0"
-    },
-    "frontend/tests/payment-access-watch.test.ts": {
-      "sha256": "77a305adc81b2247a37baa5ec7cf97308208a478ddde8287cf3b9ac452ed2005"
-    },
-    "frontend/tests/reconnect-delay.test.ts": {
-      "sha256": "ea976c3582dfb03a220dd36d67280a1b0fa555f7ed566a21ecac51712b390e2f"
-    },
-    "frontend/tsconfig.json": {
-      "sha256": "ae90790ebf9fe3f11132b16bbb71f5fb8fee55f2c96634f89e95b19a48d0d111"
-    },
-    "frontend/tsconfig.node.json": {
-      "sha256": "01f3e31f028375b9829af116e5d5d0b940c34e4949cddc80242c84e92dd15fa8"
-    },
-    "frontend/vite.config.ts": {
-      "sha256": "b6bb1982eb8fb8523271a5bd197b7f7e068a44cb543ccc43a361868d484b0553"
-    },
-    "packages/go-primitives/README.md": {
-      "sha256": "2a45b74c15261b3422b761f659137da203e85c4a534afd7dfbc286434d2e5237"
-    },
-    "packages/go-primitives/ephem/ephem.go": {
-      "sha256": "0481597b07675e8e28b7a356f2da5bd47ae47e15abc1df44fd4eccbf6523facf"
-    },
-    "packages/go-primitives/ephem/ephem_test.go": {
-      "sha256": "7ba2eecb934d3adcfb40daff3c1ac4dbe380d34b6497561affbaa6e89531490a"
-    },
-    "packages/go-primitives/go.mod": {
-      "sha256": "8d72f327b6317d1fbaa905bbbaecc29eb9c75149c88cbfc04604a9fe97327385"
-    },
-    "packages/go-primitives/vault/crossruntime_test.go": {
-      "sha256": "61922b44576cfbcdf55edde73bad62549b2cd443475df98a7c8c7f3dc042f5bb"
-    },
-    "packages/go-primitives/vault/vault.go": {
-      "sha256": "085d1c881db8b0c97a0f022fa0ff6d6da737f83fb9e51f87fd1129916a447fa1"
-    },
-    "packages/go-primitives/vault/vault_test.go": {
-      "sha256": "950244f1ab3f77191ab5771db396f9e17b933992218f5b64255c9b8a6e1b4888"
-    },
-    "packages/platform-core/Cargo.lock": {
-      "sha256": "014ce3def06af1a93c4e01b721f4305db78f8bbd2b8cfad00428172b1119f723"
-    },
-    "packages/platform-core/Cargo.toml": {
-      "sha256": "1835b5a58583e347583a83328a54983238350afd3ac7ce14681733e52e137112"
-    },
-    "packages/platform-core/README.md": {
-      "sha256": "4f7b54511e0637a1b68d234d55b150696bc7e8ed72f5e2caeafb6a1d9bae98f7"
-    },
-    "packages/platform-core/clippy.toml": {
-      "sha256": "82f5758118ba79046c506bbd2111f499989db3b86736ca34375f2e80e74501eb"
-    },
-    "packages/platform-core/src/flight.rs": {
-      "sha256": "9ac3767dd1cc343a11761140e8f8525bbc9adb9da43637de2979d037562c4385"
-    },
-    "packages/platform-core/src/http.rs": {
-      "sha256": "276af2b1c8090c44ac0fbd38ce3a7d63305b2984477d637b349078b6f9a24e84"
-    },
-    "packages/platform-core/src/lib.rs": {
-      "sha256": "719fb7b8c8b9a5c704388d088f350585b99b676d92b7ba4913efbf46be6c4537"
-    },
-    "packages/platform-core/src/membership.rs": {
-      "sha256": "175ca0363155924e6aec52482152a2805c0b95ac177daf6dd61d741cd174a3f1"
-    },
-    "packages/platform-core/src/signing.rs": {
-      "sha256": "8fa9f2ac2b6fa0e6b53d263f5f7c178a83ed868bd0044e3647e1608f43e44a1a"
-    },
-    "packages/platform-core/src/state.rs": {
-      "sha256": "b6307d7889a8cf7e99bb0fc75444220d0ffb53a716423b9a2dee793ac1dec6e3"
-    },
-    "packages/platform-core/src/vault.rs": {
-      "sha256": "84280a6e2b1060f87b00049689c4c53297271110e9bf8d14f10a7a4708945446"
-    },
-    "packages/platform-core/src/webhooks.rs": {
-      "sha256": "991ad85b93796f5caa07572b6d9bc70d37c76a639b3d16376516850ce5923f84"
-    },
-    "packages/platform-core/tests/fixtures/hl-signing-vectors.json": {
-      "sha256": "642b3b98337c74ce6c856fb3c107afaf338b7f32ff2aeccf120bc83683c26c8d"
-    },
-    "packages/platform-core/tests/fixtures/vault.json": {
-      "sha256": "9b5e378420fc44296be3f05eb66428e091c8044c68f46cd4943f5d851f4bdbb7"
-    },
-    "packages/platform-core/tests/signing_parity.rs": {
-      "sha256": "b7faf7f4afe427470bc31223d067827626d710b05f88697f2bf437a8d348b64a"
-    },
-    "packages/platform-core/tests/state.rs": {
-      "sha256": "58beb744b919bcaa85aafc6e4c0d1aec889bcc739312dee2420aaa8b9a6232d8"
-    },
-    "packages/social-store/README.md": {
-      "sha256": "ddbc6b1bbb37ae28fa315f867a592dadc70894727e49d53b2722e19fcbd3e352"
-    },
-    "packages/social-store/go.mod": {
-      "sha256": "220c6c321ef085c6b6346e753919a00270630974718ab60558fa0c20d899a8df"
-    },
-    "packages/social-store/go.sum": {
-      "sha256": "0129224f87019c487fe6db8373a1e403cee01555a874e5a8375bcd415f9052e0"
-    },
-    "packages/social-store/indexes.go": {
-      "sha256": "ff991236820b188e004d8dc56467eee34d2672ac7365e66d6c2a9a23cbc261cb"
-    },
-    "packages/social-store/indexes_db_test.go": {
-      "sha256": "a78a23066327bbf3089368cd0fd7274415719c65b6e9216576269efe388ae536"
-    },
-    "packages/social-store/migrations/000002_social.down.sql": {
-      "sha256": "8f0eaa797d17b5fa94698e40f17687dafd2a6f9e66f792d5af0839284885d59f"
-    },
-    "packages/social-store/migrations/000002_social.up.sql": {
-      "sha256": "d79d05be2d1380736f74671276403cb5145fc5ec5043a9b1efa9d3a9c4dc205c"
-    },
-    "packages/social-store/migrations/000003_synastry_status.down.sql": {
-      "sha256": "edd74e5b967303db4f23c1e4b20264fab3b95a41c5242bf90aa33469e4b87ff8"
-    },
-    "packages/social-store/migrations/000003_synastry_status.up.sql": {
-      "sha256": "406b000bd3582154d41730d9aafd1c4668d178efc5c1da8de9a3a6c2a7ac4c59"
-    },
-    "packages/social-store/migrations/000004_avatar.down.sql": {
-      "sha256": "539777e9a6884eb45c003699f7ee1ea69b2a761d8131f7503fb5b5d746b0aa48"
-    },
-    "packages/social-store/migrations/000004_avatar.up.sql": {
-      "sha256": "0d602dc4cd63b94c347050c5c34e81809797b28125f6f2721d1b694bb6dc81f5"
-    },
-    "packages/social-store/migrations/000005_wall.down.sql": {
-      "sha256": "b8bd86712a89b831208fc58760cb17f4c779441717775212e57ce9958219f6df"
-    },
-    "packages/social-store/migrations/000005_wall.up.sql": {
-      "sha256": "fddb0170fe4361e40f0e78ab7100a7c04b4ad04f502d13856fd85154ef3edf87"
-    },
-    "packages/social-store/migrations/000006_nick.down.sql": {
-      "sha256": "d067dcbd209baf37e493e6ba968294b2bc5521a1f8aa10c6ed737cd13dd9dd7a"
-    },
-    "packages/social-store/migrations/000006_nick.up.sql": {
-      "sha256": "022f3e3efac44cba12f8268d8b6abdd3d833a7a3dbe7c8bf9d4f69c5caddc241"
-    },
-    "packages/social-store/migrations/000007_seen.down.sql": {
-      "sha256": "5b2055c8205255448bb32cc2647a11c006551af0fee43a2488700a20b941a0d8"
-    },
-    "packages/social-store/migrations/000007_seen.up.sql": {
-      "sha256": "7f2c3651acc3c59d62f6b1dd81fd96967c4b6f0d0e39f27b0f20cc13377e6566"
-    },
-    "packages/social-store/pool_test.go": {
-      "sha256": "3bbbdba9169e64e6c102d29acc9d29ee883e1ca69d6cefcffaec3403527cc796"
-    },
-    "packages/social-store/reads_db_test.go": {
-      "sha256": "c0eee0b715900ad2f34a4898c29f50ac0755ae51f8ff261708543aa5a2dddbd7"
-    },
-    "packages/social-store/social.go": {
-      "sha256": "d60e4ab2281f2dfde0d613be530fe2b9a479a30afe42a1e21f399ebf939b301e"
-    },
-    "packages/social-store/social_db_test.go": {
-      "sha256": "081d3855273c026b27df420f3ec86c247ebb8c62338026e173391a3437818a37"
-    },
-    "packages/social-store/social_test.go": {
-      "sha256": "a11c192881a091c3ecfd8cf635e2ba33fba4eee8de5c25d02ac44cbde600fa41"
-    },
-    "packages/social-store/social_unit_test.go": {
-      "sha256": "97d6fd83610d4a0ef869064bafcb32cc2c17052a0719f8414857cae2d713e0fc"
-    },
-    "packages/social-store/store.go": {
-      "sha256": "853c901c207268b17d4a6e093e1a1784aaaa9c98038bdb43670814ce6d016f36"
-    },
-    "packages/social-store/testdb_test.go": {
-      "sha256": "56aab218569d16e70f6d0f1c539fe0073fd198fd4d4779d47f463a199653ba70"
-    },
     "scripts/check-public-boundary.py": {
-      "sha256": "4805383281d87d162b4fdd247c348660745501ccad59a888f0f66b55f6190dd1"
+      "sha256": "11a9d8435094c8d0bd1bd600d7a0215ff09e313d78e543e43f04dfa8aef55e2b"
     },
     "scripts/smoke-ephemeris.py": {
-      "sha256": "d268d219f470528c4e15758a9b799fb4c31cdef8c690a972541710e5caa745db"
+      "sha256": "39a98620bf50ce09f5db6d9867209b24b272be7591a4a42fb9a53970a29d2993"
     },
     "scripts/test_public_boundary.py": {
-      "sha256": "3251c51c4507f50e927946084057b67c68a535caef863e974cf7e716af8c6f65"
-    },
-    "services/ephemeris/Cargo.lock": {
-      "sha256": "60190da8e2ff538e7f0a689a3fb4fed678ceb69c60aa4c6e779e4a23ace1923e"
-    },
-    "services/ephemeris/Cargo.toml": {
-      "sha256": "dddacb0dbb8281cd01cec2d496ff4add6f85e7abbe03a263290a0e431b4fba0a"
-    },
-    "services/ephemeris/Dockerfile": {
-      "sha256": "b3ae4f806eadab4afe4118b268edf2750acde38ab4f13bd310ed97a13ff09a01"
-    },
-    "services/ephemeris/LICENSE": {
-      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
-    },
-    "services/ephemeris/PROTOCOL-LICENSE": {
-      "sha256": "216350b65ad2a5ba17705e017376e3ad6a5d2fd85dcf793306eb725d6bc4961d"
-    },
-    "services/ephemeris/README.md": {
-      "sha256": "1598f063c0013c61f7ba1e8e8007eeffac661778bdb40efdec43739d8f8feae9"
-    },
-    "services/ephemeris/SWISS-LICENSE": {
-      "sha256": "b6345743292c516d07799dfad46f1a641e5270da2160cc4d6bd54594d6faa991"
-    },
-    "services/ephemeris/build.rs": {
-      "sha256": "740f5f00263022bc00b039b4837cbc8dcfa417f24d0970649e4c4b928ff80de4"
-    },
-    "services/ephemeris/clippy.toml": {
-      "sha256": "14ec42fbf076be015a8bf9d2e5cbcda1d735dc2d658e1ed9623798f0686c0665"
-    },
-    "services/ephemeris/data/ephemeris/LICENSE": {
-      "sha256": "15808ad767befd8452067f96e191f7e32fbc22a19d1aa2b12967eefa743ee147"
-    },
-    "services/ephemeris/data/ephemeris/seas_18.se1": {
-      "sha256": "0afe3f94769b6718082411c2c4fb06bf9d1aaa6c0bc1bad8f8b8725421ef8748"
-    },
-    "services/ephemeris/data/ephemeris/seasnam.txt": {
-      "sha256": "ee47c307850c4e4a2c33c2670d4b905224f7e9c08c67b6ed1b4a1cbb7809d3a1"
-    },
-    "services/ephemeris/data/ephemeris/sefstars.txt": {
-      "sha256": "e0d8fafc6ea866533cecc2aa0e4ce73094d5c79697da5fe45478c73485cf1b91"
-    },
-    "services/ephemeris/data/ephemeris/seleapsec.txt": {
-      "sha256": "fe4414ca92dccccb1be6e16a4ffff7195e484fc33a39acea3151ccd04729216f"
-    },
-    "services/ephemeris/data/ephemeris/semo_18.se1": {
-      "sha256": "ecfa54dbf5bc0b5a9bc3e04ed28629a821e98625eacae38f4070593bba0e2980"
-    },
-    "services/ephemeris/data/ephemeris/seorbel.txt": {
-      "sha256": "0e12f23e4bb5fa042d0a06c94311ce4f24ccf9ed7e797581b6c9a1f42c0318ed"
-    },
-    "services/ephemeris/data/ephemeris/sepl_18.se1": {
-      "sha256": "0b7e416e3c1be9e6a0dd1d711dae7f7685793a0e7df13f76363a493dc27b6ea1"
-    },
-    "services/ephemeris/src/main.rs": {
-      "sha256": "e61142d7f338614a170dd66946dbf059b7245b6b5ea889981956b08075d040a8"
-    },
-    "services/ephemeris/src/protocol.rs": {
-      "sha256": "ea614b5406f1864332ea792de0e077d91e1ffdf6d1ec566c16be94e7955f8811"
+      "sha256": "6742b2b04b41eadf11156bc682c957cd5ce010973348e85671b51cc941bf5340"
     }
   }
 }

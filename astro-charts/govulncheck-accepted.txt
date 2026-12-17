@@ -1,0 +1,8 @@
+# govulncheck findings in server-go that the supply-chain workflow accepts, one
+# Go vulnerability ID per line; the rest of the line is a note. The job fails on
+# any other vulnerability whose code server-go calls, and prints entries here
+# that no longer occur, so they can be deleted. Only IDs with no fix that can be
+# taken without a Go or module major upgrade belong here, each with its reason.
+#
+# None at present: on Go 1.26.11 with the module updates of 2026-11-24,
+# govulncheck finds no vulnerable code that server-go calls.

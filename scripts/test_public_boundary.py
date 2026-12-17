@@ -33,6 +33,16 @@ class PublicationBoundaryTests(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             return boundary.main()
 
+    def put(self, name, content='// reviewed\n'):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if isinstance(content, bytes):
+            path.write_bytes(content)
+        else:
+            path.write_text(content)
+        self.approve()
+        return path
+
     def test_exact_reviewed_snapshot_passes(self):
         self.assertEqual(self.check(), 0)
 
@@ -44,26 +54,52 @@ class PublicationBoundaryTests(unittest.TestCase):
         self.assertEqual(self.check(), 1)
 
     def test_private_paths_and_imports_fail_even_if_added_to_manifest(self):
-        (self.root / 'engine.rs').write_text('// prohibited path')
+        for name in ['astro-charts/server-rust/src/trader.rs', 'astro-charts/server/lib/astrology.ts',
+                     'astro-charts/scripts/data/curve-BTC.json', 'audit/notes.md', 'astro-charts/railway.toml',
+                     'astro-charts/server-rust/data/calibration-2026.json']:
+            path = self.put(name)
+            self.assertEqual(self.check(), 1, name)
+            path.unlink()
         self.approve()
-        self.assertEqual(self.check(), 1)
-        (self.root / 'engine.rs').unlink()
+        self.assertEqual(self.check(), 0)
         self.good.write_text("import { score } from '../server/lib/private';")
         self.approve()
         self.assertEqual(self.check(), 1)
 
+    def test_only_the_example_environment_files_pass(self):
+        for name in ['astro-charts/.env.example', 'astro-charts/.env.mock']:
+            self.put(name, 'VITE_MOCK=1\n')
+            self.assertEqual(self.check(), 0, name)
+        for name in ['astro-charts/.env', 'astro-charts/server-rust/.env.production', '.env.example.bak']:
+            path = self.put(name, 'KEY=value\n')
+            self.assertEqual(self.check(), 1, name)
+            path.unlink()
+            self.approve()
+
     def test_private_module_references_fail_even_if_added_to_manifest(self):
         for name, text in [
-            ('worker.rs', 'use crate::engine::evaluate;\n'),
-            ('routes.rs', 'let plan = astradia::strategy::select();\n'),
+            ('worker.rs', 'use crate::trader::run;\n'),
+            ('routes.rs', 'let plan = astradia::replay::run();\n'),
         ]:
-            (self.root / name).write_text(text)
-            self.approve()
+            path = self.put(name, text)
             self.assertEqual(self.check(), 1, name)
-            (self.root / name).unlink()
-        (self.root / 'signing.rs').write_text('use crate::http::http_client;\n')
-        self.approve()
+            path.unlink()
+        self.put('signing.rs', 'use crate::http::http_client;\nuse crate::engine::Signal;\n')
         self.assertEqual(self.check(), 0)
+
+    def test_a_file_published_in_part_must_carry_its_notice(self):
+        name = 'astro-charts/server-rust/src/engine.rs'
+        self.put(name, 'pub fn score() -> f64 { 0.42 }\n')
+        self.assertEqual(self.check(), 1)
+        self.put(name, f'//! {boundary.NOTICE}: the engine.\npub struct Signal;\n')
+        self.assertEqual(self.check(), 0)
+
+    def test_a_binary_file_passes_only_where_one_is_expected(self):
+        picture = b'\x89PNG\r\n\x1a\n\xff\xfe\x00'
+        self.put('astro-charts/public/landing/fog/one.png', picture)
+        self.assertEqual(self.check(), 0)
+        self.put('astro-charts/src/one.png', picture)
+        self.assertEqual(self.check(), 1)
 
     def test_symlink_cannot_pull_in_external_files(self):
         (self.root / 'escape.ts').symlink_to(Path(__file__).resolve())

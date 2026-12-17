@@ -1,0 +1,524 @@
+{
+  "PLANET_RULERS": {
+    "Sun": [
+      "Leo"
+    ],
+    "Moon": [
+      "Cancer"
+    ],
+    "Mercury": [
+      "Gemini",
+      "Virgo"
+    ],
+    "Venus": [
+      "Taurus",
+      "Libra"
+    ],
+    "Mars": [
+      "Aries",
+      "Scorpio"
+    ],
+    "Jupiter": [
+      "Sagittarius",
+      "Pisces"
+    ],
+    "Saturn": [
+      "Capricorn",
+      "Aquarius"
+    ],
+    "Uranus": [
+      "Aquarius"
+    ],
+    "Neptune": [
+      "Pisces"
+    ],
+    "Pluto": [
+      "Scorpio"
+    ]
+  },
+  "DIGNITIES": {
+    "Sun": {
+      "exaltation": "Aries",
+      "detriment": [
+        "Aquarius"
+      ],
+      "fall": "Libra"
+    },
+    "Moon": {
+      "exaltation": "Taurus",
+      "detriment": [
+        "Capricorn"
+      ],
+      "fall": "Scorpio"
+    },
+    "Mercury": {
+      "exaltation": "Virgo",
+      "detriment": [
+        "Sagittarius",
+        "Pisces"
+      ],
+      "fall": "Pisces"
+    },
+    "Venus": {
+      "exaltation": "Pisces",
+      "detriment": [
+        "Aries",
+        "Scorpio"
+      ],
+      "fall": "Virgo"
+    },
+    "Mars": {
+      "exaltation": "Capricorn",
+      "detriment": [
+        "Taurus",
+        "Libra"
+      ],
+      "fall": "Cancer"
+    },
+    "Jupiter": {
+      "exaltation": "Cancer",
+      "detriment": [
+        "Gemini",
+        "Virgo"
+      ],
+      "fall": "Capricorn"
+    },
+    "Saturn": {
+      "exaltation": "Libra",
+      "detriment": [
+        "Cancer",
+        "Leo"
+      ],
+      "fall": "Aries"
+    },
+    "Uranus": {
+      "exaltation": "Scorpio",
+      "detriment": [
+        "Leo"
+      ],
+      "fall": "Taurus"
+    },
+    "Neptune": {
+      "exaltation": "Leo",
+      "detriment": [
+        "Virgo"
+      ],
+      "fall": "Aquarius"
+    },
+    "Pluto": {
+      "exaltation": "Aries",
+      "detriment": [
+        "Taurus"
+      ],
+      "fall": "Libra"
+    }
+  },
+  "ELEMENT_TRAITS": {
+    "Fire": "passionate, energetic, and action-oriented",
+    "Earth": "practical, grounded, and materially focused",
+    "Water": "emotionally intuitive, sensitive, and psychically attuned",
+    "Air": "intellectually curious, communicative, and socially oriented"
+  },
+  "HOUSE_THEMES": {
+    "1": {
+      "area": "identity and physical body",
+      "cartography": "how you present yourself and your physical vitality in this location"
+    },
+    "2": {
+      "area": "finances and self-worth",
+      "cartography": "your earning potential and relationship with money here"
+    },
+    "3": {
+      "area": "communication and local environment",
+      "cartography": "how you connect with neighbors, siblings, and your immediate surroundings"
+    },
+    "4": {
+      "area": "home, family, and roots",
+      "cartography": "your sense of belonging and emotional foundation in this place"
+    },
+    "5": {
+      "area": "creativity, romance, and speculation",
+      "cartography": "creative expression, love affairs, and risk-taking potential"
+    },
+    "6": {
+      "area": "health, daily work, and service",
+      "cartography": "your physical health patterns and daily routines here"
+    },
+    "7": {
+      "area": "partnerships and relationships",
+      "cartography": "the quality of partnerships and significant relationships you attract"
+    },
+    "8": {
+      "area": "shared resources, transformation, and deep bonds",
+      "cartography": "financial dealings with others, inheritances, and psychological depth"
+    },
+    "9": {
+      "area": "higher learning, travel, and philosophy",
+      "cartography": "spiritual growth, education, and expansion of worldview"
+    },
+    "10": {
+      "area": "career, reputation, and public standing",
+      "cartography": "your professional success and how the public perceives you"
+    },
+    "11": {
+      "area": "community, friendships, and aspirations",
+      "cartography": "the social networks and group connections you build"
+    },
+    "12": {
+      "area": "spirituality, hidden matters, and the subconscious",
+      "cartography": "spiritual experiences, hidden strengths, and what remains unseen"
+    }
+  },
+  "elements": {
+    "Aries": "Fire",
+    "Taurus": "Earth",
+    "Gemini": "Air",
+    "Cancer": "Water",
+    "Leo": "Fire",
+    "Virgo": "Earth",
+    "Libra": "Air",
+    "Scorpio": "Water",
+    "Sagittarius": "Fire",
+    "Capricorn": "Earth",
+    "Aquarius": "Air",
+    "Pisces": "Water"
+  },
+  "lineContexts": {
+    "MC": {
+      "area": "career and public reputation",
+      "verb": "shapes your professional identity and public standing"
+    },
+    "IC": {
+      "area": "home, roots, and inner foundation",
+      "verb": "influences your deepest sense of home and emotional security"
+    },
+    "ASC": {
+      "area": "personal identity and physical presence",
+      "verb": "transforms how you present yourself and how others perceive you"
+    },
+    "DSC": {
+      "area": "partnerships and significant relationships",
+      "verb": "defines the quality of partnerships and bonds you attract"
+    }
+  },
+  "bestForMap": {
+    "MC": {
+      "1": "Personal branding, being seen as a leader, solo career ventures",
+      "2": "Careers involving finance, banking, luxury goods, material wealth building",
+      "3": "Writing, media, teaching, local business, communication-based careers",
+      "4": "Real estate, family business, heritage work, home-based career",
+      "5": "Entertainment, creative industries, speculation, working with children",
+      "6": "Healthcare, service industries, daily management, wellness careers",
+      "7": "Partnership-based business, consulting, law, diplomacy",
+      "8": "Finance, research, psychology, crisis management, investigating",
+      "9": "International business, education, publishing, travel industry, law",
+      "10": "Executive leadership, government, building lasting institutions",
+      "11": "Tech, social enterprises, community leadership, humanitarian work",
+      "12": "Spiritual work, hospitals, film, behind-the-scenes roles, research"
+    },
+    "IC": {
+      "1": "Building a home that reflects your true identity, solo living",
+      "2": "Real estate investment, building material security through property",
+      "3": "Living near family, home-based communication work, learning at home",
+      "4": "Deep ancestral connection, family healing, creating emotional sanctuary",
+      "5": "Creative home, raising children, building a joyful domestic life",
+      "6": "Health-focused living, organized home routines, home wellness",
+      "7": "Living with a partner, creating shared domestic harmony",
+      "8": "Deep inner transformation, dealing with family inheritance, therapy",
+      "9": "Living abroad, multicultural home, spiritual retreat center",
+      "10": "Building legacy through property, family authority, traditional home",
+      "11": "Community living, co-housing, building found family",
+      "12": "Spiritual sanctuary, meditation retreat, living near water"
+    },
+    "ASC": {
+      "1": "Self-reinvention, personal transformation, physical fitness goals",
+      "2": "Improving financial outlook through personal presentation",
+      "3": "Learning, networking, social media presence, local exploration",
+      "4": "Emotional grounding, finding where you belong, nurturing self",
+      "5": "Romance, creative self-expression, performing, dating",
+      "6": "Health transformation, daily routine optimization, service work",
+      "7": "Attracting ideal partnerships, personal charm in relationships",
+      "8": "Deep personal transformation, magnetism, power development",
+      "9": "Travel, spiritual growth, expanding horizons, cultural immersion",
+      "10": "Career-focused self-presentation, building authority",
+      "11": "Social networking, community building, group leadership",
+      "12": "Spiritual development, artistic sensitivity, solitude and healing"
+    },
+    "DSC": {
+      "1": "Finding partners who mirror your identity, confident partnerships",
+      "2": "Financial partnerships, business ventures with shared resources",
+      "3": "Intellectual partnerships, business communication, media collaborations",
+      "4": "Domestic partnerships, family-oriented relationships, settling down",
+      "5": "Romantic love, creative collaboration, joyful partnerships",
+      "6": "Health-supporting partnerships, work colleagues, service together",
+      "7": "Deep committed relationships, marriage, legal partnerships",
+      "8": "Transformative bonds, financial partnerships, power couples",
+      "9": "International partners, philosophical bonds, teacher-student dynamics",
+      "10": "Power couples, career-supporting partnerships, public partnerships",
+      "11": "Friendships becoming partnerships, humanitarian collaboration",
+      "12": "Soulmate connections, spiritual partnerships, karmic bonds"
+    }
+  },
+  "strengthDescriptions": {
+    "very strong": "This is one of your most powerful lines on the map",
+    "strong": "This is a notably potent line for you",
+    "moderate": "This line has a balanced influence on you",
+    "weak": "This line requires extra conscious effort from you"
+  },
+  "lineAreaDescriptions": {
+    "MC": "career, public image, and what you're known for",
+    "IC": "home life, emotional roots, and inner security",
+    "ASC": "self-expression, first impressions, and personal vitality",
+    "DSC": "relationships, partnerships, and who you attract"
+  },
+  "BASE_RISKS": {
+    "MC": {
+      "Saturn": {
+        "health": 40,
+        "finance": 45,
+        "healthBase": "chronic stress and burnout from career pressure",
+        "financeBase": "career delays and slow financial progress"
+      },
+      "Mars": {
+        "health": 35,
+        "finance": 40,
+        "healthBase": "burnout, high blood pressure from aggressive career push",
+        "financeBase": "impulsive business decisions and conflicts with authority"
+      },
+      "Neptune": {
+        "health": 20,
+        "finance": 60,
+        "healthBase": "anxiety from career confusion",
+        "financeBase": "deception risk, career built on illusions, financial fraud potential"
+      },
+      "Pluto": {
+        "health": 40,
+        "finance": 45,
+        "healthBase": "obsessive work habits, power-related stress",
+        "financeBase": "power struggles that can destroy careers, all-or-nothing financial energy"
+      },
+      "Uranus": {
+        "health": 25,
+        "finance": 40,
+        "healthBase": "nervous system strain from constant disruption",
+        "financeBase": "sudden job loss, unstable income, erratic career path"
+      },
+      "Sun": {
+        "health": 5,
+        "finance": 5,
+        "healthBase": "",
+        "financeBase": ""
+      },
+      "Moon": {
+        "health": 20,
+        "finance": 15,
+        "healthBase": "emotional exhaustion from public visibility",
+        "financeBase": "income fluctuates with public mood"
+      },
+      "Mercury": {
+        "health": 10,
+        "finance": 15,
+        "healthBase": "mental overwhelm",
+        "financeBase": "scattered energy dilutes income"
+      },
+      "Venus": {
+        "health": 5,
+        "finance": 15,
+        "healthBase": "",
+        "financeBase": "overspending on aesthetics in career"
+      },
+      "Jupiter": {
+        "health": 15,
+        "finance": 20,
+        "healthBase": "overindulgence from abundance",
+        "financeBase": "overextension and excess debt from overconfidence"
+      }
+    },
+    "IC": {
+      "Saturn": {
+        "health": 60,
+        "finance": 40,
+        "healthBase": "depression, isolation, bone/joint problems, ancestral health karma",
+        "financeBase": "property problems, costly family obligations, inheritance disputes"
+      },
+      "Mars": {
+        "health": 55,
+        "finance": 40,
+        "healthBase": "accidents at home, domestic conflict, inflammation from family stress",
+        "financeBase": "property damage, family financial conflicts"
+      },
+      "Pluto": {
+        "health": 55,
+        "finance": 40,
+        "healthBase": "deep psychological trauma surfacing, obsessive patterns",
+        "financeBase": "hidden family debts, power struggles over family money"
+      },
+      "Neptune": {
+        "health": 40,
+        "finance": 40,
+        "healthBase": "substance abuse risk as escape, mold/water issues, brain fog",
+        "financeBase": "property fraud, idealized purchases that disappoint"
+      },
+      "Uranus": {
+        "health": 35,
+        "finance": 40,
+        "healthBase": "nervous system disruption from unstable home life, insomnia",
+        "financeBase": "sudden property loss, unexpected home expenses"
+      },
+      "Sun": {
+        "health": 5,
+        "finance": 5,
+        "healthBase": "",
+        "financeBase": ""
+      },
+      "Moon": {
+        "health": 20,
+        "finance": 10,
+        "healthBase": "childhood emotional patterns can overwhelm",
+        "financeBase": ""
+      },
+      "Mercury": {
+        "health": 15,
+        "finance": 5,
+        "healthBase": "mental restlessness at home",
+        "financeBase": ""
+      },
+      "Venus": {
+        "health": 5,
+        "finance": 15,
+        "healthBase": "",
+        "financeBase": "overspending on home decoration"
+      },
+      "Jupiter": {
+        "health": 15,
+        "finance": 20,
+        "healthBase": "weight gain from domestic comfort",
+        "financeBase": "overextending on property purchases"
+      }
+    },
+    "ASC": {
+      "Saturn": {
+        "health": 65,
+        "finance": 35,
+        "healthBase": "depression, chronic fatigue, bone/joint/teeth problems, premature aging, skin conditions",
+        "financeBase": "perceived as unapproachable, slow financial start"
+      },
+      "Mars": {
+        "health": 60,
+        "finance": 35,
+        "healthBase": "accidents, injuries, surgeries, cuts, burns, head/face injuries, high blood pressure",
+        "financeBase": "impulsive financial decisions, legal costs from confrontations"
+      },
+      "Neptune": {
+        "health": 65,
+        "finance": 40,
+        "healthBase": "substance abuse and addiction risk — most dangerous line for drugs/alcohol, immune weakness, mysterious illness",
+        "financeBase": "financial confusion, being deceived, falling for scams"
+      },
+      "Pluto": {
+        "health": 60,
+        "finance": 35,
+        "healthBase": "intense psychological pressure, obsessive patterns, attracts dangerous situations",
+        "financeBase": "power struggles draining resources, financial manipulation"
+      },
+      "Uranus": {
+        "health": 40,
+        "finance": 35,
+        "healthBase": "nervous system overload, anxiety, insomnia, accident-prone",
+        "financeBase": "sudden financial changes, erratic spending"
+      },
+      "Moon": {
+        "health": 35,
+        "finance": 15,
+        "healthBase": "emotional overwhelm, weight fluctuations, hormonal imbalances, digestive issues",
+        "financeBase": "emotional spending"
+      },
+      "Sun": {
+        "health": 10,
+        "finance": 5,
+        "healthBase": "heat sensitivity, ego stress",
+        "financeBase": ""
+      },
+      "Mercury": {
+        "health": 15,
+        "finance": 5,
+        "healthBase": "nervous energy, anxiety, insomnia",
+        "financeBase": ""
+      },
+      "Venus": {
+        "health": 15,
+        "finance": 15,
+        "healthBase": "overindulgence, weight gain",
+        "financeBase": "overspending on luxury"
+      },
+      "Jupiter": {
+        "health": 15,
+        "finance": 20,
+        "healthBase": "weight gain, liver issues from overindulgence",
+        "financeBase": "over-optimistic investments"
+      }
+    },
+    "DSC": {
+      "Saturn": {
+        "health": 35,
+        "finance": 40,
+        "healthBase": "depression from restrictive relationships, chronic stress from partnership burdens",
+        "financeBase": "partners who drain finances, costly divorces, heavy contractual obligations"
+      },
+      "Mars": {
+        "health": 40,
+        "finance": 40,
+        "healthBase": "domestic violence risk, stress from relationship conflict",
+        "financeBase": "legal battles with partners, costly divorces"
+      },
+      "Neptune": {
+        "health": 35,
+        "finance": 60,
+        "healthBase": "partners with addiction issues, psychosomatic illness from deception",
+        "financeBase": "most dangerous line for being scammed by partners, unclear contracts, financial gaslighting"
+      },
+      "Pluto": {
+        "health": 40,
+        "finance": 55,
+        "healthBase": "psychological abuse from controlling partners, trauma bonds",
+        "financeBase": "partners who manipulate finances, hostile takeovers, blackmail risk"
+      },
+      "Uranus": {
+        "health": 20,
+        "finance": 35,
+        "healthBase": "nervous stress from unstable relationships",
+        "financeBase": "sudden partner abandonment with financial consequences"
+      },
+      "Sun": {
+        "health": 5,
+        "finance": 15,
+        "healthBase": "",
+        "financeBase": "over-investing in partnerships"
+      },
+      "Moon": {
+        "health": 15,
+        "finance": 15,
+        "healthBase": "codependency, emotional exhaustion",
+        "financeBase": "emotional spending on partners"
+      },
+      "Mercury": {
+        "health": 5,
+        "finance": 15,
+        "healthBase": "",
+        "financeBase": "partners who breach confidentiality in business"
+      },
+      "Venus": {
+        "health": 5,
+        "finance": 15,
+        "healthBase": "",
+        "financeBase": "financial over-giving to partners"
+      },
+      "Jupiter": {
+        "health": 5,
+        "finance": 20,
+        "healthBase": "",
+        "financeBase": "partners who overspend your resources"
+      }
+    }
+  }
+}

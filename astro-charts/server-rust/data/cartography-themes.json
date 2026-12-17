@@ -1,0 +1,133 @@
+{
+  "planets": {
+    "Sun": {
+      "standsFor": "vitality, confidence and recognition",
+      "benefic": true,
+      "weights": { "career": 3, "networking": 1.5, "friendship": 1, "love": 1, "home": 1, "travel": 1, "adventure": 1, "drama": 1 }
+    },
+    "Moon": {
+      "standsFor": "home, feelings, belonging and the public",
+      "benefic": true,
+      "weights": { "home": 3, "friendship": 2, "love": 1.5, "career": 1.5, "networking": 1.5, "travel": 1, "trauma": 1, "drama": 1 }
+    },
+    "Mercury": {
+      "standsFor": "communication, contacts and short journeys",
+      "benefic": true,
+      "weights": { "networking": 3, "travel": 2, "career": 1.5, "friendship": 1.5, "money_loss": 0.5, "accidents": 0.5 }
+    },
+    "Venus": {
+      "standsFor": "love, pleasure, beauty and charm",
+      "benefic": true,
+      "weights": { "love": 3, "friendship": 2, "networking": 2, "home": 1.5, "travel": 1, "career": 1, "money_loss": 1, "drama": 0.5 }
+    },
+    "Mars": {
+      "standsFor": "drive, courage, conflict and risk",
+      "benefic": false,
+      "weights": { "adventure": 3, "career": 2, "love": 1, "travel": 1, "accidents": 3, "drama": 2, "health": 2, "trauma": 1 }
+    },
+    "Jupiter": {
+      "standsFor": "luck, growth, generosity and long journeys",
+      "benefic": true,
+      "weights": { "travel": 3, "career": 2.5, "adventure": 2, "networking": 2, "friendship": 2, "love": 1.5, "home": 1.5, "money_loss": 1, "health": 0.5 }
+    },
+    "Saturn": {
+      "standsFor": "duty, limits, hard work and loneliness",
+      "benefic": false,
+      "weights": { "career": 2, "home": 1, "losing_ties": 3, "trauma": 2, "money_loss": 2, "health": 2, "drama": 1 }
+    },
+    "Uranus": {
+      "standsFor": "freedom, sudden change and the unexpected",
+      "benefic": false,
+      "weights": { "adventure": 3, "networking": 2, "friendship": 1.5, "travel": 1.5, "career": 1, "accidents": 2, "losing_ties": 2, "drama": 2, "trauma": 1, "money_loss": 1, "health": 1 }
+    },
+    "Neptune": {
+      "standsFor": "dreams, imagination, confusion and escape",
+      "benefic": false,
+      "weights": { "travel": 1.5, "love": 1.5, "career": 0.5, "friendship": 0.5, "adventure": 0.5, "money_loss": 2, "health": 2, "losing_ties": 1.5, "trauma": 1, "drama": 1 }
+    },
+    "Pluto": {
+      "standsFor": "power, crisis and deep transformation",
+      "benefic": false,
+      "weights": { "career": 1.5, "love": 0.5, "adventure": 0.5, "trauma": 3, "drama": 2, "money_loss": 2, "losing_ties": 1.5, "health": 1, "accidents": 0.5 }
+    }
+  },
+  "angles": {
+    "MC": {
+      "meaning": "the Midheaven, the angle of career and public standing",
+      "weights": { "travel": 0.8, "home": 0.5, "love": 0.6, "career": 1.6, "networking": 1.2, "friendship": 0.8, "adventure": 0.9, "accidents": 0.7, "money_loss": 1.1, "trauma": 0.9, "losing_ties": 0.8, "drama": 0.8, "health": 1 }
+    },
+    "IC": {
+      "meaning": "the IC, the angle of home, family and roots",
+      "weights": { "travel": 0.6, "home": 1.8, "love": 0.9, "career": 0.5, "networking": 0.6, "friendship": 0.9, "adventure": 0.6, "accidents": 0.7, "money_loss": 0.9, "trauma": 1.2, "losing_ties": 1.1, "drama": 1, "health": 1 }
+    },
+    "ASC": {
+      "meaning": "the Ascendant, the angle of the self and the body",
+      "weights": { "travel": 1.2, "home": 0.8, "love": 0.8, "career": 1, "networking": 1, "friendship": 1, "adventure": 1.4, "accidents": 1.6, "money_loss": 0.8, "trauma": 1, "losing_ties": 0.9, "drama": 0.8, "health": 1.4 }
+    },
+    "DSC": {
+      "meaning": "the Descendant, the angle of partners and close ties",
+      "weights": { "travel": 0.8, "home": 0.8, "love": 1.8, "career": 0.8, "networking": 1.2, "friendship": 1.2, "adventure": 0.8, "accidents": 0.8, "money_loss": 1, "trauma": 1, "losing_ties": 1.2, "drama": 1.8, "health": 0.7 }
+    }
+  },
+  "houses": {
+    "1": { "area": "self and body", "good": ["adventure"], "caution": ["accidents", "health"] },
+    "2": { "area": "money and possessions", "good": ["career"], "caution": ["money_loss"] },
+    "3": { "area": "communication, short trips and neighbours", "good": ["networking", "travel"], "caution": ["accidents"] },
+    "4": { "area": "home and family", "good": ["home"], "caution": ["trauma"] },
+    "5": { "area": "romance, fun and creativity", "good": ["love", "adventure"], "caution": ["drama"] },
+    "6": { "area": "daily work and health", "good": ["career"], "caution": ["health"] },
+    "7": { "area": "partners and contracts", "good": ["love", "networking"], "caution": ["drama", "losing_ties"] },
+    "8": { "area": "shared money, debts and crises", "good": [], "caution": ["money_loss", "trauma"] },
+    "9": { "area": "long journeys, study and beliefs", "good": ["travel", "adventure"], "caution": ["accidents"] },
+    "10": { "area": "career and reputation", "good": ["career"], "caution": [] },
+    "11": { "area": "friends, groups and hopes", "good": ["friendship", "networking"], "caution": ["losing_ties"] },
+    "12": { "area": "solitude, retreat and hidden matters", "good": [], "caution": ["losing_ties", "trauma", "health"] }
+  },
+  "pairs": {
+    "Sun-Moon": { "text": "Your will and your feelings point the same way here. Life feels of a piece: a good place to settle, start a family or build a life that fits you.", "themes": ["home", "career"] },
+    "Sun-Mercury": { "text": "Your ideas get noticed. Speaking, writing, teaching, selling and making contacts all come with extra confidence.", "themes": ["networking", "career"] },
+    "Sun-Venus": { "text": "Charm and visibility together. People warm to you, and pleasure, art, romance and social life flourish.", "themes": ["love", "friendship", "networking"] },
+    "Sun-Mars": { "text": "Drive and courage at full volume. Excellent for competing, starting things and taking the lead, but tempers and rash moves run hot.", "themes": ["adventure", "career", "accidents", "drama"] },
+    "Sun-Jupiter": { "text": "Confidence meets luck. Recognition, growth and generous people tend to find you: one of the most fortunate pairings for success.", "themes": ["career", "travel", "networking"] },
+    "Sun-Saturn": { "text": "Effort that slowly earns respect. Good for building something lasting, but life can feel heavy, lonely or blocked, and recognition comes late.", "themes": ["career", "losing_ties", "health"] },
+    "Sun-Uranus": { "text": "Independence and sudden change. Breakthroughs, freedom and unconventional paths, along with instability and abrupt breaks.", "themes": ["adventure", "networking", "losing_ties", "accidents"] },
+    "Sun-Neptune": { "text": "Inspiration with blurred edges. Art, music, spirituality and compassion thrive, while direction, energy and judgement can go hazy.", "themes": ["travel", "health", "money_loss"] },
+    "Sun-Pluto": { "text": "Power and transformation. Ambition runs deep and life changes you at the root; power struggles and crises are part of it.", "themes": ["career", "trauma", "drama"] },
+    "Moon-Mercury": { "text": "Feelings put into words. Lively conversation, local friendships and learning come easily, though the mind can be restless.", "themes": ["networking", "friendship", "home"] },
+    "Moon-Venus": { "text": "Warmth and comfort. Affection, beauty, a pleasant home and easy friendships: one of the gentlest pairings for daily life.", "themes": ["love", "home", "friendship"] },
+    "Moon-Mars": { "text": "Strong feelings and quick reactions. Protective energy and courage, but also emotional flare-ups and quarrels at home.", "themes": ["adventure", "drama", "accidents"] },
+    "Moon-Jupiter": { "text": "Emotional well-being and generosity. You feel at home, supported and hopeful: a classic happy combination for living and family.", "themes": ["home", "friendship", "travel"] },
+    "Moon-Saturn": { "text": "Feelings under restraint. Stability can come through duty and responsibility, but so can loneliness, low moods and emotional distance.", "themes": ["losing_ties", "trauma"] },
+    "Moon-Uranus": { "text": "Emotional restlessness. A need for freedom and change, sudden moves and an unusual home life; ties can break without warning.", "themes": ["adventure", "losing_ties", "drama"] },
+    "Moon-Neptune": { "text": "Sensitivity and intuition. Dreamy, artistic and compassionate, but easily overwhelmed; watch escapism and blurred boundaries.", "themes": ["travel", "love", "health", "losing_ties"] },
+    "Moon-Pluto": { "text": "Deep emotional intensity. Bonds made here transform you, and old wounds and family patterns come up to be healed.", "themes": ["trauma", "drama"] },
+    "Mercury-Venus": { "text": "Graceful words. Diplomacy, art, flirtation and pleasant dealings: good for social life and creative work.", "themes": ["networking", "friendship", "love"] },
+    "Mercury-Mars": { "text": "A sharp, quick mind. Debate, fast decisions and mental energy, but also arguments, nervous haste and mishaps on the road.", "themes": ["career", "networking", "drama", "accidents"] },
+    "Mercury-Jupiter": { "text": "Big ideas. Learning, publishing, teaching, travel for study and good deals; watch for promising more than you can deliver.", "themes": ["travel", "networking", "career"] },
+    "Mercury-Saturn": { "text": "Serious thinking. Focus, study, contracts and structure, though communication can turn slow, gloomy or isolating.", "themes": ["career", "losing_ties"] },
+    "Mercury-Uranus": { "text": "Brilliant, unusual ideas. Technology, invention and sudden insight, with nervous tension and scattered plans.", "themes": ["networking", "adventure", "accidents"] },
+    "Mercury-Neptune": { "text": "Imagination in words. Poetry, music and film flourish; facts get muddled, and deals or promises may not be what they seem.", "themes": ["travel", "money_loss"] },
+    "Mercury-Pluto": { "text": "A penetrating mind. Research, investigation and persuasion, along with mind games, secrets and obsessive thoughts.", "themes": ["career", "drama"] },
+    "Venus-Mars": { "text": "Attraction and passion. Romance, chemistry and creative drive; jealousy and lovers' quarrels come with the heat.", "themes": ["love", "adventure", "drama"] },
+    "Venus-Jupiter": { "text": "The two benefics together: love, pleasure, generosity and money that flows. One of the luckiest pairings; just watch overindulgence.", "themes": ["love", "friendship", "travel", "networking"] },
+    "Venus-Saturn": { "text": "Love put to the test. A serious, lasting commitment is possible, but affection can feel cold, delayed or lonely.", "themes": ["losing_ties", "drama"] },
+    "Venus-Uranus": { "text": "Sudden attraction and unconventional love. Exciting meetings and new friends, but relationships can start and end out of the blue.", "themes": ["love", "friendship", "adventure", "drama", "losing_ties"] },
+    "Venus-Neptune": { "text": "Romantic idealism. Dreamy love, music and beauty, and also illusion, disappointment and deception in love or money.", "themes": ["love", "travel", "money_loss", "drama"] },
+    "Venus-Pluto": { "text": "Intense, transforming love. Deep passion and magnetism, with jealousy, possessiveness and power plays in relationships.", "themes": ["love", "drama", "trauma"] },
+    "Mars-Jupiter": { "text": "Bold action that succeeds. Enterprise, sport, adventure and winning, with a risk of overconfidence and taking on too much.", "themes": ["adventure", "career", "travel", "accidents"] },
+    "Mars-Saturn": { "text": "Effort against resistance. Discipline and endurance, but also frustration, blocked energy and injuries from strain: among the hardest pairings.", "themes": ["career", "accidents", "health", "trauma"] },
+    "Mars-Uranus": { "text": "Sudden action at high voltage. Thrills, breakthroughs and rebellion, and the classic signature of accidents and sudden injuries.", "themes": ["adventure", "accidents", "drama"] },
+    "Mars-Neptune": { "text": "Action without a clear target. Inspired for art or a cause, but prone to confusion, deception, low energy and infections.", "themes": ["health", "money_loss", "drama"] },
+    "Mars-Pluto": { "text": "Raw power and will. Enormous drive and the strength to survive anything, with danger, violence and ruthless power struggles.", "themes": ["career", "trauma", "accidents", "drama"] },
+    "Jupiter-Saturn": { "text": "Steady building. Long-term growth with structure: a career, a business or a home built to last, in cycles of expansion and restraint.", "themes": ["career", "home"] },
+    "Jupiter-Uranus": { "text": "Lucky breaks. Sudden opportunities, freedom, travel and innovation, and windfalls that go as fast as they come.", "themes": ["adventure", "travel", "networking", "money_loss"] },
+    "Jupiter-Neptune": { "text": "Faith and big dreams. Spiritual growth, art, compassion and travel by sea, with unrealistic hopes and money that leaks away.", "themes": ["travel", "money_loss"] },
+    "Jupiter-Pluto": { "text": "Power and wealth on a large scale. Influence, big ventures and regeneration, with overreach and battles over money.", "themes": ["career", "money_loss"] },
+    "Saturn-Uranus": { "text": "Old meets new. Reform and restructuring, tension between security and freedom, and sudden breaks with the past.", "themes": ["career", "losing_ties", "trauma"] },
+    "Saturn-Neptune": { "text": "Dreams meet reality. Disciplined art or spiritual practice, along with disillusion, fear and chronic tiredness.", "themes": ["health", "losing_ties", "money_loss"] },
+    "Saturn-Pluto": { "text": "Heavy pressure and endurance. Deep restructuring and survival through hardship, with loss, grief and harsh control: among the most difficult pairings.", "themes": ["trauma", "losing_ties", "money_loss"] },
+    "Uranus-Neptune": { "text": "An awakening of the imagination: spiritual or creative breakthroughs, with some confusion. A generational pairing, felt subtly.", "themes": ["adventure"] },
+    "Uranus-Pluto": { "text": "Upheaval: revolutionary change, sudden transformation and instability. A generational pairing, felt more in events around you than in daily life.", "themes": ["trauma", "accidents"] },
+    "Neptune-Pluto": { "text": "A slow, deep change of beliefs. A generational pairing that you share with everyone born within years of you, so it is felt subtly.", "themes": [] }
+  }
+}

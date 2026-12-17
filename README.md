@@ -1,173 +1,136 @@
 # Astradia Public
 
-**The public engineering workspace for [Astradia](https://astradia.xyz).**
+**The public source of [Astradia](https://astradia.xyz).**
 
-Astradia brings together personal astrology, social discovery, market research,
-and trading tools. This repository makes selected interface and infrastructure
-code available for review. **The proprietary signal and trading engine is
-maintained separately and is not included here.**
+Astradia brings together personal astrology, social discovery, market research
+and trading tools. This repository holds the source of the application: the
+web client, the Rust API, the Go social service and the astronomy service.
+**The proprietary signal engine and the trading bot are maintained separately
+and are not included here.** Where the application needs them, this source has
+a stub that says so.
 
-[Architecture](docs/ARCHITECTURE.md) · [Security model](docs/SECURITY-MODEL.md) · [Execution safety](docs/EXECUTION-SAFETY.md) · [Public/private boundary](docs/PUBLIC-BOUNDARY.md) · [Reviewer guide](docs/REVIEWING.md) · [Component provenance](docs/PROVENANCE.md)
+[What is and is not here](docs/PUBLIC-BOUNDARY.md) · [Architecture](docs/ARCHITECTURE.md) · [Security model](docs/SECURITY-MODEL.md) · [Execution safety](docs/EXECUTION-SAFETY.md)
 
-## What you can review
+## What is here
 
-| Area | Included here | Relationship to the product |
-| --- | --- | --- |
-| React + TypeScript | SVG glyphs, account-scoped chart storage, free-access presentation, membership synchronization, a live market-data chart, the audio briefing player, map-line geometry for astrocartography, a build guard that keeps server code out of the bundle, contract tests | Reused product modules, with a lightweight reviewer interface |
-| Rust + Axum | Standalone Swiss Ephemeris HTTP service, request validation, bounded CPU work, source distribution | The generic astronomy component used by the private platform |
-| Go + PostgreSQL | Social persistence, profile preferences, friendships, mutual consent, avatars, the social schema migrations, query regression tests | An extracted data-access package; not the complete production social API |
-| Rust platform core | AES-GCM credential envelope, atomic Redis leases, nonces, counters and queues with bounded waits, request coalescing, Hyperliquid action hashing and signing with a verified remote signer, Stripe and NOWPayments notification verification, the membership time check | Production modules from the private API and worker, with their tests; the routes, worker loop and engine that call them stay private |
-| Go primitives | Credential envelope with a self-redacting secret type, and a pure-Go planetary position calculator | Packages from the Go backend, standard library only. The calculator runs in the Go social service; the envelope is no longer part of that service and stays as the format's second implementation |
-| Integration contracts | A minimal, illustrative signal-summary contract | Shows how a client consumes results without containing the evaluation algorithm |
-| Engineering documentation | Architecture, security model and execution safety with diagrams; scope, provenance, and release checks | Explains the private components without publishing their implementation |
+| Folder | What it is |
+| --- | --- |
+| `astro-charts/src` | The web client: React, TypeScript and Vite. Every page of the product, the copy it shows, and the client for the API |
+| `astro-charts/server-rust` | The API: Rust, Axum, PostgreSQL and Redis. Accounts and sign-in, memberships and payments, natal charts and the personal readings, sky facts, the wallet and manual trading screens, audio briefings, the public asset pages |
+| `astro-charts/server-go` | The social service: Go and PostgreSQL. Profiles, friendships, consent, the wall, comparisons between friends |
+| `astro-charts/ephemeris-service` | The astronomy service: Rust over the Swiss Ephemeris, under its own AGPL license |
+| `astro-charts/scripts` | Tests of the web client and a few maintenance scripts |
+| `docs` | The publication boundary, and the architecture, security and execution-safety documents |
 
-The public UI is a **runnable reviewer edition**, not a copy of the full hosted
-product. Its chart positions and social profile are synthetic display fixtures.
-It does not calculate trading signals, contact production APIs, accept payments,
-sign in users, or place orders. No private engine binary or downloadable model
-is supplied.
+## What is not here
 
-## Run the interface
+- **How a market signal is worked out.** The scoring, the weights, the
+  thresholds, the calibration, the asset tables, and every market model built
+  on them, in any language.
+- **The trading bot.** How a strategy decides, how a position is sized, how
+  orders are planned, sent and followed, and how the product recognizes its own
+  orders.
+- **What would give either away.** Tests and fixtures that pin the output of
+  the engine or the bot, research and backtest material, the exact hour of an
+  asset's chart, and audits.
+- **Production.** Deployment descriptors, environment files, backups,
+  credentials and account data.
 
-Use Node 22.12 or newer:
-
-```sh
-cd frontend
-npm ci
-npm run dev
-```
-
-Open the local URL printed by Vite. Explore the chart interface, membership
-presentation, consent preview, and architectural separation. No credentials or
-database are required for this demo.
-
-```sh
-npm test
-npm run build
-```
-
-The build deliberately has no private-service dependency and emits no source maps.
-
-## How the production system is divided
+A withheld part is not silently missing. The file is still there with the
+types the rest of the code uses and a notice that begins
+`WITHHELD FROM THE PUBLIC SOURCE`. A route whose handler is withheld answers
+`501` with the same notice, and a browser-side indicator answers with an empty,
+neutral result. So everything here compiles, and its tests pass, without the
+engine. [The boundary document](docs/PUBLIC-BOUNDARY.md) has the whole list.
 
 ```mermaid
 flowchart TB
-    UI["React / TypeScript interface"] --> API
-    subgraph PRIVATE["Private production platform — source not published"]
-        API["Rust API: identity, membership and product endpoints"]
-        CORE["Shared proprietary signal engine"]
-        WORKER["Rust trading worker"]
-        API --> CORE
-        WORKER --> API
-    end
-    CORE --> EPH["Generic Rust astronomy service — public source"]
-    API --> SOCIAL["Go social service — data-layer extract published"]
+    UI["Web client: React and TypeScript"] --> API["Rust API: identity, membership, readings, sky facts"]
+    API -. "stubbed here" .-> ENGINE["Signal engine: withheld"]
+    WORKER["Trading bot worker: withheld"] -.-> API
+    API --> EPH["Astronomy service: Swiss Ephemeris, AGPL"]
+    API --> SOCIAL["Go social service"]
     API --> DB[(PostgreSQL)]
     SOCIAL --> DB
-    WORKER --> STATE[(Redis coordination and state)]
-    WORKER --> EXCHANGE["Exchange APIs"]
+    API --> STATE[(Redis)]
 ```
 
-The private evaluation engine runs inside the native API, and the worker acts
-on its decisions. Generic sky coordinates are inputs; the transformation into
-asset-specific assessments, strategy decisions, sizing, and execution is
-proprietary. The browser receives
-an authorized display response, not the model's internal calculation state.
+## Run the web client
 
-Production authentication uses Privy. Payment providers notify the server,
-which verifies the notification and updates membership before access is granted.
-The Go service handles social features behind the Rust API. Node builds the
-frontend; it is not the production API runtime. See the
-[architecture guide](docs/ARCHITECTURE.md) for the boundaries and data flow.
+Node 22 or newer. Mock mode runs the client alone, on made-up data, with no
+server, account or wallet:
 
-## Explore the backend components
+```sh
+cd astro-charts
+npm ci
+npm run dev:mock
+```
 
-**Rust astronomy** — see [service instructions](services/ephemeris/README.md).
-The independent service accepts time and optional coordinates and returns
-positions and houses. It contains no financial scoring logic. Rust 1.94+ is
-required; the lockfile and the component's license notices are included.
+Open the local address Vite prints. The data behind every page in this mode is
+invented in `src/mocks`; none of it is a reading of the real models.
 
-**Go social persistence** — see [package instructions](packages/social-store/README.md).
-The extracted package uses `pgx` and parameterized queries. Its PostgreSQL
-regression test checks relationship and consent visibility without loading any
-production data. Go 1.26.11 or newer is required.
+## Build and test
 
-**Rust platform core** — see [crate instructions](packages/platform-core/README.md).
-The security and coordination modules the private API and trading worker are
-built on, taken from the deployed source with their tests: the credential
-envelope, Redis leases, nonces, counters and queues, request coalescing, exchange action hashing
-and signing, payment-notification verification and the membership check. It builds and tests
-on its own, with no database, Redis instance or network access, which is the
-practical proof that none of it depends on the private engine.
+Rust 1.94.1, Go 1.26 and Node 22. `.github/workflows/checks.yml` is the exact
+list of commands; the short form, from `astro-charts`:
 
-**Go primitives** — see [package instructions](packages/go-primitives/README.md).
-The Go social service's pure-Go planetary position calculator, and the Go
-implementation of the credential envelope. Standard library only.
+```sh
+npm ci --ignore-scripts
+npm run build:frontend                                   # type-check and bundle the client
+cargo build --locked --manifest-path ephemeris-service/Cargo.toml
+cargo test --locked --manifest-path server-rust/Cargo.toml
+(cd server-go && GOWORK=off go test -race ./...)
+```
 
-[Execution safety](docs/EXECUTION-SAFETY.md) describes how the worker uses
-these pieces: one actor at a time, nonces that never repeat, signatures
-verified before use, and uncertain writes resolved before any retry. The
-[security model](docs/SECURITY-MODEL.md) covers identity, credential custody,
-payments and consent.
+The API and social-service tests need a disposable PostgreSQL and the
+astronomy service on loopback. [`astro-charts/server-rust/README.md`](astro-charts/server-rust/README.md)
+says how to start both. Never point the tests at a database you care about.
 
 ## What CI enforces
 
-CI checks the rules below. All rows but one run on every push; the dependency
-checks run when a lock file, a manifest or the dependency policy changes, and
-on demand.
-
-| Area | Enforced |
+| Area | Enforced on every push |
 | --- | --- |
-| TypeScript | `strict` with `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noPropertyAccessFromIndexSignature`, `noImplicitOverride`, `noImplicitReturns`, `noFallthroughCasesInSwitch` and `erasableSyntaxOnly`, for the tests and the build configuration as well as the page |
-| Rust platform core | No `unsafe`. Outside tests: no `unwrap`, no `expect` without a written reason, no `panic`, `todo`, `unreachable` or process exit, no printing, no `let _` on a future, no float compared for equality, and no wildcard arm in a `match` on an enum (`Option` and `Result` are exempt from that lint). In library code no cast between integer types that can lose or wrap a value. Clippy warnings are errors, and release builds check integer overflow |
-| Rust astronomy service | No `unsafe`, no `unwrap` or `expect` outside tests, clippy warnings as errors, overflow checks in release builds, and a smoke test against the built service |
-| Go | `gofmt`, `go vet`, and the tests under the race detector, the social store's against a disposable PostgreSQL |
-| Dependencies | Lock files are required. Published advisories, licenses and sources for the Rust crates (cargo-audit, cargo-deny), known vulnerabilities in called code for the Go modules (govulncheck), advisories and registry signatures for the npm packages (`npm audit`) |
-| Publication | Every file is listed with its hash in a reviewed manifest, and the full history is scanned for secrets |
+| Publication | Every file is listed with its hash in a reviewed manifest; private paths, missing withheld notices, unexpected binary files and common secret formats fail; the full history is scanned for secrets |
+| Rust API and astronomy service | `cargo fmt`, the tests against PostgreSQL and the astronomy service, and clippy with warnings as errors. `unsafe` is denied in the API outside one FFI module and forbidden in the astronomy service; outside tests the API has no `unwrap`, and no `expect` without a written reason |
+| Web client | The tests in `astro-charts/scripts`, the strict type-check and the production build, with the build guard that keeps server code out of the bundle |
+| Go social service | `gofmt`, `go vet`, and the tests under the race detector against a disposable PostgreSQL |
+| Dependencies | When a lock file or a policy changes: cargo-audit and cargo-deny for both Rust crates, govulncheck for the Go module |
 
-Two things here are practice, not a CI rule. Every GitHub Action in the
-workflows is pinned to a commit. And the two modules written for this
-workspace that read outside data (`frontend/src/contracts.ts`,
-`frontend/src/lib/hyperliquid-candles.ts`) return only what they have checked,
-without asserting a type; their tests pin what they refuse.
+Every GitHub Action in the workflows is pinned to a commit.
 
 ## Publication boundary
 
-This repo starts with new Git history. It is not a fork or a mirror of the
-private application. Only explicitly reviewed files were copied into it.
+This repository has its own Git history. It is not a fork or a mirror of the
+private application: an export copies reviewed paths into fresh files, replaces
+the withheld parts with stubs, and nothing of the private history comes along.
 
-Excluded material includes scoring equations, numerical weights, decision
-thresholds, calibrations, asset-specific rules, current and legacy strategies,
-execution/replay logic, research outputs, private fixtures, customer records,
-credentials, environment files, and compiled private artifacts.
-
-`python3 scripts/check-public-boundary.py` checks every tracked file against the
-reviewed manifest, rejects unapproved files and source imports, and detects
-common secret formats. CI repeats these checks and runs a dedicated Gitleaks
-scan, and a second workflow checks the Rust dependencies for published
-advisories, licenses and sources (cargo-audit, cargo-deny), the Go modules
-for known vulnerabilities in the code they call (govulncheck), and the npm
-packages for advisories and valid registry signatures (`npm audit`). Install the local pre-push check with:
+`python3 scripts/check-public-boundary.py` checks every tracked file against
+the reviewed manifest (`public-files.json`), rejects unapproved files and
+imports, and detects common secret formats. CI repeats it and runs a dedicated
+Gitleaks scan. Install the local pre-push check with:
 
 ```sh
 git config core.hooksPath .githooks
 ```
 
 These checks support review; they are not a guarantee against a bad publication
-decision. **Do not merge, mirror-push, or copy whole directories from the private
-repository.** Follow [the publication procedure](docs/PUBLIC-BOUNDARY.md) for updates.
+decision. **Do not merge, mirror-push, or copy whole directories from the
+private repository.** Follow [the publication procedure](docs/PUBLIC-BOUNDARY.md)
+for updates.
 
 ## Rights and contributions
 
-This is a public, source-visible review repository. No repository-wide
-open-source license is granted for Astradia-authored material; see
-[COPYRIGHT.md](COPYRIGHT.md). The independent astronomy service retains its
-AGPL license, the separate protocol retains its MIT license, and third-party
-notices remain in their component directories.
+This is a public, source-visible repository. No repository-wide open-source
+license is granted for Astradia-authored material; see
+[COPYRIGHT.md](COPYRIGHT.md). The astronomy service retains its AGPL license,
+its protocol file retains its MIT license, and third-party notices remain in
+their component directories.
 
-Issues and focused pull requests about the published components are welcome.
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Do not attach
+Issues and focused pull requests about the published code are welcome. Read
+[CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Do not attach
 private engine code, customer information, access tokens, or account exports.
 
-The demo is an engineering exhibit, not trading advice or evidence of investment
-performance. It includes no return claims or backtest results.
+Nothing here is trading advice or evidence of investment performance. The
+backtest curves the client can draw (`astro-charts/src/data/public-curves`) are
+the reduced monthly form the website itself shows, and the mock data is
+invented.

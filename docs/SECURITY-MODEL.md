@@ -1,5 +1,13 @@
 # Security model
 
+> **About this document.** It was written for the earlier public edition of
+> this repository, which held extracts in `frontend/`, `packages/` and
+> `services/`. Those folders are gone. The same code now lives under
+> `astro-charts/` (`src`, `server-rust/src`, `server-go/internal` and
+> `ephemeris-service`), and more of the application is published than this
+> document says. [PUBLIC-BOUNDARY.md](PUBLIC-BOUNDARY.md) is the current
+> statement of what is and is not here.
+
 How identity, payments, stored credentials and consent are handled in
 production, and where the published code that implements each piece lives. For
 the system overview see [ARCHITECTURE.md](ARCHITECTURE.md); for the trading

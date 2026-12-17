@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f0a1a" />
+    <!-- Between these marks the server puts a path's own title, description and
+         what a shared link shows (server-rust, pages.rs). -->
+    <!--head-->
+    <title>Astradia: For Finance Bros and Astro Girls</title>
+    <meta name="description" content="Explore your birth chart, live transits, tarot and synastry. Compare market signals and backtests, or use the Magician trading bot on desktop." />
+    <!-- What a shared link shows. -->
+    <meta property="og:site_name" content="Astradia" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Astradia: For Finance Bros and Astro Girls" />
+    <meta property="og:description" content="Explore your birth chart, live transits, tarot and synastry. Compare market signals and backtests, or use the Magician trading bot on desktop." />
+    <meta property="og:image" content="https://astradia.xyz/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Astradia: For Finance Bros and Astro Girls" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!--/head-->
+    <meta name="apple-mobile-web-app-title" content="Astradia" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- REDESIGN: the app's type. Bona Nova for display, Frank Ruhl Libre for Hebrew,
+         a Noto Sans Symbols subset so planet and zodiac glyphs render as text, and a
+         Noto Serif SC subset of the ten Heavenly Stems and twelve Earthly Branches. -->
+    <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols&text=%E2%98%89%E2%98%BD%E2%98%BE%E2%98%BF%E2%99%80%E2%99%82%E2%99%83%E2%99%84%E2%99%85%E2%99%86%E2%99%87%E2%99%88%E2%99%89%E2%99%8A%E2%99%8B%E2%99%8C%E2%99%8D%E2%99%8E%E2%99%8F%E2%99%90%E2%99%91%E2%99%92%E2%99%93%E2%98%8A%E2%98%8B&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&text=%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81%E6%88%8A%E5%B7%B1%E5%BA%9A%E8%BE%9B%E5%A3%AC%E7%99%B8%E5%AD%90%E4%B8%91%E5%AF%85%E5%8D%AF%E8%BE%B0%E5%B7%B3%E5%8D%88%E6%9C%AA%E7%94%B3%E9%85%89%E6%88%8C%E4%BA%A5&display=swap" rel="stylesheet">
+    <!-- REDESIGN: the first paint on app routes. It matches ShellSkeleton, so the
+         hand-off to React is seamless; on "/" (the landing) it is removed at once. -->
+    <style>
+      .boot { min-height: 100vh; background: #f4f2fb; display: grid; grid-template-columns: minmax(0, 1fr); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .boot-side { display: none; position: sticky; top: 0; height: 100vh; flex-direction: column; gap: 28px; padding: 28px 28px 0; background: #ebe7f7; }
+      .boot-word { margin: 0; font-family: 'Bona Nova', 'Iowan Old Style', Georgia, serif; font-size: 27px; line-height: 1; color: #1f1a3d; }
+      .boot-side .boot-word { font-size: 31px; }
+      .boot-group { display: flex; flex-direction: column; gap: 12px; }
+      .boot-bar { display: flex; align-items: center; min-height: 64px; padding: 0 16px; }
+      .boot-main { padding: 16px 16px 0; }
+      .boot-col { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+      .boot-s { border-radius: 10px; background: #e2ddf4; animation: boot-pulse 1.6s ease-in-out infinite; }
+      .boot-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      @keyframes boot-pulse { 50% { opacity: 0.55; } }
+      @media (min-width: 640px) { .boot-bar, .boot-main { padding-left: 24px; padding-right: 24px; } }
+      @media (min-width: 1024px) {
+        .boot { grid-template-columns: 276px minmax(0, 1fr); }
+        .boot-side { display: flex; }
+        .boot-bar .boot-word { display: none; }
+        .boot-bar, .boot-main { padding-left: 48px; padding-right: 48px; }
+        .boot-main { padding-top: 32px; }
+      }
+      @media (prefers-reduced-motion: reduce) { .boot-s { animation: none; } }
+      .found { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.6; color: #4a4468; }
+      .found h1, .found h2 { font-family: 'Bona Nova', 'Iowan Old Style', Georgia, serif; font-weight: 400; line-height: 1.1; color: #1f1a3d; }
+      .found h1 { font-size: 44px; } .found h2 { font-size: 28px; margin-top: 48px; } .found h3 { font-size: 18px; color: #1f1a3d; }
+      .found a { color: #4c3fc0; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><!--root--><div class="boot" id="boot" role="status"><span class="boot-sr">Opening Astradia</span><aside class="boot-side" aria-hidden="true"><p class="boot-word">Astradia</p><div class="boot-group"><div class="boot-s" style="height:12px;width:80px"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div></div><div class="boot-group"><div class="boot-s" style="height:12px;width:80px"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div></div><div class="boot-group"><div class="boot-s" style="height:12px;width:80px"></div><div class="boot-s" style="height:16px;width:70%"></div></div><div class="boot-group"><div class="boot-s" style="height:12px;width:80px"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div><div class="boot-s" style="height:16px;width:70%"></div></div></aside><div aria-hidden="true"><div class="boot-bar"><p class="boot-word">Astradia</p></div><div class="boot-main"><div class="boot-col"><div class="boot-s" style="height:52px;width:70%;max-width:560px"></div><div class="boot-s" style="height:16px;width:85%;max-width:620px"></div><div class="boot-s" style="height:320px;margin-top:40px;border-radius:32px"></div></div></div></div></div><!--/root--></div>
+    <script>if (location.pathname === '/' || location.pathname === '/markets') { var boot = document.getElementById('boot'); if (boot) boot.remove(); }</script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

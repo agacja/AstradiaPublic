@@ -1,0 +1,103 @@
+{
+  "jupiter-pluto": [
+    "Bill Gates",
+    "Warren Buffett",
+    "Elon Musk",
+    "Larry Page",
+    "Sergey Brin",
+    "Steve Ballmer",
+    "Jensen Huang",
+    "Oprah Winfrey",
+    "Michael Dell",
+    "Jack Ma",
+    "Amancio Ortega",
+    "Steve Jobs",
+    "Gautam Adani",
+    "Carlos Slim"
+  ],
+  "jupiter-saturn": [
+    "Bill Gates",
+    "Elon Musk",
+    "Mark Zuckerberg",
+    "Larry Ellison",
+    "Rihanna",
+    "Taylor Swift",
+    "Jack Ma",
+    "Steve Jobs",
+    "Françoise Bettencourt Meyers"
+  ],
+  "jupiter-uranus": [
+    "Warren Buffett",
+    "Phil Knight",
+    "Michael Dell",
+    "Rihanna",
+    "Taylor Swift",
+    "Steve Jobs"
+  ],
+  "mars-saturn": [
+    "Warren Buffett",
+    "Mark Zuckerberg",
+    "Sergey Brin",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Mukesh Ambani",
+    "Rihanna",
+    "Françoise Bettencourt Meyers"
+  ],
+  "mercury-jupiter": [
+    "Michael Bloomberg",
+    "Mukesh Ambani",
+    "Oprah Winfrey",
+    "Carlos Slim"
+  ],
+  "neptune-dream": [
+    "Bill Gates",
+    "Elon Musk",
+    "Larry Page",
+    "Sergey Brin",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Gautam Adani",
+    "Françoise Bettencourt Meyers"
+  ],
+  "strong-benefic": [
+    "Warren Buffett",
+    "Steve Ballmer",
+    "Carlos Slim"
+  ],
+  "sun-jupiter": [
+    "Larry Page",
+    "Oprah Winfrey",
+    "Rihanna",
+    "Carlos Slim"
+  ],
+  "sun-pluto": [
+    "Jeff Bezos",
+    "Larry Page",
+    "Mukesh Ambani",
+    "Jack Ma",
+    "Carlos Slim",
+    "Françoise Bettencourt Meyers"
+  ],
+  "venus-jupiter": [
+    "Mark Zuckerberg",
+    "Larry Ellison",
+    "Larry Page",
+    "Sergey Brin",
+    "Steve Ballmer",
+    "Michael Bloomberg",
+    "Oprah Winfrey",
+    "Michael Dell",
+    "Steve Jobs"
+  ],
+  "venus-pluto": [
+    "Warren Buffett",
+    "Larry Page",
+    "Sergey Brin",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Mukesh Ambani",
+    "Jack Ma",
+    "Gautam Adani"
+  ]
+}

@@ -1,0 +1,12 @@
+# Settings for the secret scan in .github/workflows/checks.yml. The default
+# rules apply. The values below are made up for the Go sign-in tests
+# (astro-charts/server-go/internal/auth/auth_test.go) and read like keys.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Made-up values in the Go sign-in tests"
+regexes = [
+  '''operator-test-key-0123456789abcdef''',
+  '''jwt-test-secret-0123456789abcdef-0123456789''',
+]

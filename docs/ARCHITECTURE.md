@@ -1,5 +1,13 @@
 # Architecture
 
+> **About this document.** It was written for the earlier public edition of
+> this repository, which held extracts in `frontend/`, `packages/` and
+> `services/`. Those folders are gone. The same code now lives under
+> `astro-charts/` (`src`, `server-rust/src`, `server-go/internal` and
+> `ephemeris-service`), and more of the application is published than this
+> document says. [PUBLIC-BOUNDARY.md](PUBLIC-BOUNDARY.md) is the current
+> statement of what is and is not here.
+
 This document describes how Astradia's production system is put together and
 which parts of it are published in this repository. Two companion documents go
 deeper: the [security model](SECURITY-MODEL.md) and

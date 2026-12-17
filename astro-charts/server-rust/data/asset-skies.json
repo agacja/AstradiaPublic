@@ -1,0 +1,1004 @@
+{
+ "texts": {
+  "Sun": {
+   "Aries": "Its Sun in Aries gives it a founder’s temper: first, fast and better at starting than at waiting.",
+   "Taurus": "Its Sun in Taurus is about what can be held, built and kept.",
+   "Gemini": "Its Sun in Gemini is about words, links and the quick trade of information.",
+   "Cancer": "Its Sun in Cancer is about home, memory and looking after its own.",
+   "Leo": "Its Sun in Leo wants to be seen. It does things on a stage and in its own name.",
+   "Virgo": "Its Sun in Virgo is about getting the details right and being of use.",
+   "Libra": "Its Sun in Libra is about agreements and partners, and looking good while it deals.",
+   "Scorpio": "Its Sun in Scorpio goes deep and keeps its counsel. It has to do with power and with other people’s money.",
+   "Sagittarius": "Its Sun in Sagittarius aims far: growth, distance and a story larger than today.",
+   "Capricorn": "Its Sun in Capricorn builds slowly and for the long run, and is judged by what stands.",
+   "Aquarius": "Its Sun in Aquarius is about the new, the network and the idea that arrives before its time.",
+   "Pisces": "Its Sun in Pisces is about what flows and has no edges: dreams, images, the sea."
+  },
+  "Moon": {
+   "Aries": "Its Moon in Aries has a crowd that is quick to love it and quick to leave.",
+   "Taurus": "Its Moon in Taurus has holders who like to sit still.",
+   "Gemini": "Its Moon in Gemini lives on news and talk, and its mood changes with them.",
+   "Cancer": "Its Moon in Cancer is held close. People are attached to it and remember what it cost them.",
+   "Leo": "Its Moon in Leo needs applause. It is loved loudly and sulks when it is ignored.",
+   "Virgo": "Its Moon in Virgo draws careful people who read the small print.",
+   "Libra": "Its Moon in Libra wants calm and company, and suffers when people quarrel over it.",
+   "Scorpio": "Its Moon in Scorpio draws loyalty or loathing and little in between.",
+   "Sagittarius": "Its Moon in Sagittarius is held by optimists.",
+   "Capricorn": "Its Moon in Capricorn is held out of respect rather than love.",
+   "Aquarius": "Its Moon in Aquarius has a crowd of individualists who agree on little else.",
+   "Pisces": "Its Moon in Pisces is held on faith, and moods pass through it like weather."
+  },
+  "Mercury": {
+   "Aries": "Its news comes suddenly and in few words.",
+   "Taurus": "It says little, slowly, and means it.",
+   "Gemini": "It is talked about all day.",
+   "Cancer": "Its story is told through people and feelings.",
+   "Leo": "It announces rather than reports.",
+   "Virgo": "It speaks in numbers and footnotes.",
+   "Libra": "It speaks diplomatically and hates to say no.",
+   "Scorpio": "Its news is guarded, and what is not said matters.",
+   "Sagittarius": "It thinks big and rounds up.",
+   "Capricorn": "It speaks like a boardroom.",
+   "Aquarius": "It speaks in ideas that others understand later.",
+   "Pisces": "It speaks in pictures and is easily misunderstood."
+  },
+  "Venus": {
+   "Aries": "It is wanted at first sight.",
+   "Taurus": "It is wanted for what it is worth.",
+   "Gemini": "It is wanted because it is interesting.",
+   "Cancer": "It is wanted because it feels safe.",
+   "Leo": "It is wanted because it shines.",
+   "Virgo": "It is wanted because it works.",
+   "Libra": "It is wanted because others like it too.",
+   "Scorpio": "It is wanted hard, or not at all.",
+   "Sagittarius": "It is wanted for where it might go.",
+   "Capricorn": "It is wanted for its standing.",
+   "Aquarius": "It is wanted by people who want something else.",
+   "Pisces": "It is wanted for a dream."
+  },
+  "Mars": {
+   "Aries": "It acts at once.",
+   "Taurus": "It is slow to start and hard to stop.",
+   "Gemini": "It works on several fronts at a time.",
+   "Cancer": "It defends before it attacks.",
+   "Leo": "It acts in the open, and to win.",
+   "Virgo": "It works harder than it fights.",
+   "Libra": "It acts through others, and weighs it first.",
+   "Scorpio": "It acts late, quietly and all the way.",
+   "Sagittarius": "It shoots far and sometimes wide.",
+   "Capricorn": "It climbs with discipline.",
+   "Aquarius": "It acts against rules it did not make.",
+   "Pisces": "It moves with the current."
+  },
+  "Jupiter": {
+   "Aries": "It grows by being first.",
+   "Taurus": "It grows by owning things.",
+   "Gemini": "It grows by connecting people.",
+   "Cancer": "It grows by looking after people.",
+   "Leo": "It grows by being known.",
+   "Virgo": "It grows by being useful.",
+   "Libra": "It grows by partnership.",
+   "Scorpio": "It grows by going where others do not look.",
+   "Sagittarius": "It grows by going abroad and thinking large.",
+   "Capricorn": "It grows by structure and patience.",
+   "Aquarius": "It grows by inventing.",
+   "Pisces": "It grows by imagination and by trust."
+  },
+  "Saturn": {
+   "Aries": "It is tested on its patience.",
+   "Taurus": "It is tested on money and on what it owns.",
+   "Gemini": "It is tested on its word.",
+   "Cancer": "It is tested at home, by its own people.",
+   "Leo": "It is tested on its pride.",
+   "Virgo": "It is tested on its details.",
+   "Libra": "It is tested by its partners and by the law.",
+   "Scorpio": "It is tested on debt and on trust.",
+   "Sagittarius": "It is tested on its promises.",
+   "Capricorn": "It is tested by time, and made for it.",
+   "Aquarius": "It is tested by the crowd.",
+   "Pisces": "It is tested by what has no edges: doubt, leaks, dreams."
+  }
+ },
+ "assets": {
+  "BTC": {
+   "slug": "bitcoin",
+   "signs": [
+    "Capricorn",
+    "Aries",
+    "Aquarius",
+    "Pisces",
+    "Capricorn",
+    "Capricorn",
+    "Virgo",
+    "Pisces",
+    "Aquarius",
+    "Capricorn"
+   ]
+  },
+  "ETH": {
+   "slug": "ethereum",
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Leo",
+    "Virgo",
+    "Cancer",
+    "Leo",
+    "Scorpio",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "ZEC": {
+   "slug": "zcash",
+   "signs": [
+    "Scorpio",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Libra",
+    "Sagittarius",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "HYPE": {
+   "slug": "hyperliquid",
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Leo",
+    "Gemini",
+    "Pisces",
+    "Taurus",
+    "Pisces",
+    "Aquarius"
+   ]
+  },
+  "SOL": {
+   "slug": "solana",
+   "signs": [
+    "Pisces",
+    "Sagittarius",
+    "Aquarius",
+    "Taurus",
+    "Capricorn",
+    "Capricorn",
+    "Capricorn",
+    "Taurus",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "DOGE": {
+   "slug": "dogecoin",
+   "signs": [
+    "Sagittarius",
+    "Aquarius",
+    "Sagittarius",
+    "Capricorn",
+    "Virgo",
+    "Cancer",
+    "Scorpio",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "XRP": {
+   "slug": "ripple",
+   "signs": [
+    "Gemini",
+    "Scorpio",
+    "Gemini",
+    "Gemini",
+    "Virgo",
+    "Taurus",
+    "Libra",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "GOLD": {
+   "slug": "gold",
+   "signs": [
+    "Capricorn",
+    "Leo",
+    "Capricorn",
+    "Capricorn",
+    "Sagittarius",
+    "Pisces",
+    "Cancer",
+    "Scorpio",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "SILVER": {
+   "slug": "silver",
+   "signs": [
+    "Cancer",
+    "Sagittarius",
+    "Leo",
+    "Leo",
+    "Virgo",
+    "Virgo",
+    "Aquarius",
+    "Aries",
+    "Virgo",
+    "Cancer"
+   ]
+  },
+  "OIL": {
+   "slug": "crude-oil",
+   "signs": [
+    "Aries",
+    "Scorpio",
+    "Aries",
+    "Taurus",
+    "Aries",
+    "Sagittarius",
+    "Scorpio",
+    "Sagittarius",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "SP500": {
+   "slug": "sp-500",
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Pisces",
+    "Pisces",
+    "Taurus",
+    "Virgo",
+    "Sagittarius",
+    "Leo",
+    "Scorpio",
+    "Leo"
+   ]
+  },
+  "NASDAQ": {
+   "slug": "nasdaq",
+   "signs": [
+    "Aquarius",
+    "Leo",
+    "Aquarius",
+    "Capricorn",
+    "Sagittarius",
+    "Sagittarius",
+    "Taurus",
+    "Libra",
+    "Sagittarius",
+    "Virgo"
+   ]
+  },
+  "PLTR": {
+   "slug": "palantir",
+   "signs": [
+    "Libra",
+    "Pisces",
+    "Scorpio",
+    "Leo",
+    "Aries",
+    "Capricorn",
+    "Capricorn",
+    "Taurus",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "ANT": {
+   "slug": "anthropic",
+   "signs": [
+    "Scorpio",
+    "Pisces",
+    "Scorpio",
+    "Libra",
+    "Leo",
+    "Leo",
+    "Aries",
+    "Gemini",
+    "Aries",
+    "Aquarius"
+   ]
+  },
+  "NVDA": {
+   "slug": "nvidia",
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Capricorn",
+    "Aquarius",
+    "Libra",
+    "Pisces",
+    "Aries",
+    "Aquarius",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "MU": {
+   "slug": "micron",
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Taurus",
+    "Gemini",
+    "Scorpio",
+    "Capricorn",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Libra"
+   ]
+  },
+  "AAPL": {
+   "slug": "apple",
+   "signs": [
+    "Sagittarius",
+    "Aquarius",
+    "Sagittarius",
+    "Scorpio",
+    "Capricorn",
+    "Libra",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "GOOGL": {
+   "slug": "google",
+   "signs": [
+    "Leo",
+    "Libra",
+    "Virgo",
+    "Cancer",
+    "Virgo",
+    "Virgo",
+    "Cancer",
+    "Pisces",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "MSFT": {
+   "slug": "microsoft",
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Pisces",
+    "Aries",
+    "Sagittarius",
+    "Pisces",
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "TSLA": {
+   "slug": "tesla",
+   "signs": [
+    "Cancer",
+    "Aquarius",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Aries",
+    "Virgo",
+    "Aries",
+    "Aquarius",
+    "Capricorn"
+   ]
+  },
+  "SNDK": {
+   "slug": "sandisk",
+   "signs": [
+    "Pisces",
+    "Capricorn",
+    "Pisces",
+    "Aries",
+    "Cancer",
+    "Gemini",
+    "Pisces",
+    "Taurus",
+    "Pisces",
+    "Aquarius"
+   ]
+  },
+  "SPCX": {
+   "slug": "spacex",
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Cancer",
+    "Cancer",
+    "Taurus",
+    "Cancer",
+    "Aries",
+    "Gemini",
+    "Aries",
+    "Aquarius"
+   ]
+  },
+  "META": {
+   "slug": "meta",
+   "signs": [
+    "Taurus",
+    "Taurus",
+    "Taurus",
+    "Gemini",
+    "Virgo",
+    "Taurus",
+    "Libra",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "AMD": {
+   "slug": "amd",
+   "signs": [
+    "Libra",
+    "Gemini",
+    "Libra",
+    "Leo",
+    "Virgo",
+    "Capricorn",
+    "Gemini",
+    "Libra",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "AMZN": {
+   "slug": "amazon",
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Taurus",
+    "Gemini",
+    "Virgo",
+    "Aquarius",
+    "Aries",
+    "Aquarius",
+    "Capricorn",
+    "Sagittarius"
+   ]
+  },
+  "AVGO": {
+   "slug": "broadcom",
+   "signs": [
+    "Leo",
+    "Aquarius",
+    "Virgo",
+    "Cancer",
+    "Gemini",
+    "Aquarius",
+    "Virgo",
+    "Pisces",
+    "Aquarius",
+    "Capricorn"
+   ]
+  },
+  "INTC": {
+   "slug": "intel",
+   "signs": [
+    "Libra",
+    "Leo",
+    "Libra",
+    "Scorpio",
+    "Aquarius",
+    "Sagittarius",
+    "Gemini",
+    "Libra",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "MRNA": {
+   "slug": "moderna",
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio",
+    "Pisces",
+    "Sagittarius",
+    "Capricorn",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "MSTR": {
+   "slug": "strategy",
+   "signs": [
+    "Gemini",
+    "Capricorn",
+    "Gemini",
+    "Taurus",
+    "Gemini",
+    "Pisces",
+    "Taurus",
+    "Aquarius",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "CRCL": {
+   "slug": "circle",
+   "signs": [
+    "Gemini",
+    "Libra",
+    "Gemini",
+    "Aries",
+    "Leo",
+    "Gemini",
+    "Aries",
+    "Taurus",
+    "Aries",
+    "Aquarius"
+   ]
+  },
+  "ORCL": {
+   "slug": "oracle",
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Pisces",
+    "Aries",
+    "Sagittarius",
+    "Pisces",
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "NFLX": {
+   "slug": "netflix",
+   "signs": [
+    "Gemini",
+    "Libra",
+    "Gemini",
+    "Cancer",
+    "Gemini",
+    "Cancer",
+    "Gemini",
+    "Aquarius",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "SKHY": {
+   "slug": "sk-hynix",
+   "signs": [
+    "Capricorn",
+    "Cancer",
+    "Capricorn",
+    "Sagittarius",
+    "Virgo",
+    "Capricorn",
+    "Aries",
+    "Aquarius",
+    "Capricorn",
+    "Sagittarius"
+   ]
+  },
+  "NIKKEI": {
+   "slug": "nikkei-225",
+   "signs": [
+    "Virgo",
+    "Cancer",
+    "Libra",
+    "Leo",
+    "Scorpio",
+    "Pisces",
+    "Virgo",
+    "Cancer",
+    "Libra",
+    "Leo"
+   ]
+  },
+  "LLY": {
+   "slug": "eli-lilly",
+   "signs": [
+    "Cancer",
+    "Virgo",
+    "Cancer",
+    "Leo",
+    "Cancer",
+    "Libra",
+    "Taurus",
+    "Libra",
+    "Scorpio",
+    "Virgo"
+   ]
+  },
+  "BRKA": {
+   "slug": "berkshire-hathaway",
+   "signs": [
+    "Sagittarius",
+    "Leo",
+    "Sagittarius",
+    "Scorpio",
+    "Aries",
+    "Gemini",
+    "Capricorn",
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "WMT": {
+   "slug": "walmart",
+   "signs": [
+    "Libra",
+    "Libra",
+    "Virgo",
+    "Scorpio",
+    "Virgo",
+    "Scorpio",
+    "Taurus",
+    "Libra",
+    "Scorpio",
+    "Virgo"
+   ]
+  },
+  "JPM": {
+   "slug": "jpmorgan-chase",
+   "signs": [
+    "Pisces",
+    "Libra",
+    "Aquarius",
+    "Aries",
+    "Sagittarius",
+    "Libra",
+    "Aries",
+    "Libra",
+    "Scorpio",
+    "Virgo"
+   ]
+  },
+  "V": {
+   "slug": "visa",
+   "signs": [
+    "Pisces",
+    "Virgo",
+    "Pisces",
+    "Pisces",
+    "Cancer",
+    "Capricorn",
+    "Virgo",
+    "Pisces",
+    "Aquarius",
+    "Capricorn"
+   ]
+  },
+  "XOM": {
+   "slug": "exxonmobil",
+   "signs": [
+    "Sagittarius",
+    "Virgo",
+    "Scorpio",
+    "Libra",
+    "Aquarius",
+    "Aries",
+    "Taurus",
+    "Aquarius",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "JNJ": {
+   "slug": "johnson-and-johnson",
+   "signs": [
+    "Libra",
+    "Capricorn",
+    "Virgo",
+    "Libra",
+    "Libra",
+    "Virgo",
+    "Cancer",
+    "Gemini",
+    "Libra",
+    "Leo"
+   ]
+  },
+  "MA": {
+   "slug": "mastercard",
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Gemini",
+    "Aries",
+    "Cancer",
+    "Scorpio",
+    "Leo",
+    "Pisces",
+    "Aquarius",
+    "Sagittarius"
+   ]
+  },
+  "ABBV": {
+   "slug": "abbvie",
+   "signs": [
+    "Capricorn",
+    "Virgo",
+    "Capricorn",
+    "Sagittarius",
+    "Aquarius",
+    "Gemini",
+    "Scorpio",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "COST": {
+   "slug": "costco",
+   "signs": [
+    "Sagittarius",
+    "Virgo",
+    "Scorpio",
+    "Sagittarius",
+    "Libra",
+    "Aquarius",
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "CVX": {
+   "slug": "chevron",
+   "signs": [
+    "Cancer",
+    "Aquarius",
+    "Cancer",
+    "Taurus",
+    "Cancer",
+    "Virgo",
+    "Virgo",
+    "Pisces",
+    "Leo",
+    "Cancer"
+   ]
+  },
+  "KO": {
+   "slug": "coca-cola",
+   "signs": [
+    "Virgo",
+    "Capricorn",
+    "Leo",
+    "Virgo",
+    "Leo",
+    "Leo",
+    "Virgo",
+    "Aquarius",
+    "Leo",
+    "Cancer"
+   ]
+  },
+  "CSCO": {
+   "slug": "cisco",
+   "signs": [
+    "Aquarius",
+    "Scorpio",
+    "Aquarius",
+    "Capricorn",
+    "Capricorn",
+    "Cancer",
+    "Capricorn",
+    "Capricorn",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "HD": {
+   "slug": "home-depot",
+   "signs": [
+    "Virgo",
+    "Cancer",
+    "Libra",
+    "Scorpio",
+    "Leo",
+    "Libra",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "MRK": {
+   "slug": "merck",
+   "signs": [
+    "Taurus",
+    "Scorpio",
+    "Taurus",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Cancer",
+    "Gemini",
+    "Libra",
+    "Leo"
+   ]
+  },
+  "GE": {
+   "slug": "ge-aerospace",
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Cancer",
+    "Cancer",
+    "Aquarius",
+    "Aries",
+    "Virgo",
+    "Scorpio",
+    "Gemini",
+    "Gemini"
+   ]
+  },
+  "BAC": {
+   "slug": "bank-of-america",
+   "signs": [
+    "Gemini",
+    "Libra",
+    "Gemini",
+    "Taurus",
+    "Taurus",
+    "Leo",
+    "Virgo",
+    "Scorpio",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "PANW": {
+   "slug": "palo-alto-networks",
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Leo",
+    "Gemini",
+    "Libra",
+    "Gemini",
+    "Libra",
+    "Aries",
+    "Pisces",
+    "Capricorn"
+   ]
+  },
+  "UNH": {
+   "slug": "unitedhealth",
+   "signs": [
+    "Libra",
+    "Cancer",
+    "Libra",
+    "Scorpio",
+    "Capricorn",
+    "Capricorn",
+    "Scorpio",
+    "Sagittarius",
+    "Sagittarius",
+    "Scorpio"
+   ]
+  },
+  "PM": {
+   "slug": "philip-morris",
+   "signs": [
+    "Aries",
+    "Capricorn",
+    "Pisces",
+    "Pisces",
+    "Cancer",
+    "Capricorn",
+    "Virgo",
+    "Pisces",
+    "Aquarius",
+    "Capricorn"
+   ]
+  },
+  "MS": {
+   "slug": "morgan-stanley",
+   "signs": [
+    "Aries",
+    "Leo",
+    "Pisces",
+    "Aries",
+    "Sagittarius",
+    "Pisces",
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ]
+  },
+  "RTX": {
+   "slug": "rtx",
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Virgo",
+    "Leo",
+    "Leo",
+    "Libra",
+    "Aquarius",
+    "Taurus",
+    "Virgo",
+    "Cancer"
+   ]
+  },
+  "AMAT": {
+   "slug": "applied-materials",
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Libra",
+    "Virgo",
+    "Libra",
+    "Capricorn",
+    "Gemini",
+    "Libra",
+    "Sagittarius",
+    "Libra"
+   ]
+  },
+  "CAT": {
+   "slug": "caterpillar",
+   "signs": [
+    "Leo",
+    "Leo",
+    "Virgo",
+    "Virgo",
+    "Virgo",
+    "Capricorn",
+    "Scorpio",
+    "Pisces",
+    "Leo",
+    "Cancer"
+   ]
+  },
+  "TXN": {
+   "slug": "texas-instruments",
+   "signs": [
+    "Libra",
+    "Cancer",
+    "Libra",
+    "Virgo",
+    "Virgo",
+    "Gemini",
+    "Libra",
+    "Cancer",
+    "Libra",
+    "Leo"
+   ]
+  },
+  "TMO": {
+   "slug": "thermo-fisher",
+   "signs": [
+    "Virgo",
+    "Pisces",
+    "Virgo",
+    "Cancer",
+    "Libra",
+    "Virgo",
+    "Virgo",
+    "Scorpio",
+    "Sagittarius",
+    "Libra"
+   ]
+  }
+ }
+}

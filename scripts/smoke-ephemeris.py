@@ -14,7 +14,7 @@ import urllib.error
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
-SERVICE = ROOT / 'services/ephemeris'
+SERVICE = ROOT / 'astro-charts/ephemeris-service'
 BINARY = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else SERVICE / 'target/debug/astradia-ephemeris'
 with socket.socket() as listener:
     listener.bind(('127.0.0.1', 0))

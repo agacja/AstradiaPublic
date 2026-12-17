@@ -1,0 +1,17 @@
+**/node_modules
+**/target
+**/dist
+**/dist-server
+**/.git
+**/.env
+**/.env.*
+**/*.log
+**/*.sql
+# This checked-in feature migration is embedded by the Rust API at compile time.
+!server-rust/data/audio-briefings.sql
+**/*.sqlite*
+**/*.db
+**/*.pem
+**/*.key
+.railway
+.qa-*

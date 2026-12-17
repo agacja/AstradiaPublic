@@ -1,0 +1,97 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   REDESIGN — global rules for the redesigned app (everything inside .rd-app).
+   Imported into layer(components) after App.css and astradia.css, so these win
+   ties against the legacy rules; Tailwind utilities still win over all three.
+   Tokens live in index.css (@theme). Components are styled with utilities.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* The legacy page paints a starfield behind body; the redesign has its own ground. */
+body:has(.rd-app) { background: var(--color-paper); }
+body:has(.rd-app)::before { display: none; }
+
+.rd-app {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-variant-emoji: text;
+}
+
+/* App.css sets every heading in Cinzel with wide tracking. The redesign sets
+   its own type on each heading, so headings start from the surrounding text. */
+.rd-app :where(h1, h2, h3, h4, h5, h6) {
+  font-family: inherit;
+  letter-spacing: normal;
+  font-weight: inherit;
+  margin: 0;
+}
+.rd-app :where(button) { font: inherit; color: inherit; }
+.rd-app :where(img, svg) { display: block; }
+.rd-app :where(svg) { flex-shrink: 0; }
+
+.rd-app :where(a, button, [role='button'], [tabindex], input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--color-violet);
+  outline-offset: 2px;
+}
+.rd-night :where(a, button, [role='button'], [tabindex], input, select, textarea, summary):focus-visible {
+  outline-color: var(--color-gold-bright);
+}
+.rd-app ::selection { background: #ddd5fb; color: var(--color-ink); }
+
+/* Planet and zodiac glyphs: always monochrome text, never emoji. */
+.rd-glyph {
+  font-family: var(--font-symbols);
+  font-variant-emoji: text;
+  font-style: normal;
+  line-height: 1;
+}
+
+/* Scroll areas */
+.rd-scroll { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+/* Your day's widgets while the board is edited: a small rock, as a phone's home
+   screen does, each widget a little out of step with the next. */
+@keyframes rd-wiggle {
+  0%, 100% { transform: rotate(-0.7deg); }
+  50% { transform: rotate(0.7deg); }
+}
+.rd-wiggle { animation: rd-wiggle 0.3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .rd-wiggle { animation: none; }
+}
+
+.rd-noscrollbar { scrollbar-width: none; }
+.rd-noscrollbar::-webkit-scrollbar { display: none; }
+
+/* Expander chevrons rotate with the control's state. */
+.rd-chev { transition: transform 0.3s ease; }
+[aria-expanded='true'] > .rd-chev,
+[aria-expanded='true'] .rd-chev--nested { transform: rotate(180deg); }
+
+/* Sheets and dialogs lock the page behind them. */
+body.rd-locked { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-app *,
+  .rd-app *::before,
+  .rd-app *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* @account-kit/react ships Tailwind v3 utilities into the base layer. Its
+   `.-translate-x-1/2` and `.-translate-y-1/2` set `transform`, which v4 replaced
+   with the `translate` property, so inside the app both applied and the offset
+   doubled. TODO(redesign): drop when account-kit's CSS is scoped or removed. */
+.rd-app :is(.-translate-x-1\/2, .-translate-y-1\/2) {
+  transform: none;
+}
+
+/* Bona Nova defaults to old-style figures, which bounce in prices and scores.
+   Display numbers use lining figures; the variable keeps `tabular-nums` composing. */
+.rd-app .font-display {
+  --tw-numeric-figure: lining-nums;
+  font-variant-numeric: lining-nums;
+}

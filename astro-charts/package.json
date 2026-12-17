@@ -1,0 +1,71 @@
+{
+  "name": "astro-charts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "overrides": {
+    "usb": "npm:noop-package@1.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:mock": "vite --mode mock",
+    "dev:server": "cargo run --locked --manifest-path server-rust/Cargo.toml --bin api",
+    "dev:all": "concurrently \"npm run dev\" \"npm run dev:server\"",
+    "build": "npm run build:frontend && npm run build:rust",
+    "start": "server-rust/target/release/api",
+    "start:server": "server-rust/target/release/api",
+    "lint": "eslint .",
+    "test:strategy-save": "node --import ./node_modules/tsx/dist/loader.mjs --test scripts/bot-strategy-save.test.ts",
+    "test:public-curves": "node --import ./node_modules/tsx/dist/loader.mjs --test scripts/public-curves.test.ts",
+    "preview": "vite preview",
+    "build:frontend": "tsc -p tsconfig.app.json && vite build",
+    "build:rust": "cargo build --release --locked --manifest-path server-rust/Cargo.toml --bins && cargo build --release --locked --manifest-path ephemeris-service/Cargo.toml",
+    "test:wellbeing": "node scripts/test-wellbeing.mjs",
+    "test:rust": "cargo test --locked --manifest-path server-rust/Cargo.toml"
+  },
+  "dependencies": {
+    "@account-kit/infra": "^4.83.1",
+    "@account-kit/react": "^4.83.1",
+    "@gsap/react": "2.1.2",
+    "@nktkas/hyperliquid": "^0.30.3",
+    "@photostructure/tz-lookup": "11.8.0",
+    "@privy-io/alchemy-migration": "^0.0.5",
+    "@privy-io/react-auth": "^3.33.1",
+    "@tanstack/react-query": "^5.90.20",
+    "astronomy-engine": "^2.1.19",
+    "buffer": "^6.0.3",
+    "gsap": "3.15.1",
+    "lightweight-charts": "^5.1.0",
+    "lucide-react": "^0.562.0",
+    "maplibre-gl": "6.18.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "swisseph-wasm": "^0.0.5",
+    "tailwind-merge": "3.7.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "tailwindcss": "^4.1.18",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^6.4.1",
+    "vite-plugin-node-polyfills": "^0.25.0"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.57.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,612 @@
+[
+ {
+  "path": "/birth-chart-calculator",
+  "opens": "personal",
+  "button": "Show me my birth chart",
+  "title": "Free birth chart calculator, read in plain words",
+  "description": "Your birth chart from your date, time and place of birth: the wheel, every planet in its sign and house, and what each means for you. Free, no account needed.",
+  "h1": "Birth chart calculator",
+  "lead": "Enter when and where you were born. You get the wheel of that moment and what every planet in it means for you, in plain words.",
+  "sections": [
+   {
+    "head": "What a birth chart is",
+    "text": [
+     "A birth chart is a map of the sky over the place you were born, at the minute you were born. It shows in which of the twelve signs the Sun, the Moon and the eight planets stood, and in which of the twelve houses, the parts of life.",
+     "Your Sun sign is only one of those. Two people born on the same day can read very differently, because the Moon changes sign every two to three days and the rising sign about every two hours."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "The wheel itself, your Sun, Moon and rising sign, and every planet with its degree, sign and house. Tap a planet and read what it means where it stands: in its sign, in its house, and with the planets it touches.",
+     "See where the planets are today. With Astradia Pro, you can also read what their angles to your birth chart mean."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "The places of the planets come from astronomical ephemerides, the houses are Placidus, and the zodiac is the tropical one most Western astrologers use.",
+     "The time you enter is read on the clock of your birthplace on that day, daylight saving included. You never have to know the time zone."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need my exact time of birth?",
+    "a": "For the rising sign and the houses, yes. They move a degree every four minutes. Without the time your planets in their signs still hold, apart from the Moon on a day it changed sign."
+   },
+   {
+    "q": "Where do I find my time of birth?",
+    "a": "On a birth certificate in many countries, in a hospital record, or from a parent. A time rounded to a quarter of an hour is usually close enough."
+   },
+   {
+    "q": "Is it free?",
+    "a": "Your birth chart, today’s planetary positions and a daily reading are free. Astradia Pro adds detailed transit interpretations."
+   },
+   {
+    "q": "Is my birth data stored?",
+    "a": "Without an account it stays in your browser. With one it is kept with your account, and you can delete both at any time."
+   }
+  ],
+  "related": [
+   "/rising-sign-calculator",
+   "/moon-sign-calculator",
+   "/synastry-calculator",
+   "/astrocartography-map"
+  ]
+ },
+ {
+  "path": "/rising-sign-calculator",
+  "opens": "personal",
+  "button": "Find my rising sign",
+  "title": "Rising sign calculator: find your ascendant",
+  "description": "Your rising sign from your time and place of birth, with its exact degree and what people meet in you first. Free, no account needed.",
+  "h1": "Rising sign calculator",
+  "lead": "The sign that was coming up over the horizon when you were born. It is what people meet in you first.",
+  "sections": [
+   {
+    "head": "What the rising sign is",
+    "text": [
+     "At the minute you were born one sign of the zodiac was rising in the east. That sign is your ascendant. It is read as your first impression: how you come across, how you walk into a room and what people assume about you before you speak.",
+     "It also decides where the twelve houses of your chart begin, so it shapes everything else that is read from it."
+    ]
+   },
+   {
+    "head": "Why the time matters",
+    "text": [
+     "The whole zodiac passes over the horizon once a day, so a new sign rises about every two hours. Near the change of a sign ten minutes can be the difference. That is why a rising sign needs the time and the place, and a Sun sign only the day."
+    ]
+   },
+   {
+    "head": "The twelve rising signs, in a line",
+    "text": [
+     "Aries: people meet your energy first. Taurus: your calm. Gemini: your mind. Cancer: your warmth. Leo: your presence. Virgo: your eye for detail.",
+     "Libra: your charm. Scorpio: your intensity. Sagittarius: your openness. Capricorn: your composure. Aquarius: your difference. Pisces: your softness."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I find my rising sign without my birth time?",
+    "a": "Not reliably. In one day every sign rises once. If you know whether it was morning or evening you can narrow it down to two or three."
+   },
+   {
+    "q": "Is the rising sign more important than the Sun sign?",
+    "a": "They answer different questions. The Sun is who you are becoming, the Moon is what you need, the rising sign is how you meet the world."
+   },
+   {
+    "q": "Why do different sites give me different rising signs?",
+    "a": "Usually because of the time zone. This one finds the zone of your birthplace on the day you were born, with its daylight saving."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/moon-sign-calculator",
+   "/synastry-calculator",
+   "/daily-horoscope-by-birth-chart"
+  ]
+ },
+ {
+  "path": "/moon-sign-calculator",
+  "opens": "personal",
+  "button": "Find my Moon sign",
+  "title": "Moon sign calculator: what you need to feel safe",
+  "description": "Your Moon sign from your date and place of birth, and what it says about how you feel and what calms you. Free, no account needed.",
+  "h1": "Moon sign calculator",
+  "lead": "The sign the Moon was in when you were born. It is read as what you feel and what you need to feel safe.",
+  "sections": [
+   {
+    "head": "What the Moon sign is",
+    "text": [
+     "The Sun takes a month to pass through a sign. The Moon takes about two and a half days. So the Moon sign is closer to you than the Sun sign: it is shared by the people born in the same two days, not in the same month.",
+     "It is read as your inner weather. What upsets you, what comforts you, and how you are when nobody is looking."
+    ]
+   },
+   {
+    "head": "The twelve Moon signs, in a line",
+    "text": [
+     "Aries feels fast and shows it. Taurus needs a calm home. Gemini talks its feelings through. Cancer senses the mood of a room. Leo needs warmth and to be special. Virgo calms itself by putting things in order.",
+     "Libra needs harmony. Scorpio needs complete trust. Sagittarius needs space. Capricorn keeps its feelings in hand. Aquarius looks at a feeling before showing it. Pisces feels what others feel."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "From where the Moon really was at your minute of birth. On a day the Moon changed sign the hour decides, so enter it if you know it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need my birth time for the Moon sign?",
+    "a": "On most days no. The Moon changes sign every two to three days, so only if you were born on the day of a change."
+   },
+   {
+    "q": "Is the Moon sign the same as the Moon phase I was born under?",
+    "a": "No. The sign is where the Moon stood among the stars, the phase is how much of it was lit. Your chart here shows the sign and the degree."
+   },
+   {
+    "q": "Why do I feel more like my Moon sign than my Sun sign?",
+    "a": "Many people do, above all at home and with people they love. The Moon is read as the private self."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/rising-sign-calculator",
+   "/daily-horoscope-by-birth-chart",
+   "/synastry-calculator"
+  ]
+ },
+ {
+  "path": "/astrocartography-map",
+  "opens": "astromap",
+  "button": "Draw my astro map",
+  "title": "Free astrocartography map: where your planets rise",
+  "description": "Your astrocartography map: the lines where each planet was rising, setting, overhead or underfoot when you were born, on a map you can zoom to a street. Free.",
+  "h1": "Astrocartography map",
+  "lead": "The lines on the Earth where each planet was rising, setting, overhead or underfoot at the minute you were born.",
+  "sections": [
+   {
+    "head": "What the lines mean",
+    "text": [
+     "When you were born every planet was rising somewhere, setting somewhere else, and high in the sky or under the ground in two more places. Draw all those places on a map and each planet gives four lines across the world.",
+     "Where a line runs, that planet is strong for you. People read a Venus line for love and ease, a Jupiter line for luck, a Sun line for being seen, a Saturn line for hard work that lasts."
+    ]
+   },
+   {
+    "head": "What you can do with it",
+    "text": [
+     "Zoom from the world to a street, and switch planets and kinds of line on and off. Click a line and it tells you what it is read for.",
+     "Members with Astradia Pro can click any place on Earth and read it for thirteen parts of life, with the lines, their crossings and the parallels that make it so, and see how far each line reaches."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "Each line is drawn along its real curve over the globe and not from a table, so it is exact at your own latitude and in the far north too."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How close to a line do I have to be?",
+    "a": "Most astrologers count a line strongest within a few hundred kilometres. From there it fades, and at about 1,100 kilometres (700 miles) it is no longer read."
+   },
+   {
+    "q": "Do I need my birth time?",
+    "a": "Yes. In four minutes of time the lines move by a degree, which is about 111 kilometres at the equator."
+   },
+   {
+    "q": "Does moving to a line change my chart?",
+    "a": "Your birth chart stays what it is. A place brings one part of it forward. That is how astrocartography is read."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/daily-horoscope-by-birth-chart",
+   "/synastry-calculator",
+   "/bazi-calculator"
+  ]
+ },
+ {
+  "path": "/bazi-calculator",
+  "opens": "chinese",
+  "button": "Read my Four Pillars",
+  "title": "Free BaZi calculator: your Four Pillars of Destiny",
+  "description": "Your BaZi chart from your date, time and place of birth: the Four Pillars by the solar terms, your Day Master, your five elements and your day today. Free.",
+  "h1": "BaZi calculator",
+  "lead": "Your eight characters: a heavenly stem over an earthly branch for the year, month, day and hour you were born.",
+  "sections": [
+   {
+    "head": "What BaZi is",
+    "text": [
+     "BaZi means eight characters. Chinese astrology writes the moment of a birth as four pairs of them: the year, the month, the day and the hour. Each pair is a stem, one of the five elements in its yin or yang form, over a branch, one of the twelve animals.",
+     "The stem of the day is you, the Day Master. Everything else in the chart is read by what it does to that element: feeds it, drains it, controls it or is controlled by it."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "Your Four Pillars with their characters, your Day Master and what it is best at and worn down by, how Wood, Fire, Earth, Metal and Water share your eight characters, and which are strong or missing.",
+     "Then your animal with its matches and its clash, how the current year meets you, and today: the day’s pillar against your chart, as one of the Ten Gods, with the officer of the day from the Tong Shu almanac."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "The year begins at Lichun and each month at a solar term, read from the Sun’s exact place and not from a calendar date. The hour is your local true solar time, from the longitude of your birthplace and the equation of time. The day changes at 23:00, at the start of the Rat hour."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why is my year animal different from other sites?",
+    "a": "The animal people name themselves by changes at Lunar New Year. The year pillar of a BaZi chart changes at Lichun, around 4 February. This page shows both and says which is which."
+   },
+   {
+    "q": "Do I need the hour of birth?",
+    "a": "For the fourth pillar, yes. The other three hold without it, except for a birth close to the change of a day or a month."
+   },
+   {
+    "q": "What is a Day Master?",
+    "a": "The stem of your day of birth, one of ten: yin or yang Wood, Fire, Earth, Metal or Water. It stands for you in the chart."
+   }
+  ],
+  "related": [
+   "/chinese-zodiac-calculator",
+   "/birth-chart-calculator",
+   "/kabbalah-birth-chart",
+   "/daily-horoscope-by-birth-chart"
+  ]
+ },
+ {
+  "path": "/chinese-zodiac-calculator",
+  "opens": "chinese",
+  "button": "Find my animal",
+  "title": "Chinese zodiac calculator: your animal and element",
+  "description": "Your Chinese zodiac animal and element by the true date of Lunar New Year, your best matches, your clash and how this year meets you. Free.",
+  "h1": "Chinese zodiac calculator",
+  "lead": "Your animal and its element, by the real date of Lunar New Year in the year you were born.",
+  "sections": [
+   {
+    "head": "Why the date matters",
+    "text": [
+     "Lunar New Year falls between 21 January and 20 February. If you were born in those weeks, a table of years can give you the wrong animal. This calculator knows the date of every Lunar New Year from 1900 to 2100."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "Your animal, its element and whether it is yin or yang, what it is like, what it is strong at and what it should watch, and how it loves. Then the animals it gets on with best, the one it clashes with, and how the year in China now meets yours.",
+     "The same page has your whole BaZi chart, if you want to go deeper than the animal."
+    ]
+   },
+   {
+    "head": "The twelve animals",
+    "text": [
+     "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each comes back every twelve years, and with the same element every sixty."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "I was born in January or February. Which animal am I?",
+    "a": "The one of the Chinese year you were born in. Enter your date and the calculator shows the day Lunar New Year fell on that year."
+   },
+   {
+    "q": "What is my element?",
+    "a": "Each year has one of five elements: Wood, Fire, Earth, Metal or Water. Together with the animal it repeats every sixty years."
+   },
+   {
+    "q": "Which animals match?",
+    "a": "Every animal has its secret friend and a triangle of four years apart that it gets on with, and the animal opposite it as its clash. The page names yours."
+   }
+  ],
+  "related": [
+   "/bazi-calculator",
+   "/birth-chart-calculator",
+   "/tarot-birth-card-calculator",
+   "/kabbalah-birth-chart"
+  ]
+ },
+ {
+  "path": "/tarot-birth-card-calculator",
+  "opens": "birthcards",
+  "button": "Find my birth cards",
+  "title": "Tarot birth card calculator: your cards and your path",
+  "description": "Your tarot birth cards from your date of birth, the cards of your personality and your soul, what each gives and asks, and the sums that found them. Free.",
+  "h1": "Tarot birth card calculator",
+  "lead": "The cards of the Major Arcana that belong to your date of birth, and the path they make together.",
+  "sections": [
+   {
+    "head": "What birth cards are",
+    "text": [
+     "Add up the numbers of your date of birth and bring the sum down until it is a number of the Major Arcana, the twenty-two picture cards of the tarot. The first card you reach is read as your personality, the next as your soul. A few people have three.",
+     "Together they make one of nine paths, from the path of will to the path of inner light."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "Your cards in the pictures of the 1909 Rider-Waite deck, what each is, what it gives you and what it asks of you, and your path. And the sums, written out, so you can follow how the cards were found."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "Your date is taken as four two-digit numbers: the month, the day and the two halves of the year. They are added, and the sum is brought down to the Major Arcana."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a birth card be Death or The Devil?",
+    "a": "Yes, and neither is bad news. Death is the card of endings that make room, The Devil the card of what holds you and what you can let go. The page reads every card for what it gives."
+   },
+   {
+    "q": "Do I need my birth time?",
+    "a": "No. Birth cards come from the date alone."
+   },
+   {
+    "q": "Are birth cards the same as a tarot reading?",
+    "a": "No. Birth cards belong to you for life. A reading is drawn for a question, and you can draw one here as well."
+   }
+  ],
+  "related": [
+   "/tarot-spreads-online",
+   "/birth-chart-calculator",
+   "/chinese-zodiac-calculator",
+   "/kabbalah-birth-chart"
+  ]
+ },
+ {
+  "path": "/tarot-spreads-online",
+  "opens": "tarot",
+  "button": "Draw the cards",
+  "title": "Online tarot readings with four free spreads",
+  "description": "Draw Three Cards or Four Elements for free, plus two readings that follow the Moon. Astradia Pro includes eight more spreads with no charge per draw.",
+  "h1": "Tarot reading online",
+  "lead": "Want a quick reading? Start with Three Cards. Four spreads are free and Astradia Pro includes all twelve.",
+  "sections": [
+   {
+    "head": "The spreads",
+    "text": [
+     "Three Cards looks at the past, present and future of a question. Four Elements explores where you feel out of balance. Both are free to draw any time.",
+     "The other free spreads follow the Moon. The New Moon asks what to begin. The Full Moon asks what to let go of. Each opens 36 hours before the exact phase and closes 36 hours after it.",
+     "Pro adds the Celtic Cross, Seven-card horseshoe, Career Cross, Twelve houses, Year ahead, Seven chakras, Shadow and Major Arcana."
+    ]
+   },
+   {
+    "head": "What a reading says",
+    "text": [
+     "First the cards together: what dominates, what is missing, how one leads into the next, and what to do. Then every card in its place, with the picture, the meaning, its advice, a question to ask yourself, and why it reads that way there."
+    ]
+   },
+   {
+    "head": "Fair cards",
+    "text": [
+     "The cards are shuffled for each reading. They can land upright or reversed. A reversal never costs extra."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I pay for each reading?",
+    "a": "No. Four spreads are free without an account. Pro and Markets members can use all twelve. There are no credits to buy."
+   },
+   {
+    "q": "How often should I ask the same question?",
+    "a": "The tarot’s own advice is once, and then to live with the answer for a while. The page will not stop you."
+   },
+   {
+    "q": "Who writes the readings?",
+    "a": "They come from a library written for Astradia. Nothing is made up when you draw, so the same card in the same place reads the same."
+   }
+  ],
+  "related": [
+   "/tarot-birth-card-calculator",
+   "/daily-horoscope-by-birth-chart",
+   "/birth-chart-calculator",
+   "/synastry-calculator"
+  ]
+ },
+ {
+  "path": "/kabbalah-birth-chart",
+  "opens": "kabbalah",
+  "button": "Read my Tree of Life",
+  "title": "Kabbalah birth chart: your Tree of Life",
+  "description": "Your Kabbalah birth chart: your seven classical planets in the sefirot of the Tree of Life, the day and hour you were born in, and today over your tree. Free.",
+  "h1": "Kabbalah birth chart",
+  "lead": "Your seven planets in the stations of the Tree of Life, and what the day and the hour of your birth made you.",
+  "sections": [
+   {
+    "head": "What it is",
+    "text": [
+     "Kabbalah pictures how life-force comes into the world as a tree of ten stations, the sefirot. Seven of them belong to the seven planets people could see. Your planets stand in those seven, some at ease and some in exile, and that shape is read as yours."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "The tree with your planets on it, each to be tapped and read. Three stamps from the moment of your birth, read through the Talmud and Sefer Yetzirah: the weekday, the planetary hour and the Hebrew month. The balance of your chart and the patterns no single planet shows.",
+     "And today: what the sky of the day does on your tree."
+    ]
+   },
+   {
+    "head": "How it is worked out",
+    "text": [
+     "From your date, time and place of birth. The weekday changes at sunset, as the Hebrew calendar counts it, and the planetary hours are the twelve parts of your own day and night, from sunrise and sunset where you were born. The page lists its sources."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I have to be Jewish to use it?",
+    "a": "No. It is a reading from a tradition, offered with respect and with its sources named. It is not religious advice."
+   },
+   {
+    "q": "Is this the Kabbalah of the rabbis?",
+    "a": "It draws on the Talmud, Sefer Yetzirah and the Zohar, and says where a step is a later convention."
+   },
+   {
+    "q": "Do I need my birth time?",
+    "a": "For the planetary hour and the houses, yes. The tree itself changes little without it."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/bazi-calculator",
+   "/tarot-birth-card-calculator",
+   "/medical-astrology-chart"
+  ]
+ },
+ {
+  "path": "/medical-astrology-chart",
+  "opens": "medical",
+  "button": "Open medical astrology with Pro",
+  "title": "Medical astrology chart with Astradia Pro",
+  "description": "With Astradia Pro, explore the symbolic links between signs, planets and the body in the tradition of medical astrology. For reflection only.",
+  "h1": "Medical astrology chart",
+  "lead": "Why do astrologers associate Aries with the head and Pisces with the feet? Explore the tradition here or open your own reading with Astradia Pro.",
+  "sections": [
+   {
+    "head": "What it is",
+    "text": [
+     "In this tradition, each zodiac sign is associated with a part of the body. A chart shows which of those signs the planets occupied at birth."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "Pro members can see their planets on a body map and explore the four traditional temperaments. The reading also looks at the Sun, the sixth house and today’s Moon."
+    ]
+   },
+   {
+    "head": "What it is not",
+    "text": [
+     "It is history and reflection, and not medicine. It cannot tell you whether you are ill. For anything that worries you, ask a doctor."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is this medical advice?",
+    "a": "No. It is a tradition, shown for interest and reflection. Please see a doctor about your health."
+   },
+   {
+    "q": "Which body part does my sign rule?",
+    "a": "Aries the head, Taurus the neck, Gemini the arms and lungs, Cancer the chest and stomach, Leo the heart and back, Virgo the gut, Libra the kidneys, Scorpio the pelvis, Sagittarius the hips and thighs, Capricorn the knees and bones, Aquarius the calves, Pisces the feet."
+   },
+   {
+    "q": "What are the four temperaments?",
+    "a": "Sanguine, choleric, melancholic and phlegmatic. Warm or cold, moist or dry. Yours is counted from your chart."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/kabbalah-birth-chart",
+   "/daily-horoscope-by-birth-chart",
+   "/bazi-calculator"
+  ]
+ },
+ {
+  "path": "/daily-horoscope-by-birth-chart",
+  "opens": "today",
+  "button": "Show me my day",
+  "title": "Daily horoscope from your own birth chart, with its reason",
+  "description": "One sentence for your day, read from your own birth chart and not from your Sun sign, with the exact contact it comes from and your best hours. Free.",
+  "h1": "A daily horoscope from your own chart",
+  "lead": "One sentence for your day, with the reason it was chosen. Read from your whole chart and not from your Sun sign.",
+  "sections": [
+   {
+    "head": "Why your Sun sign is not enough",
+    "text": [
+     "A horoscope for Leos is written for one person in twelve. Your day depends on your own chart: today the Moon may pass your Venus, or Saturn your Sun, and for the Leo next to you it does neither."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "Your free daily reading names the planet, the point it touches in your chart and when the angle is exact. You can also see the day’s timing and the Moon phase.",
+     "Astradia Pro adds detailed transit interpretations, a personal calendar, medical astrology and a daily voice briefing."
+    ]
+   },
+   {
+    "head": "Nothing is made up as you read it",
+    "text": [
+     "The sentence belongs to the strongest exact contact of your day. The same chart on the same day always reads the same, so you can check it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is the sentence chosen?",
+    "a": "From all the moments of your day when a planet stands at an exact angle to a point of your chart. The strongest one gives the line. The page names it."
+   },
+   {
+    "q": "Is it written by a computer?",
+    "a": "The sentences come from a library written for Astradia. Nothing is written at the moment you read it: your chart and the day choose the sentence, and the reason is under it."
+   },
+   {
+    "q": "Do I need an account?",
+    "a": "No. Your birth details are enough."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/moon-sign-calculator",
+   "/synastry-calculator",
+   "/tarot-spreads-online"
+  ]
+ },
+ {
+  "path": "/synastry-calculator",
+  "opens": "compare",
+  "button": "Compare two charts",
+  "title": "Free synastry calculator: compare two birth charts",
+  "description": "Compare two birth charts: attraction, feelings, talk, staying power, growth and fire between you, every contact in plain words, and the sky over both of you. Free.",
+  "h1": "Synastry calculator",
+  "lead": "Two birth charts side by side: what flows between you, what tests you, and what the sky does to both of you now.",
+  "sections": [
+   {
+    "head": "What synastry is",
+    "text": [
+     "Synastry lays one person’s planets over another’s. Where they stand at an exact angle something happens between the two: their Venus on your Mars is read as attraction, their Saturn on your Moon as weight and loyalty, their Mercury with yours as talk."
+    ]
+   },
+   {
+    "head": "What you see here",
+    "text": [
+     "A score from minus 100 to 100 with a word for it, and six parts of a relationship, each read by itself: attraction, feelings, talk, staying power, growth and fire. Then every contact between the two charts, the strongest first, in plain words.",
+     "And what the sky touches in both charts now, which explains many a bad week."
+    ]
+   },
+   {
+    "head": "For anyone you know",
+    "text": [
+     "A friend, a partner, a parent, a boss. They need no account and nothing is sent to them. What you enter about them stays in your browser. If you would rather not type it, members can make a link: whoever opens it compares their own chart with yours, and neither sees the other’s birth details."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What if I do not know their birth time?",
+    "a": "Choose that you do not know it. The Moon is then left out, because it moves too far in a day to guess."
+   },
+   {
+    "q": "Is a low score bad?",
+    "a": "It means tension, and tension is also what keeps people interested. Read the six parts rather than the number."
+   },
+   {
+    "q": "Is it only for couples?",
+    "a": "No. The contacts are the same between friends, parents and children or colleagues. Only the words you give them change."
+   }
+  ],
+  "related": [
+   "/birth-chart-calculator",
+   "/moon-sign-calculator",
+   "/daily-horoscope-by-birth-chart",
+   "/astrocartography-map"
+  ]
+ }
+]
