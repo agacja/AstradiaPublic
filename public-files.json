@@ -120,7 +120,7 @@
       "sha256": "4efe97b16d1200fac0eaf07aa00930a8668b1f96a0be1891ace8c1e712ff0ccb"
     },
     "astro-charts/govulncheck-accepted.txt": {
-      "sha256": "bb94aae0b306d77f0cea9f833ecd2238d98d0915efe6296f10ff9b8d87e3aaa9"
+      "sha256": "f59ed021bd71be8ebf3ba8fdacdd97ac88ff62a1937273a75cd6cff69ce5f212"
     },
     "astro-charts/index.html": {
       "sha256": "48a9e464bf4a15827de4bb9e73558f702c075606b9cc84050f62d657065ff093"
@@ -357,10 +357,10 @@
       "sha256": "cc85f19a38da3789a95236247ecea9fc711631d8d769250ffe70b7c9081a2d7d"
     },
     "astro-charts/server-go/go.mod": {
-      "sha256": "57adfcc28106e950d98e4d7499656f804c06175fe7ac236b47288f1a81f40ab2"
+      "sha256": "4fd2f2df7ff47275686cd80c497abce737af2e774f1e27881c8ff90054ed72b7"
     },
     "astro-charts/server-go/go.sum": {
-      "sha256": "bcc89660ad2413b2f5d0029137bb3d2a9af550c52b482503ef71ad0335a88f1b"
+      "sha256": "1329f75315ca6c4117606d9844442d332f4764fcbbd82dad5da5ab04bb360ab3"
     },
     "astro-charts/server-go/internal/auth/auth.go": {
       "sha256": "56726a48bce379ad726e3d928f3ec9a9f6b918acf321e8391a25fe57263a240f"

@@ -4,5 +4,5 @@
 # that no longer occur, so they can be deleted. Only IDs with no fix that can be
 # taken without a Go or module major upgrade belong here, each with its reason.
 #
-# None at present: on Go 1.26.11 with the module updates of 2026-11-24,
+# None at present: on Go 1.26.12 with the module updates of 2026-12-17,
 # govulncheck finds no vulnerable code that server-go calls.
