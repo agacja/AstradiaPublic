@@ -60,7 +60,7 @@
       "sha256": "377d8586d8889e9918ecf007df05a565642529ea6a356e71989c22d1d57effd6"
     },
     "astro-charts/ephemeris-service/Cargo.lock": {
-      "sha256": "60190da8e2ff538e7f0a689a3fb4fed678ceb69c60aa4c6e779e4a23ace1923e"
+      "sha256": "7a400ac748f7141afc3470f819c5a0102f38bace89f79aaeb48fcc6b5669a9cf"
     },
     "astro-charts/ephemeris-service/Cargo.toml": {
       "sha256": "dddacb0dbb8281cd01cec2d496ff4add6f85e7abbe03a263290a0e431b4fba0a"
@@ -615,7 +615,7 @@
       "sha256": "377d8586d8889e9918ecf007df05a565642529ea6a356e71989c22d1d57effd6"
     },
     "astro-charts/server-rust/Cargo.lock": {
-      "sha256": "b82373c35007a90d251f00a3c067073c721b415951722014efcfb113b31f4073"
+      "sha256": "9c425c32748a7634d45cbd6e0ae303e2acb80dda0ea212e16d57dfe7a82e02a0"
     },
     "astro-charts/server-rust/Cargo.toml": {
       "sha256": "c29f81fae74001be061c1a29885209e7266c549b5904299902be53471c786dbe"
